@@ -1,0 +1,61 @@
+{
+ "generated": "2026-11-29",
+ "systems": {
+  "atari": {
+   "folder": "Atari - 2600",
+   "count": 1919
+  },
+  "genesis": {
+   "folder": "Sega - Mega Drive - Genesis",
+   "count": 2630
+  },
+  "ps1": {
+   "folder": "Sony - PlayStation",
+   "count": 9360
+  },
+  "ps3": {
+   "folder": "Sony - PlayStation 3",
+   "count": 67
+  },
+  "psp": {
+   "folder": "Sony - PlayStation Portable",
+   "count": 1767
+  },
+  "nes": {
+   "folder": "Nintendo - Nintendo Entertainment System",
+   "count": 13875
+  },
+  "snes": {
+   "folder": "Nintendo - Super Nintendo Entertainment System",
+   "count": 3776
+  },
+  "gba": {
+   "folder": "Nintendo - Game Boy Advance",
+   "count": 5870
+  },
+  "gb": {
+   "folder": "Nintendo - Game Boy",
+   "count": 1645
+  },
+  "gbc": {
+   "folder": "Nintendo - Game Boy Color",
+   "count": 1521
+  },
+  "mastersystem": {
+   "folder": "Sega - Master System - Mark III",
+   "count": 559
+  },
+  "ds": {
+   "folder": "Nintendo - Nintendo DS",
+   "count": 7304
+  },
+  "3ds": {
+   "folder": "Nintendo - Nintendo 3DS",
+   "count": 2140
+  },
+  "dc": {
+   "folder": "Sega - Dreamcast",
+   "count": 1311
+  }
+ }
+}

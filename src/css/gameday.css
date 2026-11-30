@@ -1,0 +1,23 @@
+/* لعبة النهارده: one calm strip above the cover shelf. Tokens only (design.css --ds-*),
+   hairline borders, no gradients, no shadows, no motion beyond the shared fade. */
+.zgd { padding: 0 8vw var(--ds-sp-2); }
+.zgd-card { display: flex; align-items: center; gap: var(--ds-sp-4); background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-r-box); padding: var(--ds-sp-2) var(--ds-sp-3); max-width: 46rem; }
+.zgd-art { width: 2.75rem; height: 3.75rem; flex: none; border-radius: var(--ds-r-control); background-size: cover; background-position: center; background-color: var(--ds-surface-hover); border: 1px solid var(--ds-border); }
+.zgd-txt { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.zgd-kicker { font-size: var(--ds-fs-12, .75rem); font-weight: 700; color: var(--ds-accent); letter-spacing: .01em; }
+.zgd-title { font-size: var(--ds-fs-18, 1.125rem); font-weight: 700; color: var(--ds-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.zgd-sys { font-size: var(--ds-fs-13, .8125rem); color: var(--ds-text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.zgd-act { display: flex; gap: var(--ds-sp-2); flex: none; }
+.zgd .btn { border-radius: var(--ds-r-control); }
+.zgd-play { display: inline-flex; align-items: center; gap: var(--ds-sp-2); background: var(--ds-accent); color: var(--ds-text); border: 0; font-weight: 600; padding: var(--ds-sp-2) var(--ds-sp-4); }
+.zgd-play:hover { background: var(--ds-accent-hover); }
+.zgd-shuf { color: var(--ds-text-2); }
+
+/* Short windows: the rail already shrinks there, so does this strip. */
+@media (max-height: 53.125rem) { .zgd-card { padding: var(--ds-sp-1) var(--ds-sp-2); } .zgd-art { width: 2.25rem; height: 3rem; } }
+@media (max-width: 60rem) { .zgd-shuf { display: none; } }
+@media (prefers-reduced-motion: reduce) { .zgd * { transition: none !important; animation: none !important; } }
+
+/* TV mode (bigpicture): the same shuffle control, sized for the big screen. */
+.f4-gd-shuf { margin-inline-start: .75rem; background: none; border: 1px solid var(--f4-line, rgba(255,255,255,.22)); color: var(--f4-text-2, #cbd5e1); font: 600 max(.8rem, 14px) inherit; padding: .1rem .7rem; border-radius: 62.5rem; cursor: pointer; }
+.f4-gd-shuf:hover, .f4-gd-shuf:focus-visible { color: var(--f4-text, #fff); border-color: var(--f4-text, #fff); }

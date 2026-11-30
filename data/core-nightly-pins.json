@@ -1,0 +1,80 @@
+{
+  "_comment": "One-click download fallback for missing RetroArch cores (main/handlers/core-restore.js). Source: the official libretro buildbot nightly channel (buildbot.libretro.com) - RetroArch's own Core Downloader uses the same host. Pinned 2026-11-27: sha256 of each zip as downloaded and verified (valid zip, dll inside, PE header, libretro exports). Nightly builds change upstream; a sha_mismatch after an upstream rebuild fails the install with a clear message until the app refreshes its pins (same trust rule as data/emulator-pins.json). Cores are emulator code (GPL), not BIOS/firmware; no BIOS, firmware or keys are ever downloaded.",
+  "cores": {
+    "azahar_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/azahar_libretro.dll.zip",
+      "sha256": "c1c2f1dd17ea12d5e79a2ea2a9383c58467cb6d324cde8409c2b8db91ae1c602",
+      "bytes": 12439293
+    },
+    "fceumm_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/fceumm_libretro.dll.zip",
+      "sha256": "d3fb7f3fb010f1ed596d365275efde13633eb0f655873e7192a847fcb7bcca0f",
+      "bytes": 658057
+    },
+    "flycast_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/flycast_libretro.dll.zip",
+      "sha256": "55d3c18be0b5e8eb94ee11ecf2c97bbc10c6029aadd14f660d1b7190129f2d17",
+      "bytes": 6479238
+    },
+    "genesis_plus_gx_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/genesis_plus_gx_libretro.dll.zip",
+      "sha256": "f89e07a445c22adf5fd1ab2325b122d7a30bd7f25a78594fe236538c52c50609",
+      "bytes": 944734
+    },
+    "mednafen_psx_hw_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mednafen_psx_hw_libretro.dll.zip",
+      "sha256": "3218001604ad6f3968633e92c36f532ebb807b606c6616f133feaee1fd7f7cd0",
+      "bytes": 4452986
+    },
+    "melonds_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/melonds_libretro.dll.zip",
+      "sha256": "cd2c99a1ee985b129fae0c1c7f919351d69297eb61ba514c6835c70f35920cb9",
+      "bytes": 1255106
+    },
+    "mgba_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mgba_libretro.dll.zip",
+      "sha256": "3ae479983188f53eca70d7f9303a58d89af338adf030e7949611b48ce24f5b20",
+      "bytes": 569965
+    },
+    "mupen64plus_next_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mupen64plus_next_libretro.dll.zip",
+      "sha256": "3c65d9fcfb1d15ffe0c2627f0cb1fae3ead7d9ba81c54ac20a4321de8a06d610",
+      "bytes": 3057851
+    },
+    "pcsx2_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/pcsx2_libretro.dll.zip",
+      "sha256": "7bc9645098eb01df63d3909ce18465b893569d3d4a3ec9c18842466b50301831",
+      "bytes": 3288262
+    },
+    "pcsx_rearmed_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/pcsx_rearmed_libretro.dll.zip",
+      "sha256": "aa66014fe26fb30f2f67a37568ffbc2ac12b85f659abe313315aa254bd264e35",
+      "bytes": 850521
+    },
+    "ppsspp_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/ppsspp_libretro.dll.zip",
+      "sha256": "c35138e52c1499cf9d719c961aa5ed6d42eb934a825e9dba6d0d1bb0ddc50eef",
+      "bytes": 6778464
+    },
+    "rpcs3_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/rpcs3_libretro.dll.zip",
+      "sha256": "ee6831756402362a90ed54aea7326c8bf471a6627de66d76f56c3a1a1fa1952e",
+      "bytes": 35320199
+    },
+    "snes9x_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/snes9x_libretro.dll.zip",
+      "sha256": "6f9fd1f7bef955ef53424559a5c5fb2ae6a40451574ca4981c8757cb94f44b97",
+      "bytes": 1390374
+    },
+    "stella_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/stella_libretro.dll.zip",
+      "sha256": "2c2ac6d5b2d2fa9f53d180ee8b5988511300f10c7fd90c372dbf15665d3f29c7",
+      "bytes": 1902205
+    },
+    "xenia_edge_libretro.dll": {
+      "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/xenia_edge_libretro.dll.zip",
+      "sha256": "8cddecb5422cf688da06b11b0e49bec8dc5ab750957536fdc382d9db35cd4a5f",
+      "bytes": 7882461
+    }
+  }
+}

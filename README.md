@@ -1,15 +1,12 @@
 # Zaman Games for Linux (experimental)
 
-Linux edition packaging for Zaman Games (AppImage and tar.gz). Status: experimental, not yet played on a real Linux desktop.
+Full standalone source of Zaman Games with the Linux packaging (AppImage and tar.gz). Status: experimental, not yet played on a real Linux desktop.
 
-This repo holds the Linux-specific build scripts, core and emulator pins, and the electron-builder config:
+- App source: `main.js`, `main/`, `src/`, `preload.js` (copied from ZamanGame/zamangames-windows main; the two repos must be kept in sync by hand).
+- Linux build: `scripts/linux-build/` (`build-appimage.sh`, `build-linux.js`, `fetch-linux-assets.js`), pins in `data/*-linux.json`, config in `build/builder.linux.json`.
+- Tests: `npm ci && npm test`. Known failure: `tests/core-restore.test.js` needs a fixture zip that is not in the repo (same in the Windows repo).
+- Build: `sh scripts/linux-build/build-appimage.sh`.
 
-- `scripts/linux-build/` fetch and build scripts (`fetch-linux-assets.js`, `build-linux.js`, `build-appimage.sh`)
-- `data/core-pins-linux.json`, `data/emulator-pins-linux.json` pinned sources and hashes
-- `build/builder.linux.json` electron-builder config
-
-The Electron app itself (UI, main process, `main/platform.js` Linux mapping) is shared with the Windows app and lives in `ZamanGame/zamangames-windows` (private). To build, check out that repo and copy these files into it, then run `sh scripts/linux-build/build-appimage.sh`.
-
-No BIOS, firmware or ROMs are ever bundled.
+No BIOS, firmware or ROMs are ever bundled. No GitHub Actions.
 
 MIT. © Sana Software / سنا للبرمجيات

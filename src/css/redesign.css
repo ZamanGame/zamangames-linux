@@ -1,0 +1,67 @@
+/* Zaman Games design v2 (proposal): deeper night-blue base, one clear accent, soft rounded
+   surfaces, an 0.5rem rhythm, calm focus glow. Tokens first, then a few shape rules. */
+:root {
+  --ds-bg: #070b17; --ds-surface: #0e1527; --ds-surface-hover: #172039;
+  --ds-border: rgba(255, 255, 255, .07);
+  --ds-accent: #2563eb; --ds-accent-hover: #3b7bff;
+  --ds-text: #f1f4fb; --ds-text-2: #aeb9d1; --ds-text-3: #8794b1;
+  --ds-r-control: .75rem; --ds-r-box: 1.125rem;
+  --zg-glow: 0 0 0 .1875rem rgba(59, 123, 255, .45), 0 .5rem 1.5rem rgba(37, 99, 235, .35);
+}
+body, html:not([data-theme="light"]) body {
+  background-color: var(--ds-bg);
+  background-image: radial-gradient(60rem 36rem at 85% -10%, rgba(37, 99, 235, .22), transparent 60%), radial-gradient(40rem 30rem at 0% 110%, rgba(99, 102, 241, .12), transparent 60%);
+  background-attachment: fixed;
+}
+:focus-visible { outline: .1875rem solid #fff; outline-offset: .1875rem; box-shadow: var(--zg-glow); }
+
+/* sidebar */
+#side { background: rgba(14, 21, 39, .85); border-inline-start: 1px solid var(--ds-border); }
+.navbtn { border-radius: var(--ds-r-control); padding-block: .625rem; color: var(--ds-text-2); }
+.navbtn:hover { background: var(--ds-surface-hover); color: var(--ds-text); }
+.navbtn.active { background: linear-gradient(135deg, #2563eb, #3b7bff); color: #fff; box-shadow: 0 .375rem 1rem rgba(37, 99, 235, .35); }
+
+/* buttons */
+.btn { border-radius: 62rem; font-weight: 600; }
+.btn:not(.ghost) { background: linear-gradient(135deg, #2563eb, #3b7bff); border: 0; color: #fff; }
+.btn.ghost { background: rgba(255, 255, 255, .05); border: 1px solid var(--ds-border); color: var(--ds-text); }
+.btn.ghost:hover { background: rgba(255, 255, 255, .1); }
+
+/* settings: tabs as one pill bar, panels as soft cards, rows = label + hint on the right, control on the left */
+#content:has(.set-tabs) { max-width: 60rem; padding: var(--ds-sp-8) var(--ds-sp-6); }
+#content:has(.set-tabs) > h2 { font-size: var(--ds-fs-32); font-weight: 700; margin-bottom: var(--ds-sp-6); }
+.set-tabs { display: inline-flex; flex-wrap: wrap; gap: .25rem; padding: .25rem; background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: 62rem; margin-bottom: var(--ds-sp-6); }
+.set-tab { border: 0; border-radius: 62rem; padding: .5rem 1.125rem; color: var(--ds-text-2); font-weight: 600; }
+.set-tab:hover { color: var(--ds-text); background: rgba(255, 255, 255, .05); }
+.set-tab.active { background: var(--ds-accent); color: #fff; }
+#content:has(.set-tabs) .panel { background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: 1.5rem; padding: var(--ds-sp-6) var(--ds-sp-8); margin-bottom: var(--ds-sp-6); box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, .25); }
+#content:has(.set-tabs) .panel h3 { font-size: var(--ds-fs-20); font-weight: 700; margin: 0 0 var(--ds-sp-4); }
+#content:has(.set-tabs) .panel .hint, #content:has(.set-tabs) .panel p.hint { color: var(--ds-text-3); font-size: var(--ds-fs-13); line-height: 1.8; margin: 0 0 var(--ds-sp-3); }
+#content:has(.set-tabs) .zg-gfx-all, #content:has(.set-tabs) .toggle:has(select) { display: grid; grid-template-columns: 1fr 15rem; grid-template-areas: "lbl ctl" "hint hint"; gap: .25rem var(--ds-sp-6); align-items: center; padding: var(--ds-sp-4) 0; margin: 0; border-bottom: 1px solid var(--ds-border); }
+#content:has(.set-tabs) .zg-gfx-all .lbl { grid-area: lbl; font-size: var(--ds-fs-16); font-weight: 600; }
+#content:has(.set-tabs) .zg-gfx-all > select { grid-area: ctl; width: 100%; }
+#content:has(.set-tabs) .zg-gfx-all > .hint { grid-area: hint; margin: 0; }
+#content:has(.set-tabs) .zg-gfx-all > .toggle { grid-column: 1 / -1; }
+#content:has(.set-tabs) .field, #content:has(.set-tabs) select { background: #0a1020; border: 1px solid var(--ds-border); border-radius: var(--ds-r-control); padding: .625rem .875rem; }
+#content:has(.set-tabs) .field:focus, #content:has(.set-tabs) select:focus { border-color: var(--ds-accent-hover); }
+#content:has(.set-tabs) .btn { border-radius: 62rem; }
+#content:has(.set-tabs) .toggle { padding: .375rem 0; font-size: var(--ds-fs-16); }
+input[type="checkbox"] { accent-color: var(--ds-accent-hover); inline-size: 1.125rem; block-size: 1.125rem; }
+details.adv { margin-top: var(--ds-sp-4); border: 1px solid var(--ds-border); border-radius: var(--ds-r-box); padding: .25rem var(--ds-sp-4); background: rgba(255, 255, 255, .02); }
+
+/* game shelf (home) */
+.zps-tabs button, .zps-pill { border-radius: 62rem; }
+.zps-tabs button.on, .zps-pill.on { background: #fff; color: #0a1020; }
+.zps-art { border-radius: 1.5rem; box-shadow: 0 .75rem 2rem rgba(0, 0, 0, .45); }
+.zps-tile.on { outline: 0; transform: scale(1.1); }
+.zps-tile.on .zps-art { box-shadow: 0 0 0 .1875rem #fff, 0 1rem 2.5rem rgba(37, 99, 235, .55); }
+.zps-herobadge, .zps-badge { border-radius: 62rem; backdrop-filter: blur(.5rem); background: rgba(7, 11, 23, .7); }
+.zps-info h1 { font-weight: 800; letter-spacing: -.01em; }
+.card { border-radius: 1.25rem; background: var(--ds-surface); }
+.card:hover, .card:focus-visible { transform: translateY(-.25rem); box-shadow: 0 1rem 2rem rgba(0, 0, 0, .4); }
+
+/* dialogs */
+.modal, .dlg, .gh-dialog { border-radius: 1.5rem; background: #0e1527; border: 1px solid var(--ds-border); box-shadow: 0 2rem 4rem rgba(0, 0, 0, .55); }
+#content:has(.set-tabs) .zg-gfx-all > .toggle { white-space: nowrap; font-weight: 600; }
+#content:has(.set-tabs) .zg-gfx-row { display: grid; grid-template-columns: 1fr 5rem 15rem; gap: var(--ds-sp-3); align-items: center; padding: .5rem 0; }
+#content:has(.set-tabs) { margin-inline: auto; }

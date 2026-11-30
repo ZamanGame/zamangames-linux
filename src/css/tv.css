@@ -1,0 +1,79 @@
+/* Zaman Games TV mode (10-foot). Loaded after every other sheet.
+   All lengths are rem. On a TV the root size follows the screen height: 1rem = 20px at 1080p, 40px at 4K,
+   so every component that already uses rem (dialogs, needs page, buttons) grows with it. */
+:root {
+  --tv-ring-w: 0.25rem;      /* focus ring thickness */
+  --tv-ring-gap: 0.1875rem;  /* gap between the control and the ring; the gap itself shows the dark page background */
+  --tv-ring: #ffffff;        /* ring colour: 15:1 on the navy background */
+  --tv-tile-w: 11.5rem;
+  --tv-tile-gap: 1.25rem;
+  --tv-text: 1.2rem;         /* body text: 24px at 1080p */
+  --tv-text-small: 1.1rem;   /* 22px at 1080p, the smallest text allowed */
+  --tv-hair: 0.0625rem;      /* hairline border: 1.25px at 1080p, 2.5px at 4K */
+  --tv-edge: 4vw;            /* safe area at the screen edge */
+  --tv-key-h: 3.25rem;
+}
+html:has(body.bp), html[data-ui-scale="tv"] { font-size: calc(100vh / 54); }
+
+/* focus ring: solid, thick, with a dark gap so it stays visible on any cover and on the accent colour */
+html:has(body.bp) :focus-visible, html[data-ui-scale="tv"] :focus-visible,
+#f4bp .f4-tile.f4-on, #f4bp .f4-key:focus {
+  outline: var(--tv-ring-w) solid var(--tv-ring); outline-offset: var(--tv-ring-gap);
+}
+#f4bp .f4-tile.f4-on, #f4bp .f4-tile:focus-visible { border-radius: var(--ds-r-box, 0.5rem); }
+
+#f4bp { font-size: var(--tv-text); }
+#f4bp .f4-top { height: 6.5rem; padding: 0 var(--tv-edge); gap: 1rem; }
+#f4bp .f4-hero { height: 17rem; padding: 0 var(--tv-edge); }
+#f4bp .f4-sh { margin-inline: var(--tv-edge); }
+#f4bp .f4-row { gap: var(--tv-tile-gap); padding: 1.5rem var(--tv-edge) 1.75rem; }
+#f4bp .f4-tile { --w: var(--tv-tile-w); }
+#f4bp .f4-name { font-size: var(--tv-text-small); }
+#f4bp .f4-q, #f4bp .f4-exit, #f4bp .f4-needs { background: var(--ds-surface); border: var(--tv-hair) solid var(--ds-border); border-radius: var(--ds-r-control); padding: 0.5rem 1.25rem; min-height: var(--tv-key-h); color: var(--ds-text); font: inherit; cursor: pointer; display: flex; gap: 0.5rem; align-items: center; justify-content: center; }
+#f4bp .f4-q { min-width: 14rem; justify-content: flex-start; color: var(--ds-text-2); }
+#f4bp .f4-needs:hover { background: var(--ds-surface-hover); }
+#f4bp .f4-foot { font-size: var(--tv-text-small); padding: 0.875rem var(--tv-edge); gap: 1.5rem; }
+#f4bp .f4-foot kbd { min-width: 2.25rem; padding: 0.125rem 0.625rem; }
+#f4bp .f4-key { min-height: var(--tv-key-h); font-size: 1.25rem; }
+#f4bp .f4-shelves { padding-bottom: 1vh; }
+
+/* dialogs opened from TV mode: bigger buttons, bigger gaps between controls so the ring never touches a neighbour */
+html:has(body.bp) .ds-btn { min-height: var(--tv-key-h); font-size: 1.1rem; padding: 0.5rem 1.75rem; }
+html:has(body.bp) .ds-foot { gap: 1.25rem; }
+html:has(body.bp) .ds-dialog { max-width: min(92vw, 56rem); }
+/* docs/PS5-UI.md: in TV mode the game detail is a full page, not a floating dialog */
+html:has(body.bp) .ds-dialog.zdet-dlg { position: fixed; inset: 0; width: 100%; max-width: none; height: 100%; max-height: none; border-radius: 0; border: 0; }
+html:has(body.bp) .ds-sm { max-width: 36rem; }
+html:has(body.bp) .ds-x { width: 3rem; height: 3rem; }
+
+/* reduced motion */
+.f4-reduce #f4bp * { scroll-behavior: auto !important; }
+
+/* favorite star sat under the tile (no offset); pin it to the cover corner */
+#f4bp .f4-star { top: 0; inset-inline-start: 0; font-size: 1.4rem; margin: 0.5rem; }
+#f4bp .f4-hero { margin-bottom: 0.75rem; }
+#f4bp .f4-tile { text-align: start; }
+html:has(body.bp) .ds-x svg { width: 1.5rem; height: 1.5rem; }
+
+/* v1.0.22: calmer TV home. Smaller hero and tiles so two shelves are visible at 1280x800 and at 1080p;
+   text stays large (10-foot), only the artwork shrinks. */
+:root { --tv-tile-w: 8.5rem; --tv-tile-gap: 1rem; }
+#f4bp .f4-top { height: 4.5rem; }
+#f4bp .f4-hero { height: 10rem; margin-bottom: 0.5rem; }
+#f4bp .f4-info h1 { font-size: 2.2rem; margin: 0.15em 0; }
+#f4bp .f4-sh { margin-top: 0.4rem; margin-bottom: 0; }
+#f4bp .f4-row { padding: 1rem var(--tv-edge) 1.25rem; }
+
+/* v1.0.22: TV game page (10-foot). Big cover on one side, large calm facts on the other, a wide action
+   bar at the bottom. Same navy look as the home; nothing new on screen, only larger and better placed. */
+html:has(body.bp) .zdet-dlg .ds-head { padding: 1.25rem var(--tv-edge); }
+html:has(body.bp) .zdet-dlg .ds-title { font-size: 2.4rem; font-weight: 600; }
+html:has(body.bp) .zdet-dlg .ds-body { padding: 1.5rem var(--tv-edge); display: flex; align-items: flex-start; }
+html:has(body.bp) .zdet { grid-template-columns: 20rem 1fr; gap: 3rem; width: 100%; }
+html:has(body.bp) .zdet .art { border-radius: var(--ds-r-box); font-size: 5rem; }
+html:has(body.bp) .zdet-info { gap: 1.25rem; font-size: var(--tv-text); }
+html:has(body.bp) .zdet .kv { gap: 0.75rem 2rem; font-size: var(--tv-text); }
+html:has(body.bp) .zdet .kv dt { font-size: var(--tv-text-small); }
+html:has(body.bp) .zdet details > summary { font-size: var(--tv-text); min-height: var(--tv-key-h); display: flex; align-items: center; padding: 0 1.25rem; }
+html:has(body.bp) .zdet-dlg .ds-foot { padding: 1.25rem var(--tv-edge); gap: 1.5rem; justify-content: flex-start; }
+html:has(body.bp) .zdet-dlg .ds-foot .ds-btn { min-width: 11rem; font-size: 1.3rem; }

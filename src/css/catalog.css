@@ -1,0 +1,25 @@
+.cat h2{margin:0 0 var(--ds-sp-3)}
+.cat-box{background:var(--ds-surface);border:1px solid var(--ds-border,rgba(181,220,255,.14));border-radius:var(--ds-r-box,.75rem);padding:var(--ds-sp-4);margin-bottom:var(--ds-sp-4)}
+.cat-box h3{margin:0 0 var(--ds-sp-2);font-size:var(--ds-fs-16)}
+.cat-row{display:flex;gap:var(--ds-sp-2);flex-wrap:wrap;align-items:center}
+.cat-row .field{flex:1 1 16rem;min-width:0}
+.cat-url{direction:ltr;text-align:left}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:var(--ds-sp-3);margin-top:var(--ds-sp-3)}
+.cat-card{background:var(--ds-surface-hover);border-radius:var(--ds-r-box,.75rem);padding:var(--ds-sp-3);display:flex;flex-direction:column;gap:var(--ds-sp-2)}
+.cat-card .art{aspect-ratio:1/1;border-radius:var(--ds-r-box,.75rem);background:var(--ds-surface) center/contain no-repeat;display:flex;align-items:center;justify-content:center;color:var(--ds-text-2);font-size:var(--ds-fs-12);text-align:center;padding:var(--ds-sp-2)}
+.cat-card .art.has span{display:none}
+.cat-card .tag{align-self:flex-start;background:var(--ds-surface);border-radius:var(--ds-r-control);padding:.1rem .6rem;font-size:var(--ds-fs-12);color:var(--ds-text-2)}
+.cat-card b{font-size:var(--ds-fs-14)}
+.cat-card .hint{margin:0;font-size:var(--ds-fs-12)}
+.cat-job{display:grid;gap:var(--ds-sp-2);padding:var(--ds-sp-2) 0;border-top:1px solid var(--ds-border,rgba(181,220,255,.14))}
+.cat-job:first-child{border-top:0}
+.cat-job .nm{direction:ltr;text-align:right;overflow-wrap:anywhere;font-size:var(--ds-fs-14)}
+.cat-bar{height:.5rem;border-radius:.25rem;background:var(--ds-surface);overflow:hidden}
+.cat-bar i{display:block;height:100%;background:var(--ds-accent,#0465a6);width:0}
+.cat-msg{font-size:var(--ds-fs-14);color:var(--ds-text-2)}
+.cat-msg.bad{color:var(--ds-bad)}
+.cat-chips{display:flex;flex-wrap:wrap;gap:var(--ds-sp-2);margin:var(--ds-sp-3) 0}
+.cat-chips .chip{background:var(--ds-surface);border:1px solid var(--ds-border);border-radius:var(--ds-r-control);padding:.35rem .9rem;color:var(--ds-text);font:inherit;font-size:var(--ds-fs-12);cursor:pointer}
+.cat-chips .chip:hover{background:var(--ds-surface-hover)}
+.cat-chips .chip.on{background:var(--ds-accent);border-color:var(--ds-accent);color:var(--ds-on-accent,#fff)}
+.cat-tiles{margin-top:var(--ds-sp-3)}

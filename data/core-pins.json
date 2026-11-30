@@ -1,0 +1,68 @@
+{
+  "_comment": "RetroArch core restore zips shipped inside the app (data/cores/). Extracted from the pinned official RetroArch_cores.7z (stable 1.22.2) - the same archive the runtime installer and the Full bundle use (see data/emulator-pins.json, retroarch). Cores are emulator code (GPL), not BIOS; the Full edition already bundles the same dlls. The restore target is userData\\Cores, so it needs no admin rights and survives app updates. Since v1.0.8 the Sony cores (pcsx_rearmed, pcsx2, ppsspp, rpcs3, mednafen_psx_hw) are shipped again, taken from the official libretro buildbot nightly channel on 2026-11-27 (zip sha256 pinned per entry). Other heavy cores (azahar/xenia_edge/flycast/mupen64plus_next) restore on first launch via data/core-nightly-pins.json.",
+  "source": {
+    "url": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch_cores.7z",
+    "sha256": "86b871e11b9b4772ac644b40a38f2c8e9449da1f355eae7da08aa061148547b0"
+  },
+  "cores": {
+    "pcsx_rearmed_libretro.dll": {
+      "zip": "pcsx_rearmed_libretro.dll.zip",
+      "sha256": "aa66014fe26fb30f2f67a37568ffbc2ac12b85f659abe313315aa254bd264e35",
+      "bytes": 850521
+    },
+    "genesis_plus_gx_libretro.dll": {
+      "zip": "genesis_plus_gx_libretro.dll.zip",
+      "sha256": "1254ca06e76f73384158025e7f79248ea3d9c399b88a43aaaf9e719181344394",
+      "bytes": 869166
+    },
+    "snes9x_libretro.dll": {
+      "zip": "snes9x_libretro.dll.zip",
+      "sha256": "65ae6ee56fc7a0f4af300ec5acedcad07b24f95cca5a6cc814c2e7d1746cab75",
+      "bytes": 930541
+    },
+    "fceumm_libretro.dll": {
+      "zip": "fceumm_libretro.dll.zip",
+      "sha256": "898ac45f318c1bff2a4f664fca09838bad0959432e41c0a88bd004630b4483c5",
+      "bytes": 460157
+    },
+    "mgba_libretro.dll": {
+      "zip": "mgba_libretro.dll.zip",
+      "sha256": "6f46c0ba01a56b4cc21e5118c6605ab6db331f4f7d800b18b547a39145e91590",
+      "bytes": 466540
+    },
+    "melonds_libretro.dll": {
+      "zip": "melonds_libretro.dll.zip",
+      "sha256": "005e372da41910138eeb7d72e227f86509e30054434cc722bfe888d304a3c65f",
+      "bytes": 1194658
+    },
+    "stella_libretro.dll": {
+      "zip": "stella_libretro.dll.zip",
+      "sha256": "a4897ca7eef466eb82607ae703a49588ea075d27981419ab2fd650a6c9f7c430",
+      "bytes": 1431763
+    },
+    "pcsx2_libretro.dll": {
+      "zip": "pcsx2_libretro.dll.zip",
+      "sha256": "7bc9645098eb01df63d3909ce18465b893569d3d4a3ec9c18842466b50301831",
+      "bytes": 3288262
+    },
+    "ppsspp_libretro.dll": {
+      "zip": "ppsspp_libretro.dll.zip",
+      "sha256": "c35138e52c1499cf9d719c961aa5ed6d42eb934a825e9dba6d0d1bb0ddc50eef",
+      "bytes": 6778464
+    },
+    "rpcs3_libretro.dll": {
+      "zip": "rpcs3_libretro.dll.zip",
+      "sha256": "ee6831756402362a90ed54aea7326c8bf471a6627de66d76f56c3a1a1fa1952e",
+      "bytes": 35320199
+    },
+    "mednafen_psx_hw_libretro.dll": {
+      "zip": "mednafen_psx_hw_libretro.dll.zip",
+      "sha256": "3218001604ad6f3968633e92c36f532ebb807b606c6616f133feaee1fd7f7cd0",
+      "bytes": 4452986
+    }
+  },
+  "sourceNightly": {
+    "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/ (retrieved 2026-11-27; the vendored zip in data/cores/ is the pin, the nightly URL is mutable)",
+    "note": "rpcs3, xenia_edge and azahar cores ship on the nightly buildbot only. rpcs3: docs.libretro.com/library/rpcs3/ (follows upstream RPCS3 releases, GPLv2). xenia_edge: docs.libretro.com/library/xenia_edge/ (follows xenia-edge, BSD, experimental). azahar: docs.libretro.com/library/azahar/ (official Azahar port, GPLv2+)."
+  }
+}

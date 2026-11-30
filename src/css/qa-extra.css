@@ -1,0 +1,16 @@
+/* qa-extra.css — small scoped fixes from the QA scaling package (pkg/qa-scaling).
+   Owns no base styles; only narrow overrides that should move into the owning
+   feature css once the integrator accepts them. */
+
+/* Library filter bar: keep one row at 1366 (wraps once body text went 15px -> 1rem).
+   Controls may shrink; the spacer and count absorb the slack. Below 72rem the bar
+   genuinely cannot fit, so wrapping is allowed again. */
+.f1bar { flex-wrap: nowrap; }
+.f1bar .f1ctl { min-width: 0; max-width: 12rem; flex: 0 1 auto; text-overflow: ellipsis; }
+.f1bar .f1count { white-space: nowrap; }
+.f1bar .f1size { flex: 0 1 auto; min-width: 0; }
+.f1bar .f1size-lbl { white-space: nowrap; }
+@media (max-width: 72rem) {
+  .f1bar { flex-wrap: wrap; }
+}
+.f1bar .f1fav { white-space: nowrap; flex: 0 0 auto; }

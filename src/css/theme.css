@@ -1,0 +1,327 @@
+/* ==========================================================================
+   Zaman Games - Design tokens + theme overrides (U1 design system)
+   Direction: premium cinematic TV launcher. Deep navy base, glass panels,
+   blue accent with warm gold CTA, cover-art first, Arabic RTL first.
+   Load order: this file must be the LAST stylesheet in index.html so it
+   overrides app.css and feature css at equal specificity.
+   Everything is driven by CSS custom properties: the onboarding themes
+   (html[data-theme="light"|"contrast"]) keep working because component
+   rules below reference tokens, never hardcoded colors.
+   ========================================================================== */
+
+:root {
+  /* --- Color: surfaces (deep navy + glass) ------------------------------- */
+  --zg-bg:            #070d1f;
+  --zg-bg-elev:       #0a1128;
+  --zg-glass:         rgba(18, 32, 61, .60);
+  --zg-glass-2:       rgba(28, 44, 80, .55);
+  --zg-line:          rgba(255, 255, 255, .15);
+  --zg-line-strong:   rgba(255, 255, 255, .28);
+
+  /* --- Color: text -------------------------------------------------------- */
+  --zg-text:          #ffffff;
+  --zg-mute:          #aeb9d1;
+  --zg-faint:         #6c7a96;
+
+  /* --- Color: brand / state ------------------------------------------------- */
+  --zg-accent:        #2f8cff;   /* primary blue */
+  --zg-accent-2:      #7b4dff;   /* violet */
+  --zg-teal:          #1fb8a6;
+  --zg-warm:          #e5532d;
+  --zg-accent-soft:   rgba(47, 140, 255, .18);
+  --zg-gold:          #e8b866;   /* CTA + favorites */
+  --zg-on-gold:       #241a06;
+  --zg-ok:            #4ade80;
+  --zg-bad:           #f87171;
+
+  /* --- Radii ------------------------------------------------------------------ */
+  --zg-r-sm: 0.5rem;
+  --zg-r-md: 0.875rem;
+  --zg-r-lg: 1rem;
+  --zg-r-xl: 1.75rem;
+  --zg-r-pill: 62.4375rem;
+
+  /* --- Shadows / glows ----------------------------------------------------------- */
+  --zg-shadow-1: 0 0.125rem 0.375rem rgba(2, 6, 18, .35);
+  --zg-shadow-2: 0 0.625rem 1.625rem rgba(2, 6, 18, .45);
+  --zg-shadow-3: 0 1.5rem 3.75rem rgba(2, 6, 18, .60);
+  --zg-glow-accent: 0 0 0 0.1875rem rgba(47, 140, 255, .40), 0 1.125rem 2.625rem rgba(2, 6, 18, .60);
+
+  /* --- Spacing scale ----------------------------------------------------------------- */
+  --zg-sp-1: 0.25rem;
+  --zg-sp-2: 0.5rem;
+  --zg-sp-3: 0.75rem;
+  --zg-sp-4: 1rem;
+  --zg-sp-5: 1.5rem;
+  --zg-sp-6: 2rem;
+  --zg-sp-7: 3rem;
+
+  /* --- Typography ------------------------------------------------------------------------ */
+  /* Latin glyphs come from Inter; Arabic glyphs fall through to Cairo.
+     Tajawal is available for denser body text via --zg-font-body-alt. */
+  --zg-font-ui:    "IBM Plex Sans Arabic", "Segoe UI", "Tahoma", system-ui, sans-serif;
+  --zg-font-display: "IBM Plex Sans Arabic", "Segoe UI", system-ui, sans-serif;
+  --zg-fs-xs: max(0.75rem, 12px);
+  --zg-fs-sm: max(0.8125rem, 12px);
+  --zg-fs-md: 1rem;
+  --zg-fs-lg: 1.25rem;
+  --zg-fs-xl: 1.5rem;
+  --zg-fs-xxl: 2rem;
+  --zg-lh-tight: 1.25;
+
+  /* --- Motion ------------------------------------------------------------------------------ */
+  --zg-ease-out:    cubic-bezier(.22, .61, .21, 1);
+  --zg-ease-spring: cubic-bezier(.34, 1.4, .44, 1);
+  --zg-dur-fast:   150ms;
+  --zg-dur-med:    240ms;
+  --zg-dur-slow:   380ms;
+
+  /* --- Aliases: the tokens app.css and feature css already consume ---------------------------- */
+  --bg:     var(--zg-bg);
+  --panel:  var(--zg-glass);
+  --panel2: var(--zg-glass-2);
+  --line:   var(--zg-line);
+  --text:   var(--zg-text);
+  --mute:   var(--zg-mute);
+  --accent: var(--zg-accent);
+  --accent2: var(--zg-accent-2);
+  --r: var(--zg-r-lg);
+}
+
+/* ==========================================================================
+   Component polish overrides (reference tokens only, theme-safe)
+   ========================================================================== */
+
+html, body {
+  font-family: var(--zg-font-ui);
+  font-size: var(--zg-fs-md);
+  letter-spacing: .01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .brand, .stat b {
+  font-family: var(--zg-font-display);
+  letter-spacing: 0;
+}
+
+/* Cinematic backdrop: deep navy with a blue-violet wave glow and a warm
+   gold streak along the bottom edge. */
+body {
+  background:
+    radial-gradient(75rem 32.5rem at 82% 108%, rgba(232, 184, 102, .14), transparent 55%),
+    radial-gradient(93.75rem 38.75rem at 50% 118%, rgba(47, 140, 255, .20), transparent 60%),
+    radial-gradient(62.5rem 32.5rem at 105% -8%, rgba(123, 77, 255, .14), transparent 55%),
+    linear-gradient(180deg, var(--zg-bg-elev), var(--zg-bg));
+}
+
+/* --- Sidebar ----------------------------------------------------------------------------- */
+#side {
+  background: linear-gradient(180deg, var(--zg-glass), rgba(10, 17, 40, .75));
+  backdrop-filter: none;
+  padding: var(--zg-sp-4) var(--zg-sp-3);
+  gap: var(--zg-sp-3);
+}
+.brand {
+  font-size: var(--zg-fs-lg);
+  font-weight: 800;
+}
+.navbtn {
+  border-radius: var(--zg-r-pill);
+  padding: 0.625rem var(--zg-sp-4);
+  transition: background var(--zg-dur-fast) var(--zg-ease-out),
+              color var(--zg-dur-fast) var(--zg-ease-out),
+              transform var(--zg-dur-fast) var(--zg-ease-out),
+              box-shadow var(--zg-dur-fast) var(--zg-ease-out);
+}
+.navbtn:hover { transform: translateX(0.125rem); }
+[dir="rtl"] .navbtn:hover { transform: translateX(-0.125rem); }
+/* Active nav item: filled blue pill with an icon, launcher style */
+.navbtn.active {
+  background: linear-gradient(90deg, var(--accent), #1f6fe0);
+  color: #fff;
+  box-shadow: none;
+}
+.navbtn .cnt {
+  background: rgba(255, 255, 255, .10);
+  border-radius: var(--zg-r-pill);
+}
+
+/* --- Top bar -------------------------------------------------------------------------------- */
+#top {
+  padding: var(--zg-sp-4) var(--zg-sp-5);
+  background: var(--ds-bg, var(--zg-bg));
+  backdrop-filter: none;
+}
+#search, select, .field {
+  background: rgba(7, 13, 31, .55);
+  border-radius: var(--zg-r-pill);
+  transition: border-color var(--zg-dur-fast) var(--zg-ease-out),
+              box-shadow var(--zg-dur-fast) var(--zg-ease-out);
+}
+.field { border-radius: var(--zg-r-md); }
+#search:focus, select:focus, .field:focus {
+  border-color: var(--accent);
+  box-shadow: none;
+}
+
+/* --- Buttons ------------------------------------------------------------------------------------ */
+.btn {
+  border-radius: var(--ds-r-control, 0.75rem);
+  font-weight: 700;
+  transition: filter var(--zg-dur-fast) var(--zg-ease-out),
+              transform var(--zg-dur-fast) var(--zg-ease-spring),
+              box-shadow var(--zg-dur-fast) var(--zg-ease-out);
+}
+.btn:hover { transform: translateY(-1px); box-shadow: none; }
+.btn:active { transform: translateY(0); }
+.btn.ghost {
+  background: var(--ds-surface, var(--zg-bg-elev));
+  border: 1px solid var(--ds-border, var(--zg-line));
+  backdrop-filter: none;
+}
+/* Primary CTA: warm gold. The html[data-theme] / html:not([data-theme]) pair
+   keeps this above onboarding.css theme rules at equal-or-later precedence. */
+html[data-theme] .btn.big, html:not([data-theme]) .btn.big {
+  background: linear-gradient(90deg, var(--zg-gold), #d99f45);
+  color: var(--zg-on-gold);
+  box-shadow: none;
+}
+.btn.big:hover { box-shadow: none; }
+
+/* --- Stats / glass panels --------------------------------------------------------------------------- */
+.stat, .panel, details.pg {
+  background: var(--ds-surface, var(--zg-bg-elev));
+  border: 1px solid var(--ds-border, var(--zg-line));
+  backdrop-filter: none;
+  border-radius: var(--zg-r-lg);
+  box-shadow: none;
+}
+.stat {
+  transition: transform var(--zg-dur-med) var(--zg-ease-out),
+              box-shadow var(--zg-dur-med) var(--zg-ease-out);
+}
+.stat:hover { transform: translateY(-0.125rem); box-shadow: none; }
+.stat b { font-size:2rem; }
+
+/* --- Cover-art-first game grid --------------------------------------------------------------------------- */
+#content { padding: var(--zg-sp-5) var(--zg-sp-6); }
+.grid {
+  grid-template-columns: repeat(auto-fill, minmax(11.25rem, 1fr));
+  gap: var(--zg-sp-5);
+}
+.card {
+  border-radius: var(--zg-r-lg);
+  border: 1px solid var(--zg-line);
+  background: var(--ds-surface, var(--zg-bg-elev));
+  backdrop-filter: none;
+  box-shadow: none;
+  transition: transform var(--zg-dur-med) var(--zg-ease-spring),
+              border-color var(--zg-dur-med) var(--zg-ease-out),
+              box-shadow var(--zg-dur-med) var(--zg-ease-out);
+}
+/* Strong launcher focus state: brighter border, scale, glow */
+.card:hover, .card:focus-visible {
+  transform: translateY(-0.375rem) scale(1.05);
+  border-color: var(--accent);
+  box-shadow: none;
+}
+/* Cover fills the card top; a soft gradient keeps badges/titles legible */
+.card .art {
+  border-start-start-radius: var(--zg-r-lg);
+  border-start-end-radius: var(--zg-r-lg);
+}
+.card .art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(4, 8, 20, .55) 100%);
+  pointer-events: none;
+}
+.card .art .badge {
+  z-index: 1;
+  background: rgba(7, 13, 31, .60);
+  backdrop-filter: none;
+  border: 1px solid var(--zg-line);
+  border-radius: var(--zg-r-pill);
+  font-weight: 700;
+}
+.card .meta { padding: var(--zg-sp-3) var(--zg-sp-4); }
+.card .meta .t { font-size:0.875rem; font-weight: 700; }
+.star {
+  z-index: 2;
+  backdrop-filter: none;
+  transition: transform var(--zg-dur-fast) var(--zg-ease-spring),
+              color var(--zg-dur-fast) var(--zg-ease-out);
+}
+.star:hover { transform: scale(1.2); }
+.star.on { color: var(--zg-gold); }
+
+/* --- Dialogs ------------------------------------------------------------------------------------------------- */
+.dlg {
+  background: var(--ds-surface, var(--zg-bg-elev));
+  border: 1px solid var(--ds-border, var(--zg-line));
+  backdrop-filter: none;
+  border-radius: var(--zg-r-xl);
+  box-shadow: none;
+}
+#modal { backdrop-filter: none; background: rgba(3, 6, 15, .60); }
+.pill { border-radius: var(--zg-r-pill); }
+
+/* --- Toast / scrollbars ---------------------------------------------------------------------------------------- */
+#toast {
+  background: var(--ds-surface-hover, var(--zg-bg-elev));
+  backdrop-filter: none;
+  border-radius: var(--zg-r-pill);
+  box-shadow: none;
+}
+::-webkit-scrollbar { width: 0.625rem; height: 0.625rem; }
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, .16);
+  border-radius: var(--zg-r-pill);
+  border: 0.125rem solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, .30); background-clip: content-box; }
+
+/* --- Motion: reveal animation for rendered views ------------------------------------------------------------------ */
+@keyframes zg-fade-up {
+  from { opacity: 0; transform: translateY(0.75rem); }
+  to   { opacity: 1; transform: none; }
+}
+#content > * { animation: zg-fade-up var(--zg-dur-slow) var(--zg-ease-out); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* --- Big Picture mode inherits the polish --------------------------------------------------------------------------- */
+body.bp .card:focus-visible, body.bp .card:hover {
+  transform: scale(1.08);
+  border-color: var(--accent);
+  box-shadow: none;
+}
+
+
+/* ---- unified button system: one height/radius/padding scale for every button ----
+   Primary = accent fill (.btn), secondary = ghost (.btn.ghost), sizes .sm / .big. */
+.btn { min-height: 2.5rem; padding: var(--ds-sp-2, 0.5rem) var(--ds-sp-5, 1.25rem); display: inline-flex; align-items: center; justify-content: center; gap: var(--ds-sp-2, 0.5rem); font-size: var(--ds-fs-16, 1rem); }
+.btn.sm { min-height: 2rem; padding: var(--ds-sp-1, 0.25rem) var(--ds-sp-4, 1rem); font-size: var(--ds-fs-13, 0.8125rem); }
+.btn.big { min-height: 3rem; padding: var(--ds-sp-3, 0.75rem) var(--ds-sp-8, 2rem); font-size: var(--ds-fs-20, 1.25rem); }
+
+/* ---- collapsible advanced options ---- */
+details.adv { margin-top: 0.375rem; }
+details.adv > summary { cursor: pointer; color: var(--ds-text-2, #a2b4c9); font-weight: 600; font-size: var(--ds-fs-14, 0.875rem); padding: 0.25rem 0; user-select: none; }
+details.adv > summary:hover { color: var(--ds-text, #eaf2fb); }
+details.adv[open] > summary { margin-bottom: 0.375rem; }
+
+/* Foldable sections: one visible chevron that turns when open, keyboard/pad focus ring, and no scroll jump under the pointer. */
+details.adv > summary, details.pg > summary, details.sysacc > summary, details.c1-guide > summary, details.zdet-adv > summary { list-style: none; display: flex; align-items: center; gap: 0.5rem; cursor: pointer; }
+details.adv > summary::-webkit-details-marker, details.pg > summary::-webkit-details-marker, details.sysacc > summary::-webkit-details-marker, details.c1-guide > summary::-webkit-details-marker, details.zdet-adv > summary::-webkit-details-marker { display: none; }
+details.adv > summary::after, details.pg > summary::after, details.sysacc > summary::after, details.c1-guide > summary::after, details.zdet-adv > summary::after { content: ""; flex: none; width: 0.45rem; height: 0.45rem; border: solid currentColor; border-width: 0 0.125rem 0.125rem 0; transform: rotate(45deg); transition: transform var(--ds-t, .15s) ease; margin-inline-start: 0.25rem; }
+details[open] > summary::after { transform: rotate(-135deg); }
+details > summary:focus-visible { outline: 0.125rem solid var(--ds-accent, #2f8cff); outline-offset: 0.125rem; border-radius: 0.375rem; }
+details { overflow-anchor: none; }
+html, body, #content, .panel, #sbBody { overflow-anchor: none; }

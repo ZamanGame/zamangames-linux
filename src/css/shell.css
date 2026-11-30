@@ -1,0 +1,264 @@
+/* =====================================================================
+   OWNER: U4 — Shell polish (sidebar, header, grid, stats, settings,
+   buttons, toast, scrollbars). Overrides only: every ID, class and
+   behavior from app.css stays intact. All colors derive from the theme
+   variables, so dark / light / high-contrast themes keep working.
+   ===================================================================== */
+
+/* ---- global ambience ------------------------------------------------ */
+body{background:var(--bg)}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(58% 42% at 88% -6%, color-mix(in srgb, var(--accent) 15%, transparent), transparent 72%),
+    radial-gradient(46% 38% at -4% 106%, color-mix(in srgb, var(--accent2) 10%, transparent), transparent 70%);
+}
+/* cinematic bottom wave: blue-violet glow with a warm gold streak (Morph mood) */
+body::after{
+  content:"";position:fixed;inset-inline:0;bottom:0;height:36vh;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(125% 95% at 50% 118%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 66%),
+    radial-gradient(55% 50% at 76% 116%, color-mix(in srgb, #e8b866 15%, transparent), transparent 70%),
+    radial-gradient(45% 40% at 18% 120%, color-mix(in srgb, var(--accent2) 12%, transparent), transparent 72%);
+}
+html[data-theme="light"] body::after{opacity:.45}
+html[data-theme="contrast"] body::before,html[data-theme="contrast"] body::after{display:none}
+#app{position:relative;z-index:1}
+::selection{background:color-mix(in srgb, var(--accent) 42%, transparent)}
+:focus-visible{outline:0.125rem solid color-mix(in srgb, var(--accent2) 80%, #fff 0%);outline-offset:0.125rem}
+
+/* ---- scrollbars ----------------------------------------------------- */
+::-webkit-scrollbar{width:0.6875rem;height:0.6875rem}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{
+  background:color-mix(in srgb, var(--line) 78%, var(--accent) 22%);
+  border:0.1875rem solid transparent;background-clip:padding-box;border-radius:0.5rem;
+}
+::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb, var(--accent2) 55%, var(--line) 45%);border:0.1875rem solid transparent;background-clip:padding-box}
+
+/* ---- sidebar -------------------------------------------------------- */
+#side{
+  background:linear-gradient(180deg,
+    color-mix(in srgb, var(--panel) 80%, transparent),
+    color-mix(in srgb, var(--panel) 88%, transparent));
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+  border-inline-end:1px solid color-mix(in srgb, var(--line) 70%, rgba(255,255,255,10%) 30%);
+  padding:1.125rem 0.75rem;gap:0.5rem;
+}
+.brand{padding:0.25rem 0.625rem 1rem;letter-spacing:0.0125rem}
+.brand .logo{filter:none}
+#brandName{
+  background:linear-gradient(100deg, var(--text) 30%, color-mix(in srgb, var(--accent2) 80%, var(--text) 20%));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.navbtn{
+  position:relative;border-radius:0.6875rem;padding:0.625rem 0.75rem;
+  transition:background .16s ease,color .16s ease,box-shadow .16s ease;
+}
+.navbtn:hover{
+  background:color-mix(in srgb, var(--panel2) 80%, var(--accent) 20%);
+  color:var(--text);
+}
+.navbtn.active{
+  background:linear-gradient(90deg,
+    color-mix(in srgb, var(--accent) 32%, transparent),
+    color-mix(in srgb, var(--accent) 6%, transparent));
+  color:var(--text);
+  box-shadow:none;
+}
+.navbtn.active::before{
+  content:"";position:absolute;inset-inline-start:0;top:22%;bottom:22%;width:0.1875rem;
+  border-radius:0.1875rem;background:linear-gradient(180deg,var(--accent),var(--accent2));
+  box-shadow:none;
+}
+.navbtn .cnt{
+  background:color-mix(in srgb, var(--bg) 70%, var(--panel2) 30%);
+  border:1px solid color-mix(in srgb, var(--line) 85%, transparent);
+}
+.navbtn.active .cnt{
+  background:color-mix(in srgb, var(--accent) 26%, var(--bg) 74%);
+  border-color:color-mix(in srgb, var(--accent) 45%, transparent);color:var(--text);
+}
+.sep{background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.side-foot .navbtn{justify-content:flex-start}
+
+/* ---- header --------------------------------------------------------- */
+#top{
+  background:color-mix(in srgb, var(--panel) 62%, transparent);
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+  border-bottom:1px solid color-mix(in srgb, var(--line) 72%, rgba(255,255,255,10%) 28%);
+  padding:0.875rem 1.5rem;
+}
+#search{
+  background:color-mix(in srgb, var(--bg) 82%, var(--panel) 18%);
+  border:1px solid var(--line);border-radius:0.8125rem;padding:0.625rem 1rem;
+  transition:border-color .18s ease,box-shadow .18s ease,background .18s ease;
+}
+#search:hover{border-color:color-mix(in srgb, var(--line) 60%, var(--accent) 40%)}
+#search:focus{
+  border-color:var(--accent);
+  box-shadow:none;
+  background:var(--bg);
+}
+select{
+  background:color-mix(in srgb, var(--bg) 82%, var(--panel) 18%);
+  border:1px solid var(--line);border-radius:0.75rem;cursor:pointer;
+  transition:border-color .16s ease,box-shadow .16s ease;
+}
+select:focus{border-color:var(--accent);box-shadow:none}
+
+/* ---- buttons -------------------------------------------------------- */
+.btn{
+  border-radius:0.75rem;letter-spacing:0.0063rem;
+  transition:transform .14s ease,box-shadow .18s ease,filter .18s ease,background .18s ease,border-color .18s ease;
+  box-shadow:none;
+}
+.btn:hover{filter:brightness(1.1);transform:translateY(-1px);
+  box-shadow:none}
+.btn:active{transform:translateY(0) scale(.97);box-shadow:none}
+.btn.ghost{
+  background:color-mix(in srgb, var(--panel2) 88%, transparent);
+  box-shadow:none;
+}
+.btn.ghost:hover{
+  border-color:color-mix(in srgb, var(--accent) 55%, var(--line) 45%);
+  box-shadow:none;
+}
+.btn.big{
+  background:linear-gradient(95deg,var(--accent),color-mix(in srgb, var(--accent) 62%, var(--accent2) 38%));
+  box-shadow:none;
+}
+.btn.big:hover{box-shadow:none}
+.btn.danger{box-shadow:none}
+.btn.danger:hover{box-shadow:none}
+input[type=checkbox]{accent-color:var(--accent);width:1rem;height:1rem;cursor:pointer}
+
+/* ---- content / headings --------------------------------------------- */
+#content{scroll-behavior:smooth}
+h2{font-weight:750;letter-spacing:0.0094rem}
+.hint{line-height:1.6}
+
+/* ---- stats ---------------------------------------------------------- */
+.stat{
+  position:relative;overflow:hidden;
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+  background:linear-gradient(color-mix(in srgb, var(--panel) 78%, transparent),
+                             color-mix(in srgb, var(--panel) 72%, transparent)) padding-box,
+             linear-gradient(140deg,
+               color-mix(in srgb, var(--accent) 48%, transparent),
+               color-mix(in srgb, var(--accent2) 24%, transparent) 60%,
+               color-mix(in srgb, rgba(255,255,255,16%) 60%, transparent)) border-box;
+  border:1px solid transparent;border-radius:1rem;
+  transition:transform .16s ease,box-shadow .2s ease;
+}
+.stat:hover{transform:translateY(-0.125rem);box-shadow:none}
+.stat b{
+  background:linear-gradient(100deg,var(--text) 20%,color-mix(in srgb, var(--accent2) 85%, var(--text) 15%));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  font-variant-numeric:tabular-nums;
+}
+
+/* ---- game cards (cover-first) --------------------------------------- */
+.card{
+  border-radius:1rem;background:var(--panel);
+  transition:transform .18s cubic-bezier(.2,.7,.3,1.2),border-color .18s ease,box-shadow .22s ease;
+}
+/* one cheap container fade per screen switch instead of animating every card (the stagger
+   replayed on every render and made navigation feel heavy) */
+#content.u4-fade{animation:u4-fade .16s ease-out}
+@keyframes u4-fade{from{opacity:.35}to{opacity:1}}
+.card:hover,.card:focus-visible{transform:scale(1.03);border-color:var(--ds-accent,#2f8cff);box-shadow:none;z-index:2}
+.card:active{transform:scale(1.005)}
+.art{border-start-start-radius:0.875rem;border-start-end-radius:0.875rem;overflow:hidden}
+.card .art .badge{
+  z-index:2;background:rgba(8,10,16,.52);backdrop-filter:none;-webkit-backdrop-filter:none;
+  border:1px solid rgba(255,255,255,.14);letter-spacing:0.0125rem;
+}
+.star{
+  z-index:3;backdrop-filter:none;-webkit-backdrop-filter:none;
+  border:1px solid rgba(255,255,255,.12);
+  transition:transform .14s ease,color .14s ease,background .14s ease;
+}
+.star:hover{transform:scale(1.18);background:rgba(0,0,0,.65)}
+.star.on{color:#fbbf24;text-shadow:none}
+.meta{padding:0.6875rem 0.8125rem}
+.meta .t{font-weight:650;letter-spacing:0.0063rem}
+
+/* ---- empty state ----------------------------------------------------- */
+.empty .big{filter:none;opacity:.9}
+
+/* ---- settings -------------------------------------------------------- */
+.panel{
+  border:1px solid color-mix(in srgb, var(--line) 72%, rgba(255,255,255,12%) 28%);
+  border-radius:1rem;
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+  background:linear-gradient(180deg,
+    color-mix(in srgb, var(--panel) 82%, transparent),
+    color-mix(in srgb, var(--panel) 76%, transparent));
+  box-shadow:none;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.panel:hover{border-color:color-mix(in srgb, var(--line) 70%, var(--accent) 30%)}
+.panel h3{letter-spacing:0.0156rem}
+.field{
+  background:color-mix(in srgb, var(--bg) 82%, var(--panel) 18%);
+  transition:border-color .16s ease,box-shadow .16s ease;
+}
+.field:hover{border-color:color-mix(in srgb, var(--line) 60%, var(--accent) 40%)}
+.field:focus{border-color:var(--accent);box-shadow:none}
+.pill{letter-spacing:0.0125rem;font-weight:600}
+.pill.ok{outline:1px solid color-mix(in srgb, #4ade80 30%, transparent);outline-offset:-1px}
+.pill.bad{outline:1px solid color-mix(in srgb, #f87171 30%, transparent);outline-offset:-1px}
+.sysblock{border-top:1px solid color-mix(in srgb, var(--line) 75%, transparent)}
+details.pg{
+  background:color-mix(in srgb, var(--bg) 75%, var(--panel2) 25%);
+  transition:border-color .18s ease;
+}
+details.pg:hover{border-color:color-mix(in srgb, var(--line) 60%, var(--accent) 40%)}
+details.pg summary{transition:color .15s ease}
+details.pg summary:hover{color:var(--text)}
+
+/* ---- toast ------------------------------------------------------------ */
+#toast{
+  background:var(--ds-surface-hover, color-mix(in srgb, var(--panel2) 82%, transparent));
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+  border:1px solid color-mix(in srgb, var(--line) 70%, var(--accent) 30%);
+  box-shadow:none;
+}
+#toast:not(.hidden){animation:u4-toast-in .28s cubic-bezier(.2,.7,.3,1.2)}
+@keyframes u4-toast-in{from{opacity:0;transform:translate(-50%,0.75rem)}to{opacity:1;transform:translate(-50%,0)}}
+[dir=rtl] #toast:not(.hidden){animation-name:u4-toast-in-rtl}
+@keyframes u4-toast-in-rtl{from{opacity:0;transform:translate(50%,0.75rem)}to{opacity:1;transform:translate(50%,0)}}
+
+/* ---- Big Picture refinements ------------------------------------------ */
+body.bp .card:focus-visible,body.bp .card:hover{
+  box-shadow:none;
+}
+body.bp #top{
+  background:var(--ds-bg, color-mix(in srgb, var(--panel) 70%, transparent));
+  backdrop-filter:none;-webkit-backdrop-filter:none;
+}
+
+/* ---- reduced motion ---------------------------------------------------- */
+@media (prefers-reduced-motion:reduce){
+  .card{animation:none}
+  .card,.btn,.navbtn,.stat,.star{transition:none}
+  .card:hover .art::before{transition:none;transform:translateX(-130%)}
+  #content{scroll-behavior:auto}
+}
+
+/* help page */
+.hlp { max-width: 53.75rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.hlp-sec { margin: 1.5rem 0; padding: 1rem 1.25rem; border: 1px solid rgba(158,190,226,.10); border-radius: 0.5rem; background: #071f45; }
+.hlp-sec h3 { margin: 0 0 0.75rem; font-size: 1.25rem; font-weight: 600; }
+.hlp-steps { margin: 0; padding-inline-start: 1.5rem; line-height: 2; font-size: 1rem; color: #e8edf4; }
+.hlp-act { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; }
+/* sidebar groups: systems and tools collapse under a header */
+.navgrp{margin-top:0.125rem}
+.navgrp-sum{cursor:pointer;list-style:none;display:flex;align-items:center;padding:0.625rem 0.75rem;border-radius:0.6875rem;color:var(--mute);font-weight:700;font-size:0.9375rem}
+.navgrp-sum::-webkit-details-marker{display:none}
+.navgrp-sum::after{content:"";margin-inline-start:auto;border:solid var(--mute);border-width:0 0.125rem 0.125rem 0;padding:0.1875rem;transform:rotate(45deg);transition:transform .15s}
+.navgrp[open] > .navgrp-sum::after{transform:rotate(-135deg)}
+.navgrp-sum:hover{background:color-mix(in srgb, var(--panel2) 80%, var(--accent) 20%);color:var(--text)}
+.navgrp-sum.active{color:var(--accent2)}
+.navgrp .navbtn{margin-inline-start:0.5rem}

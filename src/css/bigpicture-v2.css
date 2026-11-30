@@ -1,0 +1,44 @@
+/* Zaman Games Big Picture v2 (Helper A flat navy pass). Loads AFTER
+   css/bigpicture.css; same selectors win by cascade order. Tokens only
+   (design.css --ds-*): the old glow loops, glass and gradients are gone.
+   What stays: the ambient dim low-saturation backdrop of the focused cover
+   (ui/bigpicture-v2.js) and bigger cover-first tiles. */
+
+/* ---------- ambient backdrop (layer injected by ui/bigpicture-v2.js) ---------- */
+.f4v2-bgimg { position: absolute !important; inset: 0; background-size: cover; background-position: center 20%; filter: brightness(.4) saturate(.35); opacity: 0; transition: opacity var(--ds-t) var(--ds-ease); pointer-events: none; z-index: 0; }
+#f4bp .f4-bg { z-index: 1; } /* flat scrim over the backdrop */
+#f4bp > *:not(.f4v2-bgimg):not(.f4-bg) { z-index: 2; }
+
+/* ---------- typography ---------- */
+#f4bp { -webkit-font-smoothing: antialiased; }
+.f4-brand { font-size: 1.25em; font-weight: 600; }
+.f4-sh { font-size: 1.15em; margin: .9em 4vw .35em; }
+.f4-info h1 { font-size: 2.4em; }
+.f4-star { color: var(--ds-warn); }
+
+/* ---------- tiles: bigger, cover-first, 2px accent outline on focus ---------- */
+.f4-tile { --w: calc(100vh * .19); }
+.f4-tile.f4-on, .f4-tile:focus-visible, .f4-tile:hover { transform: scale(1.06); }
+.f4-row { padding: 2.6vh 4vw 3.2vh; gap: 2.4vh; }
+
+/* shelf entrance: single gentle rise, no looping animation */
+.f4-shelf { animation: f4v2-rise var(--ds-t) var(--ds-ease) both; }
+@keyframes f4v2-rise { from { opacity: 0; transform: translateY(0.25rem); } to { opacity: 1; transform: none; } }
+
+/* ---------- header ---------- */
+.f4-clock { font-weight: 600; }
+
+/* ---------- gamepad hints bar: flat bar, no glass ---------- */
+.f4-foot { font-size: .82em; gap: 2.6vh; }
+.f4-hint kbd { font-size: .95em; }
+.f4-hint { gap: .6em; }
+
+/* ---------- empty state ---------- */
+.f4-empty { font-size: 1.3em; }
+
+/* ---------- reduced motion ---------- */
+.f4-reduce .f4-shelf, .f4-reduce .f4v2-bgimg { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .f4-shelf { animation: none !important; }
+  .f4v2-bgimg { transition: none !important; }
+}

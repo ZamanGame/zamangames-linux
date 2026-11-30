@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "generated": "2026-11-26",
+  "comment": "ZamanGames emulator organization manifest. Only legal content: homebrew, open-source or public test files with verified URLs, hashes and licenses. No copyrighted BIOS, ROM or artwork anywhere in this file.",
+  "dataRoot": {
+    "defaultSubdir": "ZamanGames",
+    "folders": {
+      "roms": "Roms",
+      "bios": "BIOS",
+      "covers": "Covers"
+    }
+  },
+  "platforms": [
+    {
+      "id": "ps2",
+      "name": "PlayStation 2",
+      "nameAr": "بلايستيشن 2",
+      "short": "PS2",
+      "emulatorHint": "PCSX2",
+      "romDir": "Roms/ps2",
+      "romExtensions": [".iso", ".bin", ".cue", ".chd", ".gz", ".elf"],
+      "bios": {
+        "required": true,
+        "homebrewRunsWithoutBios": false,
+        "dir": "BIOS/ps2",
+        "expectedFiles": ["scph*****.bin (dumped from your own PS2 console)"],
+        "openFallback": null,
+        "legalNoteKey": "emulatorPack.bios.ps2.note"
+      },
+      "covers": {
+        "dir": "Covers/ps2",
+        "placeholder": "src/assets/placeholder-covers/ps2.svg"
+      },
+      "homebrew": [
+        {
+          "id": "supertux-ps2",
+          "title": "SuperTux (PS2 port)",
+          "author": "headshot2017 (port), SuperTux team (game)",
+          "license": "GPL-3.0",
+          "licenseUrl": "https://github.com/SuperTux/supertux/blob/master/LICENSE.txt",
+          "sourceUrl": "https://github.com/headshot2017/supertux-ps2/releases/tag/v0.1.1a",
+          "verifiedOn": "2026-11-26",
+          "download": {
+            "type": "zip",
+            "url": "https://github.com/headshot2017/supertux-ps2/releases/download/v0.1.1a/supertux-ps2-usb.zip",
+            "fileName": "supertux-ps2-usb.zip",
+            "sha256": "822b041bbd85bced2ed99e494cd4184bfc5badf9e6be9344f5615de49d6fe70c",
+            "sizeBytes": 9088429,
+            "extractTo": "Roms/ps2/SuperTux",
+            "mainFile": "supertux.elf"
+          },
+          "note": "Full free platformer. Boot supertux.elf from PCSX2 (Run ELF) or from the launcher; its data folder sits next to the ELF."
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "name": "Nintendo Switch",
+      "nameAr": "نينتندو سويتش",
+      "short": "SWITCH",
+      "emulatorHint": "Ryujinx or a maintained Switch emulator with homebrew support",
+      "romDir": "Roms/switch",
+      "romExtensions": [".nro", ".nsp", ".xci", ".nca"],
+      "bios": {
+        "required": true,
+        "homebrewRunsWithoutBios": true,
+        "dir": "BIOS/switch",
+        "expectedFiles": ["keys/prod.keys (dumped from your own console)", "firmware/ (dumped from your own console)"],
+        "openFallback": null,
+        "legalNoteKey": "emulatorPack.bios.switch.note"
+      },
+      "covers": {
+        "dir": "Covers/switch",
+        "placeholder": "src/assets/placeholder-covers/switch.svg"
+      },
+      "homebrew": [
+        {
+          "id": "2048-switch",
+          "title": "2048",
+          "author": "Bernardo Giordano",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/BernardoGiordano/2048/blob/master/LICENSE",
+          "sourceUrl": "https://github.com/BernardoGiordano/2048/releases/tag/1.0.0",
+          "verifiedOn": "2026-11-26",
+          "download": {
+            "type": "raw",
+            "url": "https://github.com/BernardoGiordano/2048/releases/download/1.0.0/2048.nro",
+            "fileName": "2048.nro",
+            "sha256": "ed764af943e4916288ca1b08ec7100c616d23a639ee420071388eb865066a017",
+            "sizeBytes": 1316678,
+            "extractTo": "Roms/switch",
+            "mainFile": "2048.nro"
+          },
+          "note": "Homebrew .nro runs without console keys, so it is the perfect first Switch test."
+        }
+      ]
+    },
+    {
+      "id": "sega",
+      "name": "Sega Genesis / Mega Drive / Master System",
+      "nameAr": "سيجا",
+      "short": "SEGA",
+      "emulatorHint": "Genesis Plus GX or BlastEm",
+      "romDir": "Roms/sega",
+      "romExtensions": [".bin", ".gen", ".md", ".smd", ".sms", ".gg", ".32x", ".chd", ".cue"],
+      "bios": {
+        "required": false,
+        "homebrewRunsWithoutBios": true,
+        "dir": "BIOS/sega",
+        "expectedFiles": [],
+        "openFallback": null,
+        "legalNoteKey": "emulatorPack.bios.sega.note"
+      },
+      "covers": {
+        "dir": "Covers/sega",
+        "placeholder": "src/assets/placeholder-covers/sega.svg"
+      },
+      "homebrew": [
+        {
+          "id": "star-frag-3d-md",
+          "title": "Star Frag 3D",
+          "author": "Haroldo de Oliveira Pinheiro",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/haroldo-ok/star-frag-3d-md/blob/main/LICENSE",
+          "sourceUrl": "https://github.com/haroldo-ok/star-frag-3d-md/releases/tag/v0.1.0",
+          "verifiedOn": "2026-11-26",
+          "download": {
+            "type": "zip",
+            "url": "https://github.com/haroldo-ok/star-frag-3d-md/releases/download/v0.1.0/star_frag_3d_md.v0.1.0.bin.zip",
+            "fileName": "star_frag_3d_md.v0.1.0.bin.zip",
+            "sha256": "fb9b7c370408749128e88efb23e991e330f75ef9d95da0bee5367ddca42440b1",
+            "sizeBytes": 863526,
+            "extractTo": "Roms/sega",
+            "mainFile": "star_frag_3d_md.v0.1.0.bin"
+          },
+          "note": "Original Mega Drive / Genesis homebrew shoot-em-up."
+        },
+        {
+          "id": "sub-rescue",
+          "title": "Sub Rescue",
+          "author": "Haroldo de Oliveira Pinheiro",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/haroldo-ok/sub-rescue/blob/main/LICENSE",
+          "sourceUrl": "https://github.com/haroldo-ok/sub-rescue/releases/tag/v0.3",
+          "verifiedOn": "2026-11-26",
+          "download": {
+            "type": "zip",
+            "url": "https://github.com/haroldo-ok/sub-rescue/releases/download/v0.3/sub_rescue-0.3.zip",
+            "fileName": "sub_rescue-0.3.zip",
+            "sha256": "fabe39d19f3280af06d3bc3058368d5016c9ae7a796319a2f1ecfe89e64b3f69",
+            "sizeBytes": 10157,
+            "extractTo": "Roms/sega",
+            "mainFile": "sub_rescue-0.3.sms"
+          },
+          "note": "Master System homebrew. Runs in any Sega core that supports .sms."
+        }
+      ]
+    },
+    {
+      "id": "atari",
+      "name": "Atari 2600",
+      "nameAr": "أتاري 2600",
+      "short": "A2600",
+      "emulatorHint": "Stella",
+      "romDir": "Roms/atari",
+      "romExtensions": [".a26", ".bin"],
+      "bios": {
+        "required": false,
+        "homebrewRunsWithoutBios": true,
+        "dir": "BIOS/atari",
+        "expectedFiles": [],
+        "openFallback": null,
+        "legalNoteKey": "emulatorPack.bios.atari.note"
+      },
+      "covers": {
+        "dir": "Covers/atari",
+        "placeholder": "src/assets/placeholder-covers/atari.svg"
+      },
+      "homebrew": [
+        {
+          "id": "2048-2600",
+          "title": "2048 (Atari 2600)",
+          "author": "Carlos Duarte do Nascimento (chesterbr)",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/chesterbr/2048-2600/blob/master/LICENSE",
+          "sourceUrl": "https://github.com/chesterbr/2048-2600",
+          "verifiedOn": "2026-11-26",
+          "download": {
+            "type": "raw",
+            "url": "https://raw.githubusercontent.com/chesterbr/2048-2600/master/2048.bin",
+            "fileName": "2048-2600.bin",
+            "sha256": "c85dc2204299b0a29209d3f80ae112678c171dab216719593625647d2436f1e1",
+            "sizeBytes": 2048,
+            "extractTo": "Roms/atari",
+            "mainFile": "2048-2600.bin"
+          },
+          "note": "2 KB homebrew ROM, straight from the author repository."
+        }
+      ]
+    },
+    {
+      "id": "ps1",
+      "name": "PlayStation 1",
+      "nameAr": "بلايستيشن 1",
+      "short": "PS1",
+      "emulatorHint": "DuckStation or PCSX-Redux",
+      "romDir": "Roms/ps1",
+      "romExtensions": [".chd", ".pbp", ".cue", ".bin", ".iso", ".img", ".mdf"],
+      "bios": {
+        "required": true,
+        "homebrewRunsWithoutBios": false,
+        "dir": "BIOS/ps1",
+        "expectedFiles": ["scph****.bin (dumped from your own PS1 console)"],
+        "openFallback": {
+          "id": "openbios-ps1",
+          "title": "OpenBIOS (open-source PS1 BIOS replacement)",
+          "author": "PCSX-Redux authors",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/pcsx-redux/nugget/blob/main/LICENSE",
+          "sourceUrl": "https://pcsx-redux.consoledev.net/openbios/",
+          "verifiedOn": "2026-11-26",
+          "download": {
+            "type": "raw",
+            "url": "https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sony/PlayStation/openbios.bin",
+            "fileName": "openbios.bin",
+            "sha256": "62357c7a9bd88cdccbeb831bd20c4b1f18551e3c13acf466d4e6d636434b348b",
+            "sizeBytes": 524288,
+            "extractTo": "BIOS/ps1",
+            "mainFile": "openbios.bin"
+          },
+          "note": "Boots a large part of the PS1 library and is fine for testing. For full compatibility, dump the BIOS from your own PS1."
+        }
+      },
+      "covers": {
+        "dir": "Covers/ps1",
+        "placeholder": "src/assets/placeholder-covers/ps1.svg"
+      },
+      "homebrew": []
+    },
+    {
+      "id": "psp",
+      "name": "PlayStation Portable",
+      "nameAr": "بلايستيشن بورتابل",
+      "short": "PSP",
+      "emulatorHint": "PPSSPP",
+      "romDir": "Roms/psp",
+      "romExtensions": [".iso", ".cso", ".pbp", ".elf"],
+      "bios": {
+        "required": false,
+        "homebrewRunsWithoutBios": true,
+        "dir": "BIOS/psp",
+        "expectedFiles": [],
+        "openFallback": null,
+        "legalNoteKey": "emulatorPack.bios.psp.note"
+      },
+      "covers": {
+        "dir": "Covers/psp",
+        "placeholder": "src/assets/placeholder-covers/psp.svg"
+      },
+      "homebrew": [
+        {
+          "id": "alex4-psp",
+          "title": "Alex the Allegator 4 (PSP port)",
+          "author": "MK2k (port), Johan Peitz / Free Lunch Design (game)",
+          "license": "GPL-2.0",
+          "licenseUrl": "https://sourceforge.net/projects/allegator/",
+          "sourceUrl": "https://pspdev.github.io/homebrew/",
+          "verifiedOn": "2026-11-26",
+          "download": {
+            "type": "zip",
+            "url": "https://archive.org/download/alex_the_allegator_4_psp_r2-mk2k.7z/alex_the_allegator_4_psp_r2-mk2k.zip",
+            "fileName": "alex_the_allegator_4_psp_r2-mk2k.zip",
+            "sha256": "deb2e72b801b982c2a240462bf09fe137f7a711226ae28a3423c49ef28edcc9e",
+            "sizeBytes": 1190466,
+            "extractTo": "Roms/psp/Alex4",
+            "mainFile": "alex_the_allegator_4_psp_r2-mk2k/EBOOT.PBP"
+          },
+          "note": "Listed in the official pspdev homebrew database (the store PPSSPP itself reads). Hash above matches the database entry. Open the extracted folder in PPSSPP."
+        }
+      ]
+    }
+  ]
+}

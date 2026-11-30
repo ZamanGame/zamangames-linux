@@ -1,0 +1,71 @@
+/* Zaman Games design foundation. Loaded last. Tokens from the flat navy spec + root scaling.
+   Rule: every size in the UI is rem. The root size below makes the whole interface scale for 1366, 1920, 2560 and 3840 px wide windows,
+   Windows display scaling (125/150/200%, which Chromium already folds into CSS pixels) and TV mode (--ds-ui-scale). */
+:root {
+  /* colors */
+  --ds-bg: #02183f; --ds-surface: #071f45; --ds-surface-hover: #0c2a55;
+  --ds-border: rgba(158, 190, 226, .10);
+  --ds-accent: #0465a6; --ds-accent-hover: #0d74ba;           /* ONLY: primary button, active nav bar, progress fill, focus outline */
+  --ds-text: #e8edf4; --ds-text-2: #a2b4c9; --ds-text-3: #8ba0bb;
+  --ds-ok: #3e9b6d; --ds-warn: #c98f2e; --ds-bad: #d97766;
+  --ds-cover-a: #0b2a52; --ds-cover-b: #103258;              /* flat placeholder covers vary only inside this range */
+  /* type scale (rem) */
+  --ds-fs-12: .75rem; --ds-fs-13: .8125rem; --ds-fs-14: .875rem; --ds-fs-16: 1rem; --ds-fs-20: 1.25rem; --ds-fs-24: 1.5rem; --ds-fs-32: 2rem;
+  /* spacing 4/8/12/16/24/32/48 */
+  --ds-sp-1: .25rem; --ds-sp-2: .5rem; --ds-sp-3: .75rem; --ds-sp-4: 1rem; --ds-sp-6: 1.5rem; --ds-sp-8: 2rem; --ds-sp-12: 3rem;
+  --ds-r-control: .375rem; --ds-r-box: .5rem;
+  /* motion */
+  --ds-ease: cubic-bezier(.2, 0, 0, 1); --ds-t-fast: 120ms; --ds-t: 200ms;
+  --ds-font: "IBM Plex Sans Arabic", "Segoe UI", system-ui, sans-serif;
+  --ds-ui-scale: 1;                                          /* 1.25 in TV mode, user setting later */
+  --ds-root: 16px;
+}
+@media (max-width: 1100px) { :root { --ds-root: 14px; } }
+@media (min-width: 1920px) { :root { --ds-root: 18px; } }
+@media (min-width: 2560px) { :root { --ds-root: 24px; } }
+@media (min-width: 3200px) { :root { --ds-root: 32px; } }
+html { font-size: calc(var(--ds-root) * var(--ds-ui-scale)); }
+html[data-ui-scale="tv"] { --ds-ui-scale: 1.25; }
+body { font-family: var(--ds-font); }
+/* images and svg stay sharp at any size: vector icons scale with rem, bitmaps are never stretched */
+img, svg { image-rendering: auto; }
+:focus-visible { outline: 0.125rem solid var(--ds-accent); outline-offset: 0.125rem; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { * { transition-duration: 1ms !important; animation-duration: 1ms !important; } }
+
+/* Flat pass for the core grid and shell (integrator): no gradients, glass or art glyph overlays */
+body, html:not([data-theme="light"]) body { background-image: none; background-color: var(--ds-bg); }
+#side { background: var(--ds-surface); backdrop-filter: none; }
+.card .art::after, .card .art::before { content: none; display: none; }
+.card .art .gh-art-ic { display: none !important; }
+.card .art { font-size: 2rem; font-weight: 600; color: var(--ds-text-dim, rgba(255,255,255,.55)); }
+.card .art .badge, .star { backdrop-filter: none; background: var(--ds-surface); }
+.card { background: var(--ds-surface); border: 1px solid var(--ds-border, rgba(181,220,255,.14)); box-shadow: none; }
+body::before, body::after { content: none !important; display: none !important; }
+.navbtn.active { background: var(--ds-accent); box-shadow: none; color: #fff; }
+/* Active item: a flat rounded bar that stays inside the sidebar (no pill, no extra edge strip). */
+.navbtn { border-radius: var(--ds-r-control); box-sizing: border-box; max-width: 100%; }
+.navbtn.active::before { display: none; }
+.navgrp .navbtn { width: calc(100% - 0.5rem); }
+.btn.big { background: var(--ds-accent); box-shadow: none; }
+.sep { background: var(--ds-border); }
+
+.zdet{display:grid;grid-template-columns:12rem 1fr;gap:var(--ds-sp-6);align-items:start}
+.zdet .art{aspect-ratio:3/4;border-radius:var(--ds-r-box);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;background-size:cover;background-position:center;font-size:2rem;font-weight:600;color:var(--ds-text-2)}
+.zdet-info{display:grid;gap:var(--ds-sp-3);min-width:0}
+.zdet .kv{display:grid;grid-template-columns:auto 1fr;gap:var(--ds-sp-2) var(--ds-sp-4);margin:0}
+.zdet .kv dt{color:var(--ds-text-3)} .zdet .kv dd{margin:0;word-break:break-all}
+.zdet .row{display:flex;flex-wrap:wrap;gap:var(--ds-sp-2);align-items:center}
+.zdet-pre{background:var(--ds-bg);padding:var(--ds-sp-4);border-radius:var(--ds-r-box);white-space:pre-wrap;word-break:break-all;max-height:55vh;overflow:auto;margin:0}
+@media (max-width:48rem){.zdet{grid-template-columns:1fr}}
+
+/* QA fixes (helper C report): minimum font 12px, on-scale sizes, solid brand text */
+.badge, .card .art .badge { font-size:max(0.75rem, 12px); }
+#brandName, .brand span { background: none; -webkit-text-fill-color: currentColor; color: var(--ds-text); font-size:1.25rem; }
+.navbtn, .navbtn span { font-size: 1rem; }
+:focus-visible { outline: 0.125rem solid var(--ds-accent-hover, #0d74ba); outline-offset: 0.125rem; }
+.f3-wiz .btn, .f3-wiz .btn:hover { box-shadow: none; }
+
+.zgreet { margin: 0 0 .75rem; color: var(--ds-text-2, var(--ds-muted, #9fb3cc)); font-size:1rem; }
+.btn, .btn:hover, .btn.ghost, .btn.big { box-shadow: none; }
+.zps-greet { margin-inline-end: 1rem; color: var(--ds-text, #fff); font-size: 1rem; }
+.navbtn .cnt, .zsg-exp, .zsg-count { font-size: max(0.75rem, 12px); }

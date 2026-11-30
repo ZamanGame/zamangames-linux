@@ -1,0 +1,81 @@
+/* flat navy backdrop over the shell glow (pull over the default content padding) */
+.f1lib { margin: calc(-1 * var(--ds-sp-6)); padding: var(--ds-sp-6); min-height: 100%; background: var(--ds-bg); }
+/* Zaman Games library (Helper A). Flat navy spec: --ds-* tokens only, no
+   gradients, no glows, no shadows. Scoped under .f1* and #f1Items. */
+.f1title { margin: 0 0 var(--ds-sp-3); font-size: var(--ds-fs-24); font-weight: 600; }
+.f1bar { display: flex; align-items: center; gap: var(--ds-sp-2); flex-wrap: wrap; margin-bottom: var(--ds-sp-4); background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-r-box); padding: var(--ds-sp-3) var(--ds-sp-3); position: sticky; top: calc(-1 * var(--ds-sp-6)); z-index: 5; }
+.f1ctl { background: var(--ds-bg); color: var(--ds-text); border: 1px solid var(--ds-border); border-radius: var(--ds-r-control); padding: var(--ds-sp-2) var(--ds-sp-3); font-size: var(--ds-fs-13); max-width: 12rem; min-width: 7.5rem; flex: 0 0 auto; text-overflow: ellipsis; }
+.f1spacer { flex: 1; }
+.f1count { color: var(--ds-text-3); font-size: var(--ds-fs-13); white-space: nowrap; }
+.f1fav { font-weight: 400; background: var(--ds-bg); border: 1px solid var(--ds-border); color: var(--ds-text-2, var(--ds-text)); }
+.f1fav.f1on { font-weight: 600; background: var(--ds-accent); border-color: var(--ds-accent); color: var(--ds-text); }
+
+/* cover-size slider (Playnite-style) */
+.f1size { flex: none; display: inline-flex; align-items: center; gap: var(--ds-sp-2); }
+.f1size-lbl { color: var(--ds-text-3); font-size: var(--ds-fs-12); white-space: nowrap; }
+.f1range { flex: none; min-width: 7.5rem; width: 7.5rem; accent-color: var(--ds-accent); }
+
+.f1wrap { display: flex; gap: var(--ds-sp-3); align-items: flex-start; }
+#f1Items { flex: 1; min-width: 0; }
+/* grid cards follow the cover-size slider; the id wins over the core .grid rules */
+#f1Items.grid { grid-template-columns: repeat(auto-fill, minmax(var(--f1-cw, 10rem), 1fr)); gap: var(--ds-sp-4); }
+#f1Items.f1list { display: flex; flex-direction: column; gap: var(--ds-sp-2); max-width: 52rem; }
+.f1more { height: 2px; grid-column: 1/-1; }
+
+/* flat navy cards in every library layout (beat the core glass/glow card rules) */
+#f1Items .card { background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-r-box); box-shadow: none; backdrop-filter: none; transition: transform var(--ds-t) var(--ds-ease), border-color var(--ds-t) var(--ds-ease); }
+/* classic-blue.css forces a cyan glow on every .card with !important; keep the library flat */
+#f1Items .card:hover, #f1Items .card:focus-visible { transform: scale(1.03); border-color: var(--ds-accent) !important; box-shadow: none !important; outline: none; }
+.grid .card .art, #f1Items .card .art { aspect-ratio: 3/4; height: auto; background-size: cover; background-repeat: no-repeat; background-position: center; background-color: var(--ds-surface); image-rendering: auto; }
+#f1Items .card .art::after { content: none; } /* no gradient wash over covers */
+#f1Items .card .art .badge { background: var(--ds-bg); border: 1px solid var(--ds-border); backdrop-filter: none; }
+#f1Items .card .meta .s { color: var(--ds-text-3); }
+#f1Items .star.on { color: var(--ds-warn); }
+
+/* alphabet jump bar */
+.f1jump { position: sticky; top: 4.5rem; display: flex; flex-direction: column; gap: 1px; background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-r-box); padding: var(--ds-sp-2) var(--ds-sp-1); max-height: calc(100vh - 10rem); overflow-y: auto; flex: none; scrollbar-width: thin; }
+.f1j { background: none; border: 0; border-radius: var(--ds-r-control); color: var(--ds-text-3); cursor: pointer; font-size: var(--ds-fs-12); font-weight: 600; padding: 0.1875rem 0.4375rem; min-width: 1.625rem; text-align: center; }
+.f1j:hover, .f1j:focus-visible { background: var(--ds-accent); color: var(--ds-text); outline: none; }
+
+/* list view rows (also .card so core keyboard/gamepad nav keeps working) */
+.f1row { display: flex; flex-direction: row; align-items: center; gap: var(--ds-sp-3); padding: var(--ds-sp-2) var(--ds-sp-3); }
+#f1Items .f1row:hover, #f1Items .f1row:focus-visible { transform: none; }
+.f1thumb { width: 2.75rem; height: 3.625rem; border-radius: var(--ds-r-control); flex: none; display: flex; align-items: center; justify-content: center; background-size: cover; background-position: center; border: 1px solid var(--ds-border); }
+.f1thumb .zcov-init { font-size: var(--ds-fs-16); }
+.f1rowmain { flex: 1; min-width: 0; }
+.f1rowmain .t { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.f1rowmain .s { color: var(--ds-text-3); font-size: var(--ds-fs-12); margin-top: 2px; }
+.f1rowstar { position: static; flex: none; }
+
+/* rail mode: one horizontal shelf per system */
+#f1Items.f1rail { display: block; }
+.f1shelf { margin-bottom: var(--ds-sp-6); }
+.f1shelf-h { display: flex; align-items: center; gap: var(--ds-sp-2); margin: 0 0 var(--ds-sp-3); font-size: var(--ds-fs-16); font-weight: 600; color: var(--ds-text); }
+.f1shelf-h svg { color: var(--ds-text-2); }
+.f1shelf-c { color: var(--ds-text-3); font-weight: 400; font-size: var(--ds-fs-13); }
+.f1shelf-row { display: flex; gap: var(--ds-sp-4); overflow-x: auto; padding-bottom: var(--ds-sp-2); scrollbar-width: thin; }
+.f1shelf-row .card { flex: 0 0 10rem; }
+
+/* pad hint line */
+.f1padhint { margin-top: var(--ds-sp-6); color: var(--ds-text-3); font-size: var(--ds-fs-12); text-align: center; }
+
+/* modal: tags + collections */
+.f1modal { display: flex; flex-direction: column; gap: var(--ds-sp-3); border-top: 1px solid var(--ds-border); padding-top: var(--ds-sp-3); }
+.f1msec .lbl { font-weight: 600; margin-bottom: var(--ds-sp-2); font-size: var(--ds-fs-14); }
+.f1chips { display: flex; flex-wrap: wrap; gap: var(--ds-sp-2); margin-bottom: var(--ds-sp-2); }
+.f1chip { background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-r-control); padding: 0.1875rem 0.375rem 0.1875rem 0.75rem; font-size: var(--ds-fs-13); display: inline-flex; align-items: center; gap: var(--ds-sp-1); }
+[dir=rtl] .f1chip { padding: 0.1875rem 0.75rem 0.1875rem 0.375rem; }
+.f1x { background: none; border: 0; color: var(--ds-text-3); cursor: pointer; font-size: var(--ds-fs-14); padding: 0 var(--ds-sp-1); }
+.f1x:hover { color: var(--ds-bad); }
+.f1tagadd { display: flex; gap: var(--ds-sp-2); }
+.f1tagadd .field { flex: 1; }
+.f1cols { display: flex; flex-wrap: wrap; gap: var(--ds-sp-3); margin-bottom: var(--ds-sp-2); }
+.f1col { display: flex; align-items: center; gap: var(--ds-sp-2); font-size: var(--ds-fs-14); cursor: pointer; }
+@media (max-width: 1000px) { .f1jump { display: none } .f1ctl { max-width: 8.125rem } .f1size-lbl { display: none } }
+.ca-prog { position: fixed; inset-block-end: var(--ds-sp-4); inset-inline-start: var(--ds-sp-4); z-index: 50; display: flex; align-items: center; gap: var(--ds-sp-3); padding: var(--ds-sp-2) var(--ds-sp-3); border-radius: var(--ds-r-box); background: var(--ds-surface); border: 1px solid var(--ds-border); font-size: var(--ds-fs-13); }
+
+/* Card titles wrap to two lines instead of cutting the start of the name in RTL. */
+.card .meta .t { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; line-height: 1.35; min-height: 2.7em; }
+.panel .hint { color: var(--ds-text-3); font-size: var(--ds-fs-12); margin: 0 0 var(--ds-sp-3); }
+.sysbar { display: flex; align-items: center; gap: var(--ds-sp-3); margin-bottom: var(--ds-sp-3); }
+.sysbar h2 { margin: 0; }

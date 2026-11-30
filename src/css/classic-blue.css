@@ -1,0 +1,27 @@
+/* Zaman Games - Classic Blue palette pass (integrator). Loads after theme.css; token overrides only. */
+:root {
+  --zg-bg:#02183f; --zg-bg-elev:#05366f;
+  --zg-glass:rgba(5,54,111,.62); --zg-glass-2:rgba(6,63,131,.58);
+  --zg-line:rgba(181,220,255,.22); --zg-line-strong:rgba(181,220,255,.45);
+  --zg-mute:#e0efff; --zg-faint:#9db8d8;
+  --zg-accent:#0465a6; --zg-accent-soft:rgba(4,101,166,.30);
+  --zg-accent-2:#0a7fd1; --zg-focus:#9ff3ff;
+  --zg-glow-accent:0 0 0 0.1875rem rgba(159,243,255,.75), 0 0 1.625rem rgba(159,243,255,.45), 0 1.125rem 2.625rem rgba(2,10,30,.6);
+}
+html:not([data-theme="light"]) body { background-color:#02183f; }
+.card:hover, .card:focus-visible, body.bp .card:focus-visible { border-color:var(--ds-accent,#2f8cff) !important; box-shadow:none !important; }
+:focus-visible { outline:0.125rem solid #9ff3ff; outline-offset:0.125rem; }
+.badge svg, .zpill svg { vertical-align:-0.125rem; margin-inline-end:0.3125rem; }
+.brand .logo { border-radius:0.5rem; }
+/* U3 icon pack: UI icons are 24-grid strokes, system glyphs are 48-grid fills */
+svg.gh-ic[viewBox="0 0 24 24"] { fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+svg.gh-ic[viewBox="0 0 48 48"] { fill:currentColor; stroke:none; }
+/* Cover grid: 6 columns on desktop widths, near-square cards, 0.6875rem radius */
+.grid { grid-template-columns:repeat(auto-fill, minmax(9.375rem, 1fr)); gap:1rem; }
+@media (min-width:1500px){ .grid { grid-template-columns:repeat(6, 1fr); } }
+.card { border-radius:0.6875rem; }
+.card .art { aspect-ratio:1.08; height:auto; border-start-start-radius:0.6875rem; border-start-end-radius:0.6875rem; }
+.card:hover, .card:focus-visible { transform:scale(1.045); }
+/* Fast startup with big libraries: skip layout/paint work for off-screen cards */
+.card, .zps-tile { content-visibility:auto; contain-intrinsic-size:auto 14.375rem; }
+.zps-tile { contain-intrinsic-size:10.625rem 10.625rem; }

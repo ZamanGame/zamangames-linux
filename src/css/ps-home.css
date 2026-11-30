@@ -1,0 +1,110 @@
+/* Zaman Games console home (Helper A). Flat navy spec: tokens only (design.css
+   --ds-*), no gradients, no glows, no shadows - hairline borders instead. */
+.zps { position: fixed; inset: 0; z-index: 40; overflow: hidden; background: var(--ds-bg); color: var(--ds-text); font-family: inherit; display: flex; flex-direction: column; }
+/* The shell fades in every direct child of #content; on a fixed overlay that
+   lets the sidebar peek through for a moment. Keep the overlay opaque. */
+#content > .zps { animation: none !important; }
+
+/* Backdrop of the focused game: dim and low saturation, flat scrim on top. */
+/* Sharp full-bleed art (PS5-style): no fullscreen blur - the gradient scrim alone keeps text
+   readable and the backdrop swap stays cheap on weak GPUs. */
+.zps-bg { position: absolute; inset: 0; background-size: cover; background-position: center 25%; opacity: 1; }
+.zps-bg { image-rendering: auto; }
+.zps-bg.in { animation: zpsfade var(--ds-t) var(--ds-ease) both; }
+@keyframes zpsfade { from { opacity: 0; } to { opacity: 1; } }
+.zps-scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(2, 24, 63, .94) 6%, rgba(2, 24, 63, .5) 38%, rgba(2, 24, 63, .22) 62%, rgba(2, 24, 63, .6)); }
+.zps-top, .zps-main, .zps-resume, .zps-hint { position: relative; z-index: 2; }
+
+/* ---- top bar ---- */
+.zps-top { display: flex; justify-content: space-between; align-items: center; gap: var(--ds-sp-4); padding: var(--ds-sp-4) var(--ds-sp-8); }
+.zps-tabs { display: flex; gap: var(--ds-sp-2); }
+.zps-tabs button { white-space: nowrap; background: none; border: 1px solid transparent; color: var(--ds-text-2); font: 600 var(--ds-fs-16) inherit; padding: var(--ds-sp-2) var(--ds-sp-4); border-radius: var(--ds-r-control); cursor: pointer; transition: background var(--ds-t-fast) var(--ds-ease), color var(--ds-t-fast) var(--ds-ease); }
+.zps-tabs button.on { color: var(--ds-text); background: var(--ds-accent); }
+.zps-tabs button:hover, .zps-tabs button:focus-visible { color: var(--ds-text); background: var(--ds-surface-hover); }
+.zps-tabs button.on:hover { background: var(--ds-accent-hover); }
+.zps-status { display: flex; gap: var(--ds-sp-6); align-items: center; font-size: var(--ds-fs-13); color: var(--ds-text-2); flex-shrink: 0; }
+.zps-status > * { white-space: nowrap; }
+.zps-status b { font-size: var(--ds-fs-20); color: var(--ds-text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.zps-pad { display: inline-flex; align-items: center; gap: var(--ds-sp-2); color: var(--ds-text-3); }
+.zps-pad.on { color: var(--ds-ok); }
+.zps-pad svg { display: block; }
+
+/* ---- cover rail ---- */
+.zps-main { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; min-height: 0; }
+
+/* ---- system pills ---- */
+.zps-cats { display: flex; gap: var(--ds-sp-2); overflow-x: auto; scrollbar-width: none; padding: 0 8vw var(--ds-sp-3); }
+.zps-cats::-webkit-scrollbar { display: none; }
+/* system links: light text row (top-bar style), accent underline on the active one */
+.zps-pill { flex: 0 0 auto; white-space: nowrap; background: none; border: 0; border-bottom: 0.125rem solid transparent; color: var(--ds-text-2); font: 600 var(--ds-fs-14) inherit; padding: var(--ds-sp-1) var(--ds-sp-3); border-radius: 0; cursor: pointer; transition: color var(--ds-t-fast) var(--ds-ease), border-color var(--ds-t-fast) var(--ds-ease); }
+.zps-pill.on { color: var(--ds-text); border-bottom-color: var(--ds-accent); }
+.zps-pill:hover, .zps-pill:focus-visible { color: var(--ds-text); }
+.zps-pill.on:hover { color: var(--ds-text); }
+.zps-rail { display: flex; gap: var(--ds-sp-6); overflow-x: auto; overflow-y: visible; padding: var(--ds-sp-6) 42vw var(--ds-sp-6); scrollbar-width: none; align-items: flex-end; }
+.zps-rail::-webkit-scrollbar { display: none; }
+/* Unfocused tiles dim with a filter, not opacity: element opacity lets the page
+   backdrop bleed through the art and read as a ghost double-image. */
+.zps-tile { flex: 0 0 auto; width: 11.5rem; border: 0; padding: 0; background: none; cursor: pointer; transition: transform var(--ds-t) var(--ds-ease), filter var(--ds-t) var(--ds-ease); filter: saturate(.45) brightness(.7); }
+.zps-tt { display: block; margin-top: var(--ds-sp-2); font: 600 var(--ds-fs-13) inherit; color: var(--ds-text-2); text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.zps-tile.on .zps-tt { color: var(--ds-text); }
+.zps-art { position: relative; display: flex; width: 100%; aspect-ratio: 3 / 4; height: auto; align-items: center; justify-content: center; border-radius: 1.1rem; background-size: cover; background-position: center; border: 1px solid var(--ds-border); }
+.zps-badge { position: absolute; inset-inline-start: .5rem; bottom: .5rem; background: rgba(2, 24, 63, .82); color: var(--ds-text); font: 600 max(.625rem, 10px) inherit; padding: .15rem .55rem; border-radius: 62.5rem; border: 1px solid var(--ds-border); }
+.zps-init { font: 600 var(--ds-fs-32) inherit; color: var(--ds-text-2); }
+.zps-tile.on { transform: scale(1.12); filter: none; z-index: 3; outline: 0.125rem solid var(--ds-accent); outline-offset: 0.125rem; }
+.zps-tile:hover { filter: saturate(.8) brightness(.9); }
+.zps-tile.on:hover { filter: none; }
+.zps-tile:focus-visible { outline: 0.125rem solid var(--ds-accent); outline-offset: 0.125rem; }
+
+/* ---- hero of the focused game ---- */
+.zps-info { padding: var(--ds-sp-4) 8vw var(--ds-sp-2); min-height: 12rem; flex-shrink: 0; }
+.zps-herometa { display: flex; align-items: center; gap: var(--ds-sp-3); }
+.zps-herobadge { background: var(--ds-text); color: var(--ds-bg); font: 600 var(--ds-fs-13) inherit; padding: .2rem .8rem; border-radius: 62.5rem; }
+.zps-heroplays { color: var(--ds-text-2); font-size: var(--ds-fs-13); }
+.zps-sys { color: var(--ds-text-2); font-weight: 600; font-size: var(--ds-fs-14); }
+.zps-info h1 { margin: var(--ds-sp-2) 0 var(--ds-sp-2); font-size: var(--ds-fs-40, 2.5rem); font-weight: 700; }
+.zps-act { display: flex; gap: var(--ds-sp-3); margin-top: var(--ds-sp-3); }
+.zps .btn { border-radius: var(--ds-r-control); } /* beat the shell pill radius */
+.zps-act .btn { display: inline-flex; align-items: center; gap: var(--ds-sp-2); }
+.zps-last { margin-top: var(--ds-sp-1); color: var(--ds-text-2); font-size: var(--ds-fs-14); }
+.zps-play { background: var(--ds-accent); color: var(--ds-text); font-weight: 600; border: 0; padding: var(--ds-sp-3) var(--ds-sp-6); border-radius: var(--ds-r-control); font-size: var(--ds-fs-16); }
+.zps-play:hover { background: var(--ds-accent-hover); }
+
+/* ---- quick resume ---- */
+.zps-resume { padding: 0 8vw var(--ds-sp-4); }
+.zps-resume h3 { margin: 0 0 var(--ds-sp-3); font-size: var(--ds-fs-14); color: var(--ds-text-2); font-weight: 600; }
+.zps-resume-row { display: flex; gap: var(--ds-sp-3); overflow: hidden; }
+.zps-mini { display: flex; align-items: center; gap: var(--ds-sp-3); background: var(--ds-surface); border: 1px solid var(--ds-border); color: var(--ds-text); padding: var(--ds-sp-2) var(--ds-sp-4) var(--ds-sp-2) var(--ds-sp-2); border-radius: var(--ds-r-box); cursor: pointer; font: 600 var(--ds-fs-13) inherit; transition: background var(--ds-t-fast) var(--ds-ease); }
+[dir="ltr"] .zps-mini { padding: var(--ds-sp-2) var(--ds-sp-2) var(--ds-sp-2) var(--ds-sp-4); }
+.zps-mini:hover, .zps-mini:focus-visible { background: var(--ds-surface-hover); }
+.zps-mart { width: 2.25rem; height: 3rem; border-radius: var(--ds-r-control); background-size: cover; background-position: center; background-color: var(--ds-surface-hover); flex: none; }
+.zps-mtitle { max-width: 12rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.zps-hint { text-align: center; font-size: max(0.75rem, 12px); color: var(--ds-text-3); padding: 0 0 var(--ds-sp-3); }
+.zps-empty { margin: auto; text-align: center; position: relative; z-index: 2; }
+/* Short windows (small laptop screens): smaller tiles keep the rail, the info
+   block and the resume row on screen together instead of overflowing onto the
+   resume row (seen at 800px: "last played" painted over "كمّل لعب"). */
+@media (max-height: 53.125rem) {
+  .zps-tile { width: 9.5rem; }
+  .zps-art { height: auto; }
+  .zps-info { min-height: 0; }
+  .zps-info h1 { font-size: var(--ds-fs-24); }
+}
+/* Very short windows (~700px): shrink the rail further so titles and the hint stay on screen. */
+@media (max-height: 46.875rem) {
+  .zps-tile { width: 8rem; }
+  .zps-art { height: auto; }
+  .zps-info h1 { font-size: var(--ds-fs-20); }
+  .zps-resume { display: none; }
+}
+
+/* Narrow windows: the greeting is decorative; the clock and pad state matter. */
+@media (max-width: 85rem) { .zps-greet { display: none; } }
+
+@media (prefers-reduced-motion: reduce) { .zps-tile, .zps-bg.in { transition: none; animation: none; } }
+.zps-search{min-width:12rem;max-width:16rem}
+.zps-noresults{color:var(--mute,#a2b4c9);padding:var(--ds-sp-4,1rem)}
+.zps-shelf { margin: var(--ds-sp-3) 0 0; padding: 0 8vw; font-size: var(--ds-fs-16); font-weight: 700; color: var(--ds-text); }
+.zps-shelf { margin-bottom: var(--ds-sp-2); }
+.zps-ph { padding: var(--ds-sp-3); text-align: center; font: 700 var(--ds-fs-16) inherit; color: var(--ds-text); line-height: 1.5; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; max-height: 100%; }
+.zps-tile.on .zps-badge { display: none; } /* the hero already names the system of the focused game */

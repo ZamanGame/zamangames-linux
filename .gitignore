@@ -1,0 +1,18 @@
+node_modules/
+dist/
+bundle/
+*.zip
+*.log
+.env
+ci-out/
+.cache/
+build/full-emulators/
+build/edition.json
+src/app.bundle.js
+src/index.bundled.html
+src/app.bundle.css
+
+# RetroArch core restore zips are source, not build output
+!data/cores/*.zip
+ci-emu-out/
+build/bundled-ra/

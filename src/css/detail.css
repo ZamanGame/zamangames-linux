@@ -1,0 +1,45 @@
+/* Zaman Games game detail extras (Helper A). Flat navy spec: --ds-* tokens
+   only, no gradients, no glows, no shadows. All classes prefixed f2-. */
+.f2-sec { border-top: 1px solid var(--ds-border); padding-top: var(--ds-sp-3); display: flex; flex-direction: column; gap: var(--ds-sp-2); }
+.f2-sec .row { margin: 0; }
+.f2-lbl { font-weight: 600; font-size: var(--ds-fs-13); color: var(--ds-text-2); }
+.f2-padhint { color: var(--ds-text-3); font-size: var(--ds-fs-12); flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--ds-sp-3); }
+.f2-padhint .f2-padlead { color: var(--ds-text-3); }
+.f2-padhint kbd { font-size: 1em; display: inline-block; /* keep computed >= 12px: bigpicture-v2 shrinks .f4-hint kbd to .95em */ min-width: 1.9em; text-align: center; padding: 0.1em 0.55em; border-radius: var(--ds-r-control); background: var(--ds-surface); border: 1px solid var(--ds-border); font-weight: 600; color: var(--ds-text); }
+.f2-tags { display: flex; flex-wrap: wrap; gap: var(--ds-sp-2); }
+.f2-tag { background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-r-control); padding: 0.1875rem 0.625rem; font-size: var(--ds-fs-13); display: inline-flex; align-items: center; gap: var(--ds-sp-2); }
+.f2-tagx { background: none; border: 0; color: var(--ds-text-3); cursor: pointer; font-size: var(--ds-fs-14); padding: 0; line-height: 1; }
+.f2-tagx:hover { color: var(--ds-bad); }
+.f2-tagrow { display: flex; gap: var(--ds-sp-2); }
+.f2-notes { resize: vertical; min-height: 3.5rem; direction: inherit; text-align: start; }
+.f2-chart { width: 100%; height: auto; background: var(--ds-bg); border: 1px solid var(--ds-border); border-radius: var(--ds-r-control); }
+.f2-bar { fill: var(--ds-accent); }
+.f2-bar0 { fill: var(--ds-surface-hover); }
+.f2-axis { fill: var(--ds-text-3); font-size:max(0.75rem, 12px); text-anchor: middle; }
+.f2-sess { display: flex; align-items: center; gap: var(--ds-sp-3); font-size: var(--ds-fs-13); padding: 0.1875rem 0; border-top: 1px solid var(--ds-border); }
+.f2-sess span:nth-child(2) { color: var(--ds-text-3); }
+.f2-sess .pill { margin-inline-start: auto; }
+.f2-fail { background: var(--ds-surface); border: 1px solid var(--ds-bad); border-radius: var(--ds-r-control); padding: var(--ds-sp-3) var(--ds-sp-3); }
+.f2-fail .f2-lbl { color: var(--ds-bad); }
+.f2-failmsg { font-size: var(--ds-fs-14); }
+.f2-log { background: var(--ds-bg); border: 1px solid var(--ds-border); border-radius: var(--ds-r-control); padding: var(--ds-sp-3); font-size: var(--ds-fs-12); white-space: pre-wrap; word-break: break-all; max-height: 11.25rem; overflow: auto; margin: var(--ds-sp-1) 0 0; }
+.f2-dlbar { height: 0.5rem; background: var(--ds-bg); border: 1px solid var(--ds-border); border-radius: var(--ds-r-control); overflow: hidden; margin: var(--ds-sp-2) 0; }
+.f2-dlfill { height: 100%; background: var(--ds-accent); transition: width var(--ds-t) var(--ds-ease); }
+.f2-results { max-height: 13.75rem; overflow: auto; display: flex; flex-direction: column; gap: var(--ds-sp-1); margin-top: var(--ds-sp-2); }
+.f2-resrow { display: flex; align-items: center; gap: var(--ds-sp-2); font-size: var(--ds-fs-13); }
+.f2-restitle { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 40%; }
+.f2-coverbar { display: flex; align-items: center; gap: var(--ds-sp-3); background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-r-box); padding: var(--ds-sp-3) var(--ds-sp-4); margin-bottom: var(--ds-sp-4); flex-wrap: wrap; }
+.f2-coverbar .f2-dlbar { flex: 1; min-width: 7.5rem; margin: 0; }
+.f2-drag { outline: 0.125rem dashed var(--ds-accent) !important; outline-offset: -0.125rem; }
+/* zoom/crop body lives inside the shared GH.dialog (ui/dialog.js) */
+.f2-zoombody { display: flex; flex-direction: column; gap: var(--ds-sp-3); }
+.f2-viewport { height: min(24rem, 50vh); overflow: hidden; border-radius: var(--ds-r-control); background: var(--ds-bg); border: 1px solid var(--ds-border); display: flex; align-items: center; justify-content: center; cursor: grab; touch-action: none; }
+.f2-viewport:active { cursor: grabbing; }
+.f2-zoomimg { max-width: none; max-height: none; width: 100%; transition: transform var(--ds-t-fast) linear; user-select: none; }
+.f2-zoomrange { width: 100%; accent-color: var(--ds-accent); }
+@media (prefers-reduced-motion: reduce) { .f2-dlfill, .f2-zoomimg { transition: none } }
+.f2-pick { display: flex; flex-direction: column; gap: var(--ds-sp-3); }
+.f2-picksearch { width: 100%; padding: var(--ds-sp-2) var(--ds-sp-3); border-radius: var(--ds-sp-2); border: 1px solid var(--ds-line, rgba(255,255,255,.14)); background: rgba(255,255,255,.04); color: inherit; font: inherit; }
+.f2-picklist { display: flex; flex-direction: column; gap: var(--ds-sp-1); max-height: 18rem; overflow: auto; }
+.f2-pickitem { justify-content: flex-start; text-align: start; }
+.f2-resrow .btn { margin-inline-start: auto; }

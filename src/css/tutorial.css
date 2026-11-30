@@ -1,0 +1,18 @@
+/* شرح التحكم: the five-step tour dialog and its Settings row. Tokens only. */
+.ztut { display: flex; flex-direction: column; gap: var(--ds-sp-3, .75rem); }
+.ztut-meta { display: flex; align-items: center; justify-content: space-between; color: var(--ds-text-3, #8a97ad); font-size: var(--ds-fs-13, .8125rem); }
+.ztut-dots { display: inline-flex; gap: .3rem; }
+.ztut-dots i { width: .45rem; height: .45rem; border-radius: 50%; background: var(--ds-border, rgba(255,255,255,.2)); }
+.ztut-dots i.on { background: var(--ds-accent, #2f8cff); }
+.ztut-h { margin: 0; font-size: var(--ds-fs-20, 1.25rem); color: var(--ds-text, #fff); }
+.ztut-p { margin: 0; line-height: 1.7; color: var(--ds-text-2, #aeb9d1); }
+.ztut-keys { display: flex; flex-wrap: wrap; gap: var(--ds-sp-4, 1rem); background: var(--ds-surface, rgba(255,255,255,.04)); border: 1px solid var(--ds-border, rgba(255,255,255,.12)); border-radius: var(--ds-r-box, .875rem); padding: var(--ds-sp-3, .75rem); }
+.ztut-kv { display: inline-flex; align-items: center; gap: .35rem; flex-wrap: wrap; }
+.ztut-kn { font-size: var(--ds-fs-12, .75rem); color: var(--ds-text-3, #8a97ad); margin-inline-end: .15rem; }
+.ztut-keys kbd { font: 600 var(--ds-fs-13, .8125rem) var(--ds-font-ui, inherit); background: var(--ds-surface-hover, rgba(255,255,255,.08)); border: 1px solid var(--ds-border, rgba(255,255,255,.18)); border-radius: .4rem; padding: .15rem .5rem; color: var(--ds-text, #fff); }
+
+.ztut-set { display: flex; align-items: center; gap: var(--ds-sp-4, 1rem); flex-wrap: wrap; }
+.ztut-set-txt { flex: 1 1 16rem; min-width: 0; }
+.ztut-set-txt b { color: var(--ds-text, #fff); }
+.ztut-set-txt .hint { margin: .15rem 0 0; }
+@media (max-width: 40rem) { .ztut-set .btn { width: 100%; } }

@@ -1,0 +1,10442 @@
+{
+ "_source": "Playnite (MIT) commit 8c08a305d68e287e71984ea691239212a6046cf7",
+ "platforms": {
+  "3do": {
+   "name": "3DO Interactive Multiplayer",
+   "emulators": [
+    "4do",
+    "retroarch"
+   ]
+  },
+  "adobe_flash": {
+   "name": "Adobe Flash",
+   "emulators": [
+    "flashplayerprojector",
+    "ruffle"
+   ]
+  },
+  "amstrad_cpc": {
+   "name": "Amstrad CPC",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "apple_2": {
+   "name": "Apple II",
+   "emulators": [
+    "bizhawk",
+    "mednafen"
+   ]
+  },
+  "arcade": {
+   "name": "Arcade",
+   "emulators": [
+    "mame",
+    "fbneo",
+    "flycast",
+    "model2emulator",
+    "retroarch",
+    "supermodel",
+    "teknoparrot",
+    "visualpinballx"
+   ]
+  },
+  "arduboy": {
+   "name": "Arduboy",
+   "emulators": [
+    "ralibretro",
+    "retroarch"
+   ]
+  },
+  "atari_2600": {
+   "name": "Atari 2600",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "retroarch",
+    "stella"
+   ]
+  },
+  "atari_5200": {
+   "name": "Atari 5200",
+   "emulators": [
+    "altirra",
+    "atari800",
+    "retroarch"
+   ]
+  },
+  "atari_7800": {
+   "name": "Atari 7800",
+   "emulators": [
+    "bizhawk",
+    "retroarch"
+   ]
+  },
+  "atari_8bit": {
+   "name": "Atari 8-bit",
+   "emulators": [
+    "altirra",
+    "atari800",
+    "retroarch"
+   ]
+  },
+  "atari_falcon030": {
+   "name": "Atari Falcon030",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "atari_jaguar": {
+   "name": "Atari Jaguar",
+   "emulators": [
+    "bizhawk",
+    "retroarch",
+    "virtualjaguar"
+   ]
+  },
+  "atari_lynx": {
+   "name": "Atari Lynx",
+   "emulators": [
+    "bizhawk",
+    "mednafen",
+    "retroarch"
+   ]
+  },
+  "atari_st": {
+   "name": "Atari ST/STE",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "bandai_wonderswan_color": {
+   "name": "Bandai WonderSwan Color",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "higan",
+    "mednafen",
+    "retroarch"
+   ]
+  },
+  "bandai_wonderswan": {
+   "name": "Bandai WonderSwan",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "higan",
+    "mednafen",
+    "retroarch"
+   ]
+  },
+  "coleco_vision": {
+   "name": "Coleco ColecoVision",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "bluemsx",
+    "fbalpha",
+    "fbneo",
+    "retroarch"
+   ]
+  },
+  "commodore_64": {
+   "name": "Commodore 64",
+   "emulators": [
+    "bizhawk",
+    "retroarch",
+    "winvice"
+   ]
+  },
+  "commodore_amiga_cd32": {
+   "name": "Commodore Amiga CD32",
+   "emulators": [
+    "fs-uae",
+    "winuae"
+   ]
+  },
+  "commodore_amiga": {
+   "name": "Commodore Amiga",
+   "emulators": [
+    "fs-uae",
+    "retroarch",
+    "winuae"
+   ]
+  },
+  "commodore_cbm5x0": {
+   "name": "Commodore CBM-5x0",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "commodore_cbm2": {
+   "name": "Commodore CBM-II",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "commodore_pet": {
+   "name": "Commodore PET",
+   "emulators": [
+    "retroarch",
+    "winvice"
+   ]
+  },
+  "commodore_plus4": {
+   "name": "Commodore Plus/4",
+   "emulators": [
+    "winvice"
+   ]
+  },
+  "commodore_vci20": {
+   "name": "Commodore VIC20",
+   "emulators": [
+    "retroarch",
+    "winvice"
+   ]
+  },
+  "fairchild_channelf": {
+   "name": "Fairchild Channel F",
+   "emulators": [
+    "ralibretro",
+    "fbneo"
+   ]
+  },
+  "vectrex": {
+   "name": "GCE Vectrex",
+   "emulators": [
+    "bizhawk",
+    "retroarch"
+   ]
+  },
+  "macintosh": {
+   "name": "Macintosh",
+   "emulators": []
+  },
+  "magnavox_odyssey_2": {
+   "name": "Magnavox Odyssey 2",
+   "emulators": [
+    "bizhawk"
+   ]
+  },
+  "mattel_intellivision": {
+   "name": "Mattel Intellivision",
+   "emulators": [
+    "bizhawk",
+    "retroarch"
+   ]
+  },
+  "megaduck": {
+   "name": "Mega Duck",
+   "emulators": [
+    "ralibretro"
+   ]
+  },
+  "microsoft_msx": {
+   "name": "Microsoft MSX",
+   "emulators": [
+    "ares",
+    "bluemsx",
+    "retroarch"
+   ]
+  },
+  "microsoft_msx2": {
+   "name": "Microsoft MSX2",
+   "emulators": [
+    "ares",
+    "bluemsx",
+    "retroarch"
+   ]
+  },
+  "xbox360": {
+   "name": "Microsoft Xbox 360",
+   "emulators": [
+    "xenia"
+   ]
+  },
+  "xbox_one": {
+   "name": "Microsoft Xbox One",
+   "emulators": []
+  },
+  "xbox_series": {
+   "name": "Microsoft Xbox Series",
+   "emulators": []
+  },
+  "xbox": {
+   "name": "Microsoft Xbox",
+   "emulators": [
+    "cxbx-reloaded",
+    "retroarch",
+    "xbased",
+    "xemu"
+   ]
+  },
+  "nec_pc88": {
+   "name": "NEC PC-88",
+   "emulators": [
+    "ralibretro"
+   ]
+  },
+  "nec_pc98": {
+   "name": "NEC PC-98",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "nec_pcfx": {
+   "name": "NEC PC-FX",
+   "emulators": [
+    "bizhawk",
+    "mednafen",
+    "retroarch"
+   ]
+  },
+  "nec_supergrafx": {
+   "name": "NEC SuperGrafx",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "fbneo",
+    "higan",
+    "mednafen",
+    "mesen",
+    "retroarch"
+   ]
+  },
+  "nec_turbografx_16": {
+   "name": "NEC TurboGrafx 16",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "fbneo",
+    "higan",
+    "mednafen",
+    "mesen",
+    "retroarch"
+   ]
+  },
+  "nec_turbografx_cd": {
+   "name": "NEC TurboGrafx-CD",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "higan",
+    "mednafen",
+    "mesen",
+    "retroarch"
+   ]
+  },
+  "nintendo_3ds": {
+   "name": "Nintendo 3DS",
+   "emulators": [
+    "azahar",
+    "bizhawk",
+    "borked3ds",
+    "citra",
+    "retroarch"
+   ]
+  },
+  "nintendo_64": {
+   "name": "Nintendo 64",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "m64p",
+    "m64py",
+    "raproject64",
+    "project64",
+    "retroarch",
+    "rosaliesmupengui",
+    "simple64",
+    "gopher64"
+   ]
+  },
+  "nintendo_ds": {
+   "name": "Nintendo DS",
+   "emulators": [
+    "bizhawk",
+    "desmume",
+    "gbe+",
+    "melonds",
+    "retroarch"
+   ]
+  },
+  "nintendo_dsi": {
+   "name": "Nintendo DSi",
+   "emulators": [
+    "bizhawk",
+    "melonds"
+   ]
+  },
+  "nintendo_nes": {
+   "name": "Nintendo Entertainment System",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "fbneo",
+    "fceux",
+    "higan",
+    "jgenesis",
+    "mednafen",
+    "mesen",
+    "nestopia",
+    "punes",
+    "retroarch"
+   ]
+  },
+  "nintendo_famicom_disk": {
+   "name": "Nintendo Family Computer Disk System",
+   "emulators": [
+    "fbneo",
+    "fceux",
+    "retroarch"
+   ]
+  },
+  "nintendo_gameandwatch": {
+   "name": "Nintendo Game & Watch",
+   "emulators": [
+    "ralibretro"
+   ]
+  },
+  "nintendo_gameboyadvance": {
+   "name": "Nintendo Game Boy Advance",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "gbe+",
+    "higan",
+    "mednafen",
+    "mgba",
+    "nanoboyadvance",
+    "retroarch",
+    "visualboyadvance",
+    "visualboyadvance-m"
+   ]
+  },
+  "nintendo_gameboycolor": {
+   "name": "Nintendo Game Boy Color",
+   "emulators": [
+    "ares",
+    "bgb",
+    "bizhawk",
+    "gambatte",
+    "gbe+",
+    "higan",
+    "jgenesis",
+    "mednafen",
+    "mesen",
+    "mgba",
+    "retroarch",
+    "sameboy",
+    "visualboyadvance",
+    "visualboyadvance-m"
+   ]
+  },
+  "nintendo_gameboy": {
+   "name": "Nintendo Game Boy",
+   "emulators": [
+    "ares",
+    "bgb",
+    "bizhawk",
+    "gambatte",
+    "gbe+",
+    "higan",
+    "jgenesis",
+    "mednafen",
+    "mesen",
+    "mgba",
+    "retroarch",
+    "sameboy",
+    "visualboyadvance",
+    "visualboyadvance-m"
+   ]
+  },
+  "nintendo_super_nes": {
+   "name": "Nintendo SNES",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "bsnes",
+    "bsnes-hd",
+    "bsnes-mt",
+    "fbneo",
+    "higan",
+    "jgenesis",
+    "mednafen",
+    "mesen",
+    "mesen-s",
+    "retroarch",
+    "snes9x",
+    "zsnes"
+   ]
+  },
+  "nintendo_switch": {
+   "name": "Nintendo Switch",
+   "emulators": [
+    "eden",
+    "sudachi"
+   ]
+  },
+  "nintendo_switch2": {
+   "name": "Nintendo Switch 2",
+   "emulators": []
+  },
+  "nintendo_virtualboy": {
+   "name": "Nintendo Virtual Boy",
+   "emulators": [
+    "bizhawk",
+    "mednafen",
+    "retroarch"
+   ]
+  },
+  "nintendo_wiiu": {
+   "name": "Nintendo Wii U",
+   "emulators": [
+    "cemu",
+    "decaf-emu"
+   ]
+  },
+  "pc_dos": {
+   "name": "PC (DOS)",
+   "emulators": [
+    "dosbox",
+    "dosbox_x",
+    "dosbox_staging",
+    "pcem",
+    "retroarch",
+    "scummvm"
+   ]
+  },
+  "pc_linux": {
+   "name": "PC (Linux)",
+   "emulators": []
+  },
+  "pc_windows": {
+   "name": "PC (Windows)",
+   "emulators": [
+    "pcem",
+    "scummvm"
+   ]
+  },
+  "sega_32x": {
+   "name": "Sega 32X",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "jgenesis",
+    "kegafusion",
+    "retroarch"
+   ]
+  },
+  "sega_cd": {
+   "name": "Sega CD",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "jgenesis",
+    "kegafusion",
+    "retroarch"
+   ]
+  },
+  "sega_dreamcast": {
+   "name": "Sega Dreamcast",
+   "emulators": [
+    "demul",
+    "flycast",
+    "nulldc",
+    "redream",
+    "reicast",
+    "retroarch"
+   ]
+  },
+  "sega_gamegear": {
+   "name": "Sega Game Gear",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "fbneo",
+    "higan",
+    "jgenesis",
+    "kegafusion",
+    "mednafen",
+    "retroarch",
+    "gearsystem"
+   ]
+  },
+  "sega_genesis": {
+   "name": "Sega Genesis",
+   "emulators": [
+    "bizhawk",
+    "blastem",
+    "fbneo",
+    "higan",
+    "jgenesis",
+    "kegafusion",
+    "mednafen",
+    "retroarch",
+    "ares"
+   ]
+  },
+  "sega_mastersystem": {
+   "name": "Sega Master System",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "fbneo",
+    "higan",
+    "jgenesis",
+    "kegafusion",
+    "mednafen",
+    "retroarch",
+    "gearsystem"
+   ]
+  },
+  "sega_saturn": {
+   "name": "Sega Saturn",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "mednafen",
+    "retroarch",
+    "yabuse",
+    "ymir"
+   ]
+  },
+  "sega_sg1000": {
+   "name": "Sega SG-1000",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "fbneo",
+    "retroarch",
+    "gearsystem"
+   ]
+  },
+  "sharp_x1": {
+   "name": "Sharp X1",
+   "emulators": [
+    "ralibretro"
+   ]
+  },
+  "sharp_x68000": {
+   "name": "Sharp X68000",
+   "emulators": [
+    "retroarch",
+    "ralibretro"
+   ]
+  },
+  "sinclair_zxspectrum3": {
+   "name": "Sinclair ZX Spectrum +3",
+   "emulators": [
+    "fuse",
+    "retroarch"
+   ]
+  },
+  "sinclair_zxspectrum": {
+   "name": "Sinclair ZX Spectrum",
+   "emulators": [
+    "bizhawk",
+    "fbneo",
+    "fuse",
+    "retroarch"
+   ]
+  },
+  "sinclair_zx81": {
+   "name": "Sinclair ZX81",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "snk_neogeo_aes": {
+   "name": "SNK Neo Geo AES",
+   "emulators": [
+    "ares"
+   ]
+  },
+  "snk_neogeo_cd": {
+   "name": "SNK Neo Geo CD",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "snk_neogeopocket_color": {
+   "name": "SNK Neo Geo Pocket Color",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "mednafen",
+    "retroarch"
+   ]
+  },
+  "snk_neogeopocket": {
+   "name": "SNK Neo Geo Pocket",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "fbneo",
+    "mednafen",
+    "retroarch"
+   ]
+  },
+  "sony_playstation2": {
+   "name": "Sony PlayStation 2",
+   "emulators": [
+    "pcsx2",
+    "retroarch"
+   ]
+  },
+  "sony_playstation3": {
+   "name": "Sony PlayStation 3",
+   "emulators": [
+    "rpcs3"
+   ]
+  },
+  "sony_playstation4": {
+   "name": "Sony PlayStation 4",
+   "emulators": [
+    "shadps4"
+   ]
+  },
+  "sony_playstation5": {
+   "name": "Sony PlayStation 5",
+   "emulators": []
+  },
+  "sony_psp": {
+   "name": "Sony PlayStation Portable",
+   "emulators": [
+    "ppsspp",
+    "retroarch"
+   ]
+  },
+  "sony_vita": {
+   "name": "Sony PlayStation Vita",
+   "emulators": [
+    "vita3k"
+   ]
+  },
+  "sony_playstation": {
+   "name": "Sony PlayStation",
+   "emulators": [
+    "ares",
+    "bizhawk",
+    "duckstation",
+    "epsxe",
+    "mednafen",
+    "pcsxr-pgxp",
+    "retroarch"
+   ]
+  },
+  "ti_83": {
+   "name": "Texas Instruments TI-83",
+   "emulators": [
+    "bizhawk",
+    "retroarch"
+   ]
+  },
+  "thomson_mo5": {
+   "name": "Thomson MO5",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "thomson_to7": {
+   "name": "Thomson TO7",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "tic_80": {
+   "name": "TIC-80",
+   "emulators": [
+    "bizhawk"
+   ]
+  },
+  "uzebox": {
+   "name": "Uzebox",
+   "emulators": [
+    "bizhawk"
+   ]
+  },
+  "wasm4": {
+   "name": "WASM-4",
+   "emulators": [
+    "ralibretro"
+   ]
+  },
+  "watara_supervision": {
+   "name": "Watara Supervision",
+   "emulators": [
+    "retroarch"
+   ]
+  },
+  "philips_cdi": {
+   "name": "Philips CD-i",
+   "emulators": []
+  },
+  "pokemon_mini": {
+   "name": "Pokémon mini",
+   "emulators": [
+    "ralibretro"
+   ]
+  }
+ },
+ "emulators": {
+  "4do": {
+   "name": "4DO",
+   "website": "https://sourceforge.net/projects/fourdo/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-StartLoadFile \"{ImagePath}\" --StartFullScreen",
+     "platforms": [
+      "3do"
+     ],
+     "exts": [
+      "cue",
+      "bin",
+      "iso"
+     ],
+     "exe": "^4do\\.exe$"
+    }
+   ]
+  },
+  "altirra": {
+   "name": "Altirra",
+   "website": "http://www.virtualdub.org/altirra.html",
+   "profiles": [
+    {
+     "name": "Atari 8-bit",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "atari_8bit"
+     ],
+     "exts": [
+      "atr",
+      "atx",
+      "xfd",
+      "dcm",
+      "pro",
+      "cas",
+      "wav",
+      "rom",
+      "bin",
+      "car",
+      "xex",
+      "obx",
+      "com",
+      "arc",
+      "sap",
+      "zip"
+     ],
+     "exe": "^altirra\\.exe$"
+    },
+    {
+     "name": "Atari 5200",
+     "args": "/hardware:5200 /kernel:5200 \"{ImagePath}\"",
+     "platforms": [
+      "atari_5200"
+     ],
+     "exts": [
+      "rom",
+      "bin",
+      "car",
+      "a52",
+      "zip"
+     ],
+     "exe": "^altirra\\.exe$"
+    }
+   ]
+  },
+  "atari800": {
+   "name": "Atari800",
+   "website": "https://atari800.github.io/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "atari_8bit",
+      "atari_5200"
+     ],
+     "exts": [
+      "xfd",
+      "atr",
+      "atx",
+      "cdm",
+      "cas",
+      "bin",
+      "a52"
+     ],
+     "exe": "^atari800\\.exe$"
+    }
+   ]
+  },
+  "azahar": {
+   "name": "Azahar",
+   "website": "https://azahar-emu.org/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "cci",
+      "zcci",
+      "cxi",
+      "elf",
+      "cia"
+     ],
+     "exe": "^azahar\\.exe$"
+    },
+    {
+     "name": "Installed Games",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "app"
+     ],
+     "exe": "^azahar\\.exe$"
+    }
+   ]
+  },
+  "bgb": {
+   "name": "BGB",
+   "website": "https://bgb.bircd.org",
+   "profiles": [
+    {
+     "name": "Game Boy",
+     "args": "-rom \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "zip",
+      "gb"
+     ],
+     "exe": "^bgb\\.exe$"
+    },
+    {
+     "name": "Game Boy Color",
+     "args": "-rom \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "zip",
+      "gbc"
+     ],
+     "exe": "^bgb\\.exe$"
+    },
+    {
+     "name": "Game Boy 64-bit",
+     "args": "-rom \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "zip",
+      "gb"
+     ],
+     "exe": "^bgb64\\.exe$"
+    },
+    {
+     "name": "Game Boy Color 64-bit",
+     "args": "-rom \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "zip",
+      "gbc"
+     ],
+     "exe": "^bgb64\\.exe$"
+    }
+   ]
+  },
+  "bigpemu": {
+   "name": "BigPEmu",
+   "website": "https://www.richwhitehouse.com/jaguar/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "atari_jaguar"
+     ],
+     "exts": [
+      "j64",
+      "cof",
+      "rom",
+      "jag",
+      "abs",
+      "zip",
+      "cue",
+      "cdi"
+     ],
+     "exe": "^BigPEmu\\.exe$"
+    }
+   ]
+  },
+  "bizhawk": {
+   "name": "BizHawk",
+   "website": "http://tasvideos.org/Bizhawk.html/",
+   "profiles": [
+    {
+     "name": "Apple II",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "apple_2"
+     ],
+     "exts": [
+      "dsk",
+      "do",
+      "po",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Atari 2600",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "atari_2600"
+     ],
+     "exts": [
+      "a26",
+      "zip",
+      "rar",
+      "7z",
+      "gz",
+      "bin"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Atari 7800",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "atari_7800"
+     ],
+     "exts": [
+      "a78",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Atari Jaguar",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "atari_jaguar"
+     ],
+     "exts": [
+      "j64",
+      "jag",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Atari Lynx",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "atari_lynx"
+     ],
+     "exts": [
+      "lnx",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Coleco ColecoVision",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "coleco_vision"
+     ],
+     "exts": [
+      "col",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Commodore 64",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "prg",
+      "d64",
+      "g64",
+      "crt",
+      "tap",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "GCE Vectrex",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "vectrex"
+     ],
+     "exts": [
+      "vec",
+      "zip"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Magnavox Odyssey 2",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "magnavox_odyssey_2"
+     ],
+     "exts": [
+      "o2",
+      "bin",
+      "zip"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Mattel Intellivision",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "mattel_intellivision"
+     ],
+     "exts": [
+      "int",
+      "bin",
+      "rom",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "NEC PC-FX",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nec_pcfx"
+     ],
+     "exts": [
+      "ccd",
+      "chd",
+      "cue",
+      "toc"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "NEC TurboGrafx 16",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nec_turbografx_16"
+     ],
+     "exts": [
+      "pce",
+      "cue",
+      "ccd",
+      "mds",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "NEC TurboGrafx-CD",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "cue",
+      "ccd",
+      "mds"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Nintendo DS/DSi",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_ds",
+      "nintendo_dsi"
+     ],
+     "exts": [
+      "nds",
+      "zip"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Nintendo Entertainment System",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "nes",
+      "fds",
+      "unf",
+      "nsf",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Nintendo Game Boy",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb",
+      "sgb",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Nintendo Game Boy Color",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Nintendo Game Boy Advance",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "gba",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Nintendo Virtual Boy",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_virtualboy"
+     ],
+     "exts": [
+      "vb",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Nintendo 3DS",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "cia",
+      "cxi"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Nintendo 64",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "z64",
+      "v64",
+      "n64",
+      "zip"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "PC Engine SuperGrafx",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nec_supergrafx"
+     ],
+     "exts": [
+      "sgx",
+      "zip",
+      "rar",
+      "7z",
+      "gz",
+      "pce"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Sega Game Gear",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "gg",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "SG-1000",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_sg1000"
+     ],
+     "exts": [
+      "sg1000",
+      "sg",
+      "zip"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Sega Genesis",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "gen",
+      "md",
+      "smd",
+      "32x",
+      "bin",
+      "cue",
+      "ccd",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Sega 32X",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_32x"
+     ],
+     "exts": [
+      "32x"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Sega CD",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_cd"
+     ],
+     "exts": [
+      "chd",
+      "cue",
+      "ccd"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Sega Master System",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "sms",
+      "gg",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Sega Saturn",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "iso",
+      "bin",
+      "cue"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "SNK Neo Geo Pocket",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "snk_neogeopocket"
+     ],
+     "exts": [
+      "ngp",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "SNK Neo Geo Pocket Color",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "snk_neogeopocket_color"
+     ],
+     "exts": [
+      "ngc",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Sony PlayStation",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "cue",
+      "ccd",
+      "mds",
+      "m3u"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Super Nintendo Entertainment System",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "smc",
+      "sfc",
+      "xml",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Uzebox",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "uzebox"
+     ],
+     "exts": [
+      "uze",
+      "zip"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "WonderSwan",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "bandai_wonderswan"
+     ],
+     "exts": [
+      "ws",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "WonderSwan Color",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "bandai_wonderswan_color"
+     ],
+     "exts": [
+      "wsc",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Sinclair ZX Spectrum",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sinclair_zxspectrum"
+     ],
+     "exts": [
+      "tzx",
+      "tap",
+      "dsk",
+      "pzx",
+      "csw",
+      "wav",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "Texas Instruments TI-83",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "ti_83"
+     ],
+     "exts": [
+      "83g",
+      "83l",
+      "83p",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    },
+    {
+     "name": "TIC-80",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "tic_80"
+     ],
+     "exts": [
+      "tic",
+      "zip",
+      "rar",
+      "7z",
+      "gz"
+     ],
+     "exe": "^EmuHawk\\.exe$"
+    }
+   ]
+  },
+  "blastem": {
+   "name": "BlastEm",
+   "website": "https://www.retrodev.com/blastem/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "bin",
+      "md",
+      "zip"
+     ],
+     "exe": "^blastem\\.exe$"
+    }
+   ]
+  },
+  "borked3ds": {
+   "name": "Borked3DS",
+   "website": "https://github.com/Borked3DS/Borked3DS",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "cci",
+      "cxi",
+      "elf",
+      "cia"
+     ],
+     "exe": "^borked3ds\\.exe$"
+    }
+   ]
+  },
+  "cemu": {
+   "name": "Cemu",
+   "website": "https://cemu.info/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-g \"{ImagePath}\" -f",
+     "platforms": [
+      "nintendo_wiiu"
+     ],
+     "exts": [
+      "wud",
+      "wux",
+      "rpx",
+      "wua"
+     ],
+     "exe": "^cemu.*\\.exe$"
+    }
+   ]
+  },
+  "citra": {
+   "name": "Citra",
+   "website": "https://citra-emu.org/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "cci",
+      "cxi",
+      "elf",
+      "cia"
+     ],
+     "exe": "^citra-qt\\.exe$"
+    }
+   ]
+  },
+  "citron": {
+   "name": "Citron",
+   "website": "https://citron-emu.org/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_switch"
+     ],
+     "exts": [
+      "nso",
+      "nro",
+      "nca",
+      "xci",
+      "nsp"
+     ],
+     "exe": "^citron\\.exe$"
+    }
+   ]
+  },
+  "cxbx-reloaded": {
+   "name": "Cxbx-Reloaded",
+   "website": "https://cxbx-reloaded.co.uk",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "xbox"
+     ],
+     "exts": [
+      "xbe"
+     ],
+     "exe": "^cxbx\\.exe$"
+    }
+   ]
+  },
+  "dosbox_x": {
+   "name": "DOSBox-X",
+   "website": "https://dosbox-x.com/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-conf \"{ImagePath}\" -noconsole",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "conf"
+     ],
+     "exe": "^dosbox-x.exe\\.exe$"
+    }
+   ]
+  },
+  "dosbox": {
+   "name": "DOSBox",
+   "website": "https://www.dosbox.com/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-conf \"{ImagePath}\" -noconsole",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "conf"
+     ],
+     "exe": "^dosbox\\.exe$"
+    }
+   ]
+  },
+  "dosbox_staging": {
+   "name": "DOSBox Staging",
+   "website": "https://www.dosbox-staging.org",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--conf \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "conf"
+     ],
+     "exe": "^dosbox\\.exe$"
+    }
+   ]
+  },
+  "desmume": {
+   "name": "DeSmuME",
+   "website": "https://desmume.org/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "nds",
+      "zip",
+      "7z",
+      "rar",
+      "gz"
+     ],
+     "exe": "^DeSmuME.*\\.exe$"
+    }
+   ]
+  },
+  "duckstation": {
+   "name": "DuckStation",
+   "website": "https://github.com/stenzek/duckstation",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-batch -fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "bin",
+      "img",
+      "exe",
+      "chd",
+      "psexe",
+      "m3u",
+      "cue",
+      "pbp",
+      "iso"
+     ],
+     "exe": "^duckstation-qt-x64-ReleaseLTCG\\.exe$"
+    }
+   ]
+  },
+  "eden": {
+   "name": "Eden",
+   "website": "https://eden-emu.dev/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-f -g \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_switch"
+     ],
+     "exts": [
+      "nso",
+      "nro",
+      "nca",
+      "xci",
+      "nsp"
+     ],
+     "exe": "^eden\\.exe$"
+    }
+   ]
+  },
+  "fceux": {
+   "name": "FCEUX",
+   "website": "http://www.fceux.com",
+   "profiles": [
+    {
+     "name": "NES 32bit",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "zip",
+      "rar",
+      "tar",
+      "nes",
+      "fds",
+      "nsf",
+      "unf",
+      "nez",
+      "unif"
+     ],
+     "exe": "^fceux\\.exe$"
+    },
+    {
+     "name": "NES 64bit",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "zip",
+      "rar",
+      "tar",
+      "nes",
+      "fds",
+      "nsf",
+      "unf",
+      "nez",
+      "unif"
+     ],
+     "exe": "^fceux64\\.exe$"
+    },
+    {
+     "name": "QT 64bit",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "zip",
+      "rar",
+      "tar",
+      "nes",
+      "fds",
+      "nsf",
+      "unf",
+      "nez",
+      "unif"
+     ],
+     "exe": "^qfceux\\.exe$"
+    }
+   ]
+  },
+  "fs-uae": {
+   "name": "FS-UAE",
+   "website": "https://fs-uae.net/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga",
+      "commodore_amiga_cd32"
+     ],
+     "exts": [
+      "iso",
+      "ccd",
+      "cue",
+      "chd",
+      "mds",
+      "nrg",
+      "adf",
+      "adz",
+      "gz",
+      "dms",
+      "ipf",
+      "scp",
+      "fdi",
+      "lha",
+      "lzx"
+     ],
+     "exe": "^fs-uae\\.exe$"
+    }
+   ]
+  },
+  "fbneo": {
+   "name": "FinalBurn Neo",
+   "website": "https://github.com/finalburnneo/FBNeo",
+   "profiles": [
+    {
+     "name": "Default 64bit",
+     "args": "\"{ImageNameNoExt}\"",
+     "platforms": [
+      "arcade",
+      "fairchild_channelf",
+      "coleco_vision",
+      "microsoft_msx",
+      "nec_supergrafx",
+      "nec_turbografx_16",
+      "nintendo_nes",
+      "nintendo_famicom_disk",
+      "nintendo_super_nes",
+      "sega_gamegear",
+      "sega_genesis",
+      "sega_mastersystem",
+      "sega_sg1000",
+      "snk_neogeo_cd",
+      "snk_neogeopocket",
+      "sinclair_zxspectrum"
+     ],
+     "exts": [
+      "7z",
+      "zip"
+     ],
+     "exe": "^fbneo64\\.exe$"
+    },
+    {
+     "name": "Default 32bit",
+     "args": "\"{ImageNameNoExt}\"",
+     "platforms": [
+      "arcade",
+      "fairchild_channelf",
+      "coleco_vision",
+      "microsoft_msx",
+      "nec_supergrafx",
+      "nec_turbografx_16",
+      "nintendo_nes",
+      "nintendo_famicom_disk",
+      "nintendo_super_nes",
+      "sega_gamegear",
+      "sega_genesis",
+      "sega_mastersystem",
+      "sega_sg1000",
+      "snk_neogeo_cd",
+      "snk_neogeopocket",
+      "sinclair_zxspectrum"
+     ],
+     "exts": [
+      "7z",
+      "zip"
+     ],
+     "exe": "^fbneo\\.exe$"
+    }
+   ]
+  },
+  "flashplayerprojector": {
+   "name": "Flash Player Projector",
+   "website": "https://www.adobe.com/support/flashplayer/debug_downloads.html",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "adobe_flash"
+     ],
+     "exts": [
+      "swf"
+     ],
+     "exe": "^flashplayer.*\\.exe$"
+    }
+   ]
+  },
+  "flycast": {
+   "name": "Flycast",
+   "website": "https://github.com/flyinghead/flycast",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_dreamcast",
+      "arcade"
+     ],
+     "exts": [
+      "gdi",
+      "cdi",
+      "chd",
+      "cue",
+      "zip",
+      "7z",
+      "dat",
+      "lst"
+     ],
+     "exe": "^flycast\\.exe$"
+    }
+   ]
+  },
+  "fuse": {
+   "name": "Fuse",
+   "website": "http://fuse-emulator.sourceforge.net/",
+   "profiles": [
+    {
+     "name": "Sinclair ZX Spectrum",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sinclair_zxspectrum"
+     ],
+     "exts": [
+      "tzx",
+      "tap",
+      "z80",
+      "rzx",
+      "scl",
+      "trd"
+     ],
+     "exe": "^fuse\\.exe$"
+    },
+    {
+     "name": "Sinclair ZX Spectrum +3",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sinclair_zxspectrum3"
+     ],
+     "exts": [
+      "tzx",
+      "tap",
+      "z80",
+      "rzx",
+      "scl",
+      "trd"
+     ],
+     "exe": "^fuse\\.exe$"
+    }
+   ]
+  },
+  "gbe+": {
+   "name": "GBE+",
+   "website": "https://github.com/shonumi/gbe-plus",
+   "profiles": [
+    {
+     "name": "Game Boy",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb"
+     ],
+     "exe": "^gbe_plus_qt*\\.exe$"
+    },
+    {
+     "name": "Game Boy Color",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^gbe_plus_qt*\\.exe$"
+    },
+    {
+     "name": "Game Boy Advance",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "gba"
+     ],
+     "exe": "^gbe_plus_qt*\\.exe$"
+    },
+    {
+     "name": "Nintendo DS",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "nds"
+     ],
+     "exe": "^gbe_plus_qt*\\.exe$"
+    }
+   ]
+  },
+  "gambatte": {
+   "name": "Gambatte",
+   "website": "https://github.com/sinamas/gambatte",
+   "profiles": [
+    {
+     "name": "Game Boy",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb",
+      "dmg",
+      "zip",
+      "gz"
+     ],
+     "exe": "^gambatte\\.exe$"
+    },
+    {
+     "name": "Game Boy Color",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc",
+      "sgb",
+      "zip",
+      "gz"
+     ],
+     "exe": "^gambatte\\.exe$"
+    }
+   ]
+  },
+  "gearsystem": {
+   "name": "Gearsystem",
+   "website": "https://github.com/drhelius/gearsystem",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-f \"{ImagePath}\"",
+     "platforms": [
+      "sega_gamegear",
+      "sega_sg1000",
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "sms",
+      "gg",
+      "sg",
+      "mv",
+      "zip"
+     ],
+     "exe": "^gearsystem\\.exe$"
+    }
+   ]
+  },
+  "kegafusion": {
+   "name": "Kega Fusion",
+   "website": "https://www.carpeludum.com/kega-fusion/",
+   "profiles": [
+    {
+     "name": "Sega Genesis",
+     "args": "\"{ImagePath}\" -auto -fullscreen",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "bin",
+      "smd",
+      "md",
+      "raw",
+      "gen",
+      "zip"
+     ],
+     "exe": "^Fusion\\.exe$"
+    },
+    {
+     "name": "Sega 32X",
+     "args": "\"{ImagePath}\" -auto -fullscreen",
+     "platforms": [
+      "sega_32x"
+     ],
+     "exts": [
+      "32x",
+      "raw",
+      "zip"
+     ],
+     "exe": "^Fusion\\.exe$"
+    },
+    {
+     "name": "Sega CD",
+     "args": "\"{ImagePath}\" -auto -fullscreen",
+     "platforms": [
+      "sega_cd"
+     ],
+     "exts": [
+      "cue",
+      "bin",
+      "iso",
+      "raw",
+      "zip"
+     ],
+     "exe": "^Fusion\\.exe$"
+    },
+    {
+     "name": "Sega Master System",
+     "args": "\"{ImagePath}\" -auto -fullscreen",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "sms",
+      "sg",
+      "sc",
+      "mv",
+      "bin",
+      "raw",
+      "zip"
+     ],
+     "exe": "^Fusion\\.exe$"
+    },
+    {
+     "name": "Sega Game Gear",
+     "args": "\"{ImagePath}\" -auto -fullscreen",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "bin",
+      "gg",
+      "raw",
+      "zip"
+     ],
+     "exe": "^Fusion\\.exe$"
+    }
+   ]
+  },
+  "kytyps5": {
+   "name": "KytyPS5",
+   "website": "https://github.com/KytyPS5/KytyPS5",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--game \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sony_playstation5"
+     ],
+     "exts": [
+      "bin",
+      "zar"
+     ],
+     "exe": "^kyty_emulator\\.exe$"
+    }
+   ]
+  },
+  "lime3ds": {
+   "name": "Lime3DS",
+   "website": "https://github.com/Lime3DS/lime3ds-archive",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "cci",
+      "cxi",
+      "elf",
+      "cia"
+     ],
+     "exe": "^lime3ds\\.exe$"
+    }
+   ]
+  },
+  "localeemulator": {
+   "name": "Locale Emulator",
+   "website": "https://pooi.moe/Locale-Emulator/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "pc_windows"
+     ],
+     "exts": [
+      "exe"
+     ],
+     "exe": "^LEProc\\.exe$"
+    }
+   ]
+  },
+  "m64py": {
+   "name": "M64Py",
+   "website": "https://m64py.sourceforge.net/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "gzip",
+      "bzip2",
+      "zip",
+      "rar",
+      "7z",
+      "n64",
+      "z64",
+      "v64",
+      "ndd",
+      "d64"
+     ],
+     "exe": "^m64py\\.exe$"
+    }
+   ]
+  },
+  "mame": {
+   "name": "MAME",
+   "website": "https://www.mamedev.org/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "{ImageNameNoExt}",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip"
+     ],
+     "exe": "^mame\\.exe$"
+    }
+   ]
+  },
+  "mednafen": {
+   "name": "Mednafen",
+   "website": "https://mednafen.github.io/",
+   "profiles": [
+    {
+     "name": "Apple II",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "apple_2"
+     ],
+     "exts": [
+      "d13",
+      "sk",
+      "do",
+      "po",
+      "woz",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Atari Lynx",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "atari_lynx"
+     ],
+     "exts": [
+      "lnx",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "NEC TurboGrafx 16",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_16"
+     ],
+     "exts": [
+      "pce",
+      "zip",
+      "m3u"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "NEC TurboGrafx-CD",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "cue",
+      "ccd",
+      "chd",
+      "m3u"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "NEC PC-FX",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nec_pcfx"
+     ],
+     "exts": [
+      "cue",
+      "ccd",
+      "chd",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Nintendo Entertainment System",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "nes",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Nintendo Game Boy",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Nintendo Game Boy Color",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Nintendo Game Boy Advance",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "gba",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Nintendo Virtual Boy",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_virtualboy"
+     ],
+     "exts": [
+      "vb",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "PC Engine SuperGrafx",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nec_supergrafx"
+     ],
+     "exts": [
+      "sgx",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Sega Game Gear",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "sgg",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Sega Genesis",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "gen",
+      "md",
+      "bin",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Sega Master System",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "sms",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Sega Saturn",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "chd",
+      "iso",
+      "bin",
+      "cue",
+      "m3u"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "SNK Neo Geo Pocket",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "snk_neogeopocket"
+     ],
+     "exts": [
+      "ngp",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "SNK Neo Geo Pocket Color",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "snk_neogeopocket_color"
+     ],
+     "exts": [
+      "ngc",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Sony PlayStation",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "chd",
+      "cue",
+      "ccd",
+      "mds",
+      "m3u"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Super Nintendo Entertainment System",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "smc",
+      "sfc",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Bandai WonderSwan",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "bandai_wonderswan"
+     ],
+     "exts": [
+      "ws",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    },
+    {
+     "name": "Bandai WonderSwan Color",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "bandai_wonderswan_color"
+     ],
+     "exts": [
+      "wsc",
+      "zip"
+     ],
+     "exe": "^mednafen\\.exe$"
+    }
+   ]
+  },
+  "mesen-s": {
+   "name": "Mesen-S",
+   "website": "https://github.com/SourMesen/Mesen-S",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc",
+      "zip",
+      "7z"
+     ],
+     "exe": "^Mesen-S\\.exe$"
+    }
+   ]
+  },
+  "mesen": {
+   "name": "Mesen",
+   "website": "https://www.mesen.ca/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "/fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "nes",
+      "unf",
+      "fds",
+      "nsf",
+      "nsfe",
+      "zip",
+      "7z",
+      "ips",
+      "bps",
+      "ups"
+     ],
+     "exe": "^Mesen\\.exe$"
+    },
+    {
+     "name": "Game Boy",
+     "args": "/fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb",
+      "gbs",
+      "zip"
+     ],
+     "exe": "^Mesen\\.exe$"
+    },
+    {
+     "name": "Game Boy Color",
+     "args": "/fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc",
+      "zip"
+     ],
+     "exe": "^Mesen\\.exe$"
+    },
+    {
+     "name": "NES",
+     "args": "/fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "nes",
+      "fds",
+      "unif",
+      "studybox",
+      "nsf",
+      "nsfe",
+      "zip"
+     ],
+     "exe": "^Mesen\\.exe$"
+    },
+    {
+     "name": "PC Engine",
+     "args": "/fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_16"
+     ],
+     "exts": [
+      "pce",
+      "hes",
+      "zip"
+     ],
+     "exe": "^Mesen\\.exe$"
+    },
+    {
+     "name": "PC Engine CD",
+     "args": "/fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "cue",
+      "zip"
+     ],
+     "exe": "^Mesen\\.exe$"
+    },
+    {
+     "name": "PC Engine SuperGrafx",
+     "args": "/fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nec_supergrafx"
+     ],
+     "exts": [
+      "pce",
+      "sgx",
+      "zip"
+     ],
+     "exe": "^Mesen\\.exe$"
+    },
+    {
+     "name": "SNES",
+     "args": "/fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "fig",
+      "smc",
+      "spc",
+      "zip"
+     ],
+     "exe": "^Mesen\\.exe$"
+    }
+   ]
+  },
+  "model2emulator": {
+   "name": "Model 2 Emulator",
+   "website": "https://segaretro.org/Model_2_Emulator",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "{ImageNameNoExt}",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip"
+     ],
+     "exe": "^emulator_multicpu\\.exe$"
+    }
+   ]
+  },
+  "nanoboyadvance": {
+   "name": "NanoboyAdvance",
+   "website": "https://github.com/fleroviux/NanoboyAdvance",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "gba",
+      "zip"
+     ],
+     "exe": "^NanoboyAdvance\\.exe$"
+    }
+   ]
+  },
+  "nestopia": {
+   "name": "Nestopia",
+   "website": "http://nestopia.sourceforge.net/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "nes",
+      "unf",
+      "fds",
+      "nsf",
+      "zip"
+     ],
+     "exe": "^nestopia\\.exe$"
+    }
+   ]
+  },
+  "nulldc": {
+   "name": "NullDC",
+   "website": "http://segaretro.org/NullDC",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-config nullDC_GUI:Fullscreen=1 -config nullDC:Emulator.Autostart=1 -config ImageReader:LoadDefaultImage=1 -config ImageReader:DefaultImage=\"{ImagePath}\"",
+     "platforms": [
+      "sega_dreamcast"
+     ],
+     "exts": [
+      "iso",
+      "bwt",
+      "cdi",
+      "b5t",
+      "b6t",
+      "ccd",
+      "cue",
+      "mds",
+      "nrg",
+      "pdi",
+      "gdi"
+     ],
+     "exe": "^nullDC.*\\.exe$"
+    }
+   ]
+  },
+  "pcsx2": {
+   "name": "PCSX2",
+   "website": "https://pcsx2.net/",
+   "profiles": [
+    {
+     "name": "Default 32bit",
+     "args": "\"{ImagePath}\" --nogui --fullboot --fullscreen",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "iso",
+      "bin",
+      "mdf",
+      "nrg",
+      "img",
+      "gz",
+      "cso",
+      "chd",
+      "m3u"
+     ],
+     "exe": "^pcsx2\\.exe$"
+    },
+    {
+     "name": "Default 64bit",
+     "args": "\"{ImagePath}\" --nogui --fullboot --fullscreen",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "iso",
+      "bin",
+      "mdf",
+      "nrg",
+      "img",
+      "gz",
+      "cso",
+      "chd",
+      "m3u"
+     ],
+     "exe": "^pcsx2x64\\.exe$"
+    },
+    {
+     "name": "Default QT",
+     "args": "-fullscreen -slowboot -- {ImagePath}",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "iso",
+      "bin",
+      "mdf",
+      "nrg",
+      "img",
+      "gz",
+      "cso",
+      "chd",
+      "m3u"
+     ],
+     "exe": "^pcsx2-qt\\.exe$"
+    },
+    {
+     "name": "64bit AVX2",
+     "args": "\"{ImagePath}\" --nogui --fullboot --fullscreen",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "iso",
+      "bin",
+      "mdf",
+      "nrg",
+      "img",
+      "gz",
+      "cso",
+      "chd",
+      "m3u"
+     ],
+     "exe": "^pcsx2x64-avx2\\.exe$"
+    },
+    {
+     "name": "64bit AVX2 QT",
+     "args": "-fullscreen -slowboot -- {ImagePath}",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "iso",
+      "bin",
+      "mdf",
+      "nrg",
+      "img",
+      "gz",
+      "cso",
+      "chd",
+      "m3u"
+     ],
+     "exe": "^pcsx2-qtx64-avx2\\.exe$"
+    },
+    {
+     "name": "64bit SSE4 QT",
+     "args": "-fullscreen -slowboot -- {ImagePath}",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "iso",
+      "bin",
+      "mdf",
+      "nrg",
+      "img",
+      "gz",
+      "cso",
+      "chd",
+      "m3u"
+     ],
+     "exe": "^pcsx2-qtx64\\.exe$"
+    }
+   ]
+  },
+  "pcsxr-pgxp": {
+   "name": "PCSXR-PGXP",
+   "website": "https://github.com/iCatButler/pcsxr/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-cdfile \"{ImagePath}\" -nogui -slowboot",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "bin",
+      "iso",
+      "img",
+      "cue"
+     ],
+     "exe": "^pcsxr-pgxp\\.exe$"
+    }
+   ]
+  },
+  "pcem": {
+   "name": "PCem",
+   "website": "https://pcem-emulator.co.uk/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--config \"{ImagePath}\"",
+     "platforms": [
+      "pc_windows",
+      "pc_dos"
+     ],
+     "exts": [
+      "cfg"
+     ],
+     "exe": "^pcem\\.exe$"
+    }
+   ]
+  },
+  "ppsspp": {
+   "name": "PPSSPP",
+   "website": "https://www.ppsspp.org/",
+   "profiles": [
+    {
+     "name": "64bit",
+     "args": "\"{ImagePath}\" --pause-menu-exit --fullscreen",
+     "platforms": [
+      "sony_psp"
+     ],
+     "exts": [
+      "iso",
+      "cso",
+      "pbp",
+      "chd"
+     ],
+     "exe": "^PPSSPPWindows64\\.exe$"
+    },
+    {
+     "name": "32bit",
+     "args": "\"{ImagePath}\" --pause-menu-exit --fullscreen",
+     "platforms": [
+      "sony_psp"
+     ],
+     "exts": [
+      "iso",
+      "cso",
+      "pbp",
+      "chd"
+     ],
+     "exe": "^PPSSPPWindows\\.exe$"
+    }
+   ]
+  },
+  "project64": {
+   "name": "Project64",
+   "website": "https://www.pj64-emu.com/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "rom",
+      "n64",
+      "v64",
+      "z64",
+      "jap",
+      "pal",
+      "usa",
+      "zip",
+      "7z"
+     ],
+     "exe": "^Project64\\.exe$"
+    }
+   ]
+  },
+  "ralibretro": {
+   "name": "RALibRetro",
+   "website": "https://retroachievements.org/download.php#ralibretro",
+   "profiles": [
+    {
+     "name": "EightyOne",
+     "args": "--core 81_libretro --system 31 --game \"{ImagePath}\"",
+     "platforms": [
+      "sinclair_zx81"
+     ],
+     "exts": [
+      "7z",
+      "p",
+      "t81",
+      "tzx",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Arduous",
+     "args": "--core arduous_libretro --system 71 --game \"{ImagePath}\"",
+     "platforms": [
+      "arduboy"
+     ],
+     "exts": [
+      "hex",
+      "arduboy"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Atari800",
+     "args": "--core atari800_libretro --system 50 --game \"{ImagePath}\"",
+     "platforms": [
+      "atari_5200",
+      "atari_8bit"
+     ],
+     "exts": [
+      "7z",
+      "a52",
+      "atr",
+      "atx",
+      "bin",
+      "car",
+      "cas",
+      "cdm",
+      "com",
+      "xex",
+      "xfd",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "BlastEm",
+     "args": "--core blastem_libretro --system 1 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "68k",
+      "7z",
+      "bin",
+      "gen",
+      "md",
+      "sgd",
+      "smd",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "blueMSX",
+     "args": "--core bluemsx_libretro --system 44 --game \"{ImagePath}\"",
+     "platforms": [
+      "coleco_vision"
+     ],
+     "exts": [
+      "col",
+      "rom"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "blueMSX",
+     "args": "--core bluemsx_libretro --system 33 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_sg1000"
+     ],
+     "exts": [
+      "sg"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "blueMSX",
+     "args": "--core bluemsx_libretro --system 29 --game \"{ImagePath}\"",
+     "platforms": [
+      "microsoft_msx"
+     ],
+     "exts": [
+      "dsk",
+      "cas",
+      "mx1",
+      "mx2",
+      "rom",
+      "ri",
+      "m3u"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes 2014 (Accuracy)",
+     "args": "--core bsnes2014_accuracy_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes 2014 (Balanced)",
+     "args": "--core bsnes2014_balanced_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes 2014 (Performance)",
+     "args": "--core bsnes2014_performance_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes C++98 (v085)",
+     "args": "--core bsnes_cplusplus98_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes-mercury (Accuracy)",
+     "args": "--core bsnes_mercury_accuracy_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes-mercury (Balanced)",
+     "args": "--core bsnes_mercury_balanced_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes-mercury (Performance)",
+     "args": "--core bsnes_mercury_performance_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes",
+     "args": "--core bsnes_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes",
+     "args": "--core bsnes_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes",
+     "args": "--core bsnes_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes-hd beta",
+     "args": "--core bsnes_hd_beta_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes-hd beta",
+     "args": "--core bsnes_hd_beta_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "bsnes-hd beta",
+     "args": "--core bsnes_hd_beta_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Caprice32",
+     "args": "--core cap32_libretro --system 37 --game \"{ImagePath}\"",
+     "platforms": [
+      "amstrad_cpc"
+     ],
+     "exts": [
+      "7z",
+      "cdt",
+      "cpr",
+      "dsk",
+      "m3u",
+      "sna",
+      "tap",
+      "voc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Citra",
+     "args": "--core citra_libretro --system 62 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "7z",
+      "app",
+      "axf",
+      "cci",
+      "cxi",
+      "elf",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Citra 2018",
+     "args": "--core citra2018_libretro --system 62 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "7z",
+      "app",
+      "axf",
+      "cci",
+      "cxi",
+      "elf",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "CrocoDS",
+     "args": "--core crocods_libretro --system 37 --game \"{ImagePath}\"",
+     "platforms": [
+      "amstrad_cpc"
+     ],
+     "exts": [
+      "7z",
+      "dsk",
+      "kcr",
+      "sna",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "DeSmuME 2015",
+     "args": "--core desmume2015_libretro --system 18 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "nds",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "DeSmuME",
+     "args": "--core desmume_libretro --system 18 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "nds",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "DOSBox Pure",
+     "args": "--core dosbox_pure_libretro --system 26 --game \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "dosz"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "DuckStation",
+     "args": "--core duckstation_libretro --system 12 --game \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "m3u",
+      "cue",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "FB Alpha",
+     "args": "--core fbalpha_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "FinalBurn Neo",
+     "args": "--core fbneo_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip",
+      "7z"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "FCEUmm",
+     "args": "--core fceumm_libretro --system 7 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "fds",
+      "nes",
+      "unf",
+      "unif",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Flycast",
+     "args": "--core flycast_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip",
+      "7z"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Flycast",
+     "args": "--core flycast_libretro --system 40 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_dreamcast"
+     ],
+     "exts": [
+      "gdi",
+      "cue",
+      "m3u",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "fMSX",
+     "args": "--core fmsx_libretro --system 29 --game \"{ImagePath}\"",
+     "platforms": [
+      "microsoft_msx"
+     ],
+     "exts": [
+      "7z",
+      "cas",
+      "dsk",
+      "mx1",
+      "mx2",
+      "rom",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "FreeChaF",
+     "args": "--core freechaf_libretro --system 57 --game \"{ImagePath}\"",
+     "platforms": [
+      "fairchild_channelf"
+     ],
+     "exts": [
+      "bin"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "FreeIntV",
+     "args": "--core freeintv_libretro --system 45 --game \"{ImagePath}\"",
+     "platforms": [
+      "mattel_intellivision"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "int",
+      "rom",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Frodo",
+     "args": "--core frodo_libretro --system 30 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "d64",
+      "lnx",
+      "p00",
+      "t64",
+      "x64",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Fuse",
+     "args": "--core fuse_libretro --system 59 --game \"{ImagePath}\"",
+     "platforms": [
+      "sinclair_zxspectrum",
+      "sinclair_zxspectrum3"
+     ],
+     "exts": [
+      "7z",
+      "dsk",
+      "rzx",
+      "scl",
+      "tap",
+      "trd",
+      "tzx",
+      "z80",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Gambatte",
+     "args": "--core gambatte_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb",
+      "dmg"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Gambatte",
+     "args": "--core gambatte_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Gearboy",
+     "args": "--core gearboy_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb",
+      "dmg",
+      "sgb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Gearboy",
+     "args": "--core gearboy_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc",
+      "cgb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Gearsystem",
+     "args": "--core gearsystem_libretro --system 11 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "bin",
+      "sms",
+      "rom"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Gearsystem",
+     "args": "--core gearsystem_libretro --system 15 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "gg"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Gearsystem",
+     "args": "--core gearsystem_libretro --system 33 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_sg1000"
+     ],
+     "exts": [
+      "sg"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Genesis Plus GX (Sega Genesis)",
+     "args": "--core genesis_plus_gx_libretro --system 1 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "bin",
+      "gen",
+      "smd",
+      "md",
+      "sms"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Genesis Plus GX (Sega Master System)",
+     "args": "--core genesis_plus_gx_libretro --system 11 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "bin",
+      "gen",
+      "smd",
+      "md",
+      "sms"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Genesis Plus GX (Sega Game Gear)",
+     "args": "--core genesis_plus_gx_libretro --system 15 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "gg",
+      "sg"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Genesis Plus GX",
+     "args": "--core genesis_plus_gx_libretro --system 9 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_cd"
+     ],
+     "exts": [
+      "cue",
+      "iso",
+      "m3u",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Genesis Plus GX",
+     "args": "--core genesis_plus_gx_libretro --system 33 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_sg1000"
+     ],
+     "exts": [
+      "sg"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "gpSP",
+     "args": "--core gpsp_libretro --system 5 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "gba",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "GW",
+     "args": "--core gw_libretro --system 60 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameandwatch"
+     ],
+     "exts": [
+      "mgw"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Kronos",
+     "args": "--core kronos_libretro --system 39 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "m3u",
+      "cue"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Handy",
+     "args": "--core handy_libretro --system 13 --game \"{ImagePath}\"",
+     "platforms": [
+      "atari_lynx"
+     ],
+     "exts": [
+      "7z",
+      "lnx",
+      "o",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Hatari",
+     "args": "--core hatari_libretro --system 36 --game \"{ImagePath}\"",
+     "platforms": [
+      "atari_st"
+     ],
+     "exts": [
+      "7z",
+      "dim",
+      "ipf",
+      "m3u",
+      "msa",
+      "st",
+      "stx",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "HBMAME",
+     "args": "--core hbmame_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Higan Accuracy",
+     "args": "--core higan_sfc_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Higan Accuracy",
+     "args": "--core higan_sfc_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Higan Accuracy",
+     "args": "--core higan_sfc_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "nSide Balanced",
+     "args": "--core higan_sfc_balanced_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "nSide Balanced",
+     "args": "--core higan_sfc_balanced_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "nSide Balanced",
+     "args": "--core higan_sfc_balanced_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "MAME 2003",
+     "args": "--core mame2003_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "MAME 2003 Plus",
+     "args": "--core mame2003_plus_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "MAME 2010",
+     "args": "--core mame2010_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip",
+      "7z",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "MAME 2015",
+     "args": "--core mame2015_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "MAME 2016",
+     "args": "--core mame2016_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "MAME",
+     "args": "--core mame_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle GBA",
+     "args": "--core mednafen_gba_libretro --system 5 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "7z",
+      "agb",
+      "bin",
+      "gba",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle Lynx",
+     "args": "--core mednafen_lynx_libretro --system 13 --game \"{ImagePath}\"",
+     "platforms": [
+      "atari_lynx"
+     ],
+     "exts": [
+      "7z",
+      "lnx",
+      "o",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle NeoPop",
+     "args": "--core mednafen_ngp_libretro --system 14 --game \"{ImagePath}\"",
+     "platforms": [
+      "snk_neogeopocket"
+     ],
+     "exts": [
+      "7z",
+      "ngc",
+      "ngp",
+      "ngpc",
+      "npc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle PCE",
+     "args": "--core mednafen_pce_libretro --system 8 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_16"
+     ],
+     "exts": [
+      "pce",
+      "sgx"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle PCE",
+     "args": "--core mednafen_pce_libretro --system 76 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "m3u",
+      "cue"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle PCE Fast",
+     "args": "--core mednafen_pce_fast_libretro --system 8 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_16"
+     ],
+     "exts": [
+      "pce"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle PCE Fast",
+     "args": "--core mednafen_pce_fast_libretro --system 76 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "m3u",
+      "cue",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle PC-FX",
+     "args": "--core mednafen_pcfx_libretro --system 49 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_pcfx"
+     ],
+     "exts": [
+      "m3u",
+      "cue",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle PSX",
+     "args": "--core mednafen_psx_libretro --system 12 --game \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "m3u",
+      "cue",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle PSX HW",
+     "args": "--core mednafen_psx_hw_libretro --system 12 --game \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "m3u",
+      "cue",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle Saturn",
+     "args": "--core mednafen_saturn_libretro --system 39 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "m3u",
+      "cue"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Supafaust",
+     "args": "--core mednafen_supafaust_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle SuperGrafX",
+     "args": "--core mednafen_supergrafx_libretro --system 8 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_16"
+     ],
+     "exts": [
+      "pce",
+      "sgx"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle SuperGrafX",
+     "args": "--core mednafen_supergrafx_libretro --system 76 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "m3u",
+      "cue",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle VB",
+     "args": "--core mednafen_vb_libretro --system 28 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_virtualboy"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "vb",
+      "vboy",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Beetle WonderSwan",
+     "args": "--core mednafen_wswan_libretro --system 53 --game \"{ImagePath}\"",
+     "platforms": [
+      "bandai_wonderswan"
+     ],
+     "exts": [
+      "7z",
+      "pc2",
+      "ws",
+      "wsc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "melonDS",
+     "args": "--core melonds_libretro --system 18 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "7z",
+      "nds",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "melonDS DS",
+     "args": "--core melondsds_libretro --system 18 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "nds",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "melonDS DS",
+     "args": "--core melondsds_libretro --system 78 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_dsi"
+     ],
+     "exts": [
+      "nds",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Mesen",
+     "args": "--core mesen_libretro --system 7 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "fds",
+      "nes",
+      "unf",
+      "unif",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Mesen-S",
+     "args": "--core mesen-s_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc",
+      "swc",
+      "fig",
+      "bs"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Mesen-S",
+     "args": "--core mesen-s_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Mesen-S",
+     "args": "--core mesen-s_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Meteor",
+     "args": "--core meteor_libretro --system 5 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "7z",
+      "gba",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "mGBA",
+     "args": "--core mgba_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "mGBA",
+     "args": "--core mgba_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "mGBA",
+     "args": "--core mgba_libretro --system 5 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "gba"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Mupen64Plus-Next",
+     "args": "--core mupen64plus_next_libretro --system 2 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "n64",
+      "u1",
+      "v64",
+      "z64",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Neko Project II",
+     "args": "--core nekop2_libretro --system 48 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_pc98"
+     ],
+     "exts": [
+      "2hd",
+      "7z",
+      "88d",
+      "98d",
+      "cmd",
+      "d88",
+      "d98",
+      "dup",
+      "fdd",
+      "fdi",
+      "hdd",
+      "hdi",
+      "hdm",
+      "nhd",
+      "tfd",
+      "thd",
+      "xdf",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "NeoCD",
+     "args": "--core neocd_libretro --system 56 --game \"{ImagePath}\"",
+     "platforms": [
+      "snk_neogeo_cd"
+     ],
+     "exts": [
+      "7z",
+      "chd",
+      "cue",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Nestopia UE",
+     "args": "--core nestopia_libretro --system 7 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "fds",
+      "nes",
+      "unf",
+      "unif",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Neko Project II Kai",
+     "args": "--core np2kai_libretro --system 48 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_pc98"
+     ],
+     "exts": [
+      "2hd",
+      "7z",
+      "88d",
+      "98d",
+      "cmd",
+      "d88",
+      "d98",
+      "dup",
+      "fdd",
+      "fdi",
+      "hdd",
+      "hdi",
+      "hdm",
+      "hdn",
+      "nhd",
+      "tfd",
+      "thd",
+      "xdf",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "O2EM",
+     "args": "--core o2em_libretro --system 23 --game \"{ImagePath}\"",
+     "platforms": [
+      "magnavox_odyssey_2"
+     ],
+     "exts": [
+      "bin"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Opera",
+     "args": "--core opera_libretro --system 43 --game \"{ImagePath}\"",
+     "platforms": [
+      "3do"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "chd",
+      "cue",
+      "iso",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "ParaLLEl N64",
+     "args": "--core parallel_n64_libretro --system 2 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "n64",
+      "ndd",
+      "u1",
+      "v64",
+      "z64",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "pcsx2",
+     "args": "--core pcsx2_libretro --system 21 --game \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "cue",
+      "iso"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "PCSX-ReARMed",
+     "args": "--core pcsx_rearmed_libretro --system 12 --game \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "m3u",
+      "cue",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "PicoDrive (Sega Genesis)",
+     "args": "--core picodrive_libretro --system 1 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "bin",
+      "gen",
+      "smd",
+      "md",
+      "sms"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "PicoDrive (Sega Master System)",
+     "args": "--core picodrive_libretro --system 11 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "bin",
+      "gen",
+      "smd",
+      "md",
+      "sms"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "PicoDrive",
+     "args": "--core picodrive_libretro --system 9 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_cd"
+     ],
+     "exts": [
+      "cue",
+      "m3u",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "PicoDrive",
+     "args": "--core picodrive_libretro --system 10 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_32x"
+     ],
+     "exts": [
+      "32x",
+      "bin"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "PicoDrive",
+     "args": "--core picodrive_libretro --system 15 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "gg"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Play!",
+     "args": "--core play_libretro --system 21 --game \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "chd",
+      "cso",
+      "cue",
+      "elf",
+      "iso",
+      "isz"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "PokeMini",
+     "args": "--core pokemini_libretro --system 24 --game \"{ImagePath}\"",
+     "platforms": [
+      "pokemon_mini"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cso",
+      "elf",
+      "iso",
+      "isz",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Potator",
+     "args": "--core potator_libretro --system 63 --game \"{ImagePath}\"",
+     "platforms": [
+      "watara_supervision"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "sv",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "PPSSPP",
+     "args": "--core ppsspp_libretro --system 41 --game \"{ImagePath}\"",
+     "platforms": [
+      "sony_psp"
+     ],
+     "exts": [
+      "iso",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe\\\\$"
+    },
+    {
+     "name": "ProSystem",
+     "args": "--core prosystem_libretro --system 51 --game \"{ImagePath}\"",
+     "platforms": [
+      "atari_7800"
+     ],
+     "exts": [
+      "7z",
+      "a78",
+      "bin",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "P-UAE",
+     "args": "--core puae_libretro --system 35 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga"
+     ],
+     "exts": [
+      "7z",
+      "adf",
+      "adz",
+      "ccd",
+      "chd",
+      "cue",
+      "dms",
+      "fdi",
+      "hdf",
+      "hdz",
+      "info",
+      "ipf",
+      "iso",
+      "lha",
+      "m3u",
+      "mds",
+      "nrg",
+      "rp9",
+      "slave",
+      "uae",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "PX68k",
+     "args": "--core px68k_libretro --system 52 --game \"{ImagePath}\"",
+     "platforms": [
+      "sharp_x68000"
+     ],
+     "exts": [
+      "2hd",
+      "7z",
+      "88d",
+      "cmd",
+      "d88",
+      "dim",
+      "dup",
+      "hdf",
+      "hdm",
+      "img",
+      "m3u",
+      "xdf",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "QUASI88",
+     "args": "--core quasi88_libretro --system 47 --game \"{ImagePath}\"",
+     "platforms": [
+      "nec_pc88"
+     ],
+     "exts": [
+      "d88",
+      "u88",
+      "m3u"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "QuickNES",
+     "args": "--core quicknes_libretro --system 7 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "nes",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "RACE",
+     "args": "--core race_libretro --system 14 --game \"{ImagePath}\"",
+     "platforms": [
+      "snk_neogeopocket"
+     ],
+     "exts": [
+      "7z",
+      "ngc",
+      "ngp",
+      "ngpc",
+      "npc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "SameBoy",
+     "args": "--core sameboy_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "SameBoy",
+     "args": "--core sameboy_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "SameDuck",
+     "args": "--core sameduck_libretro --system 69 --game \"{ImagePath}\"",
+     "platforms": [
+      "megaduck"
+     ],
+     "exts": [
+      "bin"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "SMS Plus GX (Sega Master System)",
+     "args": "--core smsplus_libretro --system 11 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "col",
+      "gg",
+      "rom",
+      "sg",
+      "sms",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "SMS Plus GX (Sega Game Gear)",
+     "args": "--core smsplus_libretro --system 15 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "col",
+      "gg",
+      "rom",
+      "sg",
+      "sms",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "SMS Plus GX (Sega SG-1000)",
+     "args": "--core smsplus_libretro --system 33 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_sg1000"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "col",
+      "gg",
+      "rom",
+      "sg",
+      "sms",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "SMS Plus GX (Colecovision)",
+     "args": "--core smsplus_libretro --system 44 --game \"{ImagePath}\"",
+     "platforms": [
+      "coleco_vision"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "col",
+      "gg",
+      "rom",
+      "sg",
+      "sms",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Snes9x 2002",
+     "args": "--core snes9x2002_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Snes9x 2005",
+     "args": "--core snes9x2005_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Snes9x 2005 Plus",
+     "args": "--core snes9x2005_plus_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Snes9x 2010",
+     "args": "--core snes9x2010_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Snes9x",
+     "args": "--core snes9x_libretro --system 3 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bs",
+      "fig",
+      "sfc",
+      "smc",
+      "st",
+      "swc",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Stella 2014",
+     "args": "--core stella2014_libretro --system 25 --game \"{ImagePath}\"",
+     "platforms": [
+      "atari_2600"
+     ],
+     "exts": [
+      "7z",
+      "a26",
+      "bin",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Stella",
+     "args": "--core stella_libretro --system 25 --game \"{ImagePath}\"",
+     "platforms": [
+      "atari_2600"
+     ],
+     "exts": [
+      "7z",
+      "a26",
+      "bin",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "SwanStation",
+     "args": "--core swanstation_libretro --system 12 --game \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "m3u",
+      "cue",
+      "chd"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "TGB Dual",
+     "args": "--core tgbdual_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb",
+      "sgb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "TGB Dual",
+     "args": "--core tgbdual_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Theodore",
+     "args": "--core theodore_libretro --system 66 --game \"{ImagePath}\"",
+     "platforms": [
+      "thomson_to7"
+     ],
+     "exts": [
+      "7z",
+      "fd",
+      "k7",
+      "m5",
+      "m7",
+      "rom",
+      "sap",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "TIC-80",
+     "args": "--core tic80_libretro --system 65 --game \"{ImagePath}\"",
+     "platforms": [
+      "tic_80"
+     ],
+     "exts": [
+      "tic"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "UME 2015",
+     "args": "--core ume2015_libretro --system 27 --game \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Uzem",
+     "args": "--core uzem_libretro --system 80 --game \"{ImagePath}\"",
+     "platforms": [
+      "uzebox"
+     ],
+     "exts": [
+      "uze"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "VBA Next",
+     "args": "--core vba_next_libretro --system 5 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "7z",
+      "gba",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "VBA-M",
+     "args": "--core vbam_libretro --system 4 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb",
+      "dmg",
+      "sgb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "VBA-M",
+     "args": "--core vbam_libretro --system 6 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc",
+      "cgb"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "VBA-M",
+     "args": "--core vbam_libretro --system 5 --game \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "gba"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "VecX",
+     "args": "--core vecx_libretro --system 46 --game \"{ImagePath}\"",
+     "platforms": [
+      "vectrex"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "vec",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Vice x128",
+     "args": "--core vice_x128_libretro --system 30 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Vice x64",
+     "args": "--core vice_x64_libretro --system 30 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Vice x64sc",
+     "args": "--core vice_x64sc_libretro --system 30 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Vice xcbm2",
+     "args": "--core vice_xcbm2_libretro --system 30 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Vice xcbm5x0",
+     "args": "--core vice_xcbm5x0_libretro --system 30 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Vice xpet",
+     "args": "--core vice_xpet_libretro --system 30 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Vice xplus4",
+     "args": "--core vice_xplus4_libretro --system 30 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Vice xscpu64",
+     "args": "--core vice_xscpu64_libretro --system 30 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Vice xvic",
+     "args": "--core vice_xvic_libretro --system 34 --game \"{ImagePath}\"",
+     "platforms": [
+      "commodore_vci20"
+     ],
+     "exts": [
+      20,
+      40,
+      60,
+      "7z",
+      "a0",
+      "b0",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "rom",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Virtual Jaguar",
+     "args": "--core virtualjaguar_libretro --system 17 --game \"{ImagePath}\"",
+     "platforms": [
+      "atari_jaguar"
+     ],
+     "exts": [
+      "j64",
+      "rom"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "WASM-4",
+     "args": "--core wasm4_libretro --system 72 --game \"{ImagePath}\"",
+     "platforms": [
+      "wasm4"
+     ],
+     "exts": [
+      "wasm"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "X1",
+     "args": "--core x1_libretro --system 64 --game \"{ImagePath}\"",
+     "platforms": [
+      "sharp_x1"
+     ],
+     "exts": [],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "YabaSanshiro",
+     "args": "--core yabasanshiro_libretro --system 39 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "cue"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    },
+    {
+     "name": "Yabause",
+     "args": "--core yabause_libretro --system 39 --game \"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "cue",
+      "m3u",
+      "iso"
+     ],
+     "exe": "^RALibretro\\.exe$"
+    }
+   ]
+  },
+  "raproject64": {
+   "name": "RAProject64",
+   "website": "https://github.com/RetroAchievements/RAProject64",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "rom",
+      "n64",
+      "v64",
+      "z64",
+      "jap",
+      "pal",
+      "usa",
+      "zip",
+      "7z"
+     ],
+     "exe": "^RAProject64\\.exe$"
+    }
+   ]
+  },
+  "rpcs3": {
+   "name": "RPCS3",
+   "website": "https://rpcs3.net/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation3"
+     ],
+     "exts": [],
+     "exe": "^rpcs3.*\\.exe$"
+    },
+    {
+     "name": "Default QT6",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation3"
+     ],
+     "exts": [],
+     "exe": "^rpcs3.*\\.exe$"
+    }
+   ]
+  },
+  "reicast": {
+   "name": "Reicast",
+   "website": "https://reicast.com/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_dreamcast"
+     ],
+     "exts": [
+      "gdi",
+      "cdi",
+      "chd"
+     ],
+     "exe": "^reicast.*\\.exe$"
+    }
+   ]
+  },
+  "retroarch": {
+   "name": "RetroArch",
+   "website": "http://www.retroarch.com/",
+   "profiles": [
+    {
+     "name": "4DO",
+     "args": "-L \".\\cores\\4do_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "3do"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "chd",
+      "cue",
+      "iso",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "a5200",
+     "args": "-L \".\\cores\\a5200_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_5200"
+     ],
+     "exts": [
+      "7z",
+      "a52",
+      "bin",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Ardens",
+     "args": "-L \".\\cores\\ardens_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "arduboy"
+     ],
+     "exts": [
+      "hex",
+      "arduboy"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Arduous",
+     "args": "-L \".\\cores\\arduous_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "arduboy"
+     ],
+     "exts": [
+      "hex"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Atari800",
+     "args": "-L \".\\cores\\atari800_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_5200",
+      "atari_8bit"
+     ],
+     "exts": [
+      "7z",
+      "a52",
+      "atr",
+      "atx",
+      "bin",
+      "car",
+      "cas",
+      "com",
+      "dcm",
+      "m3u",
+      "rom",
+      "xex",
+      "xfd",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle bsnes",
+     "args": "-L \".\\cores\\mednafen_snes_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bs",
+      "fig",
+      "sfc",
+      "smc",
+      "st",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle GBA",
+     "args": "-L \".\\cores\\mednafen_gba_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "7z",
+      "agb",
+      "bin",
+      "gba",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle Lynx",
+     "args": "-L \".\\cores\\mednafen_lynx_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_lynx"
+     ],
+     "exts": [
+      "7z",
+      "lnx",
+      "lyx",
+      "o",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle NeoPop",
+     "args": "-L \".\\cores\\mednafen_ngp_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "snk_neogeopocket",
+      "snk_neogeopocket_color"
+     ],
+     "exts": [
+      "7z",
+      "ngc",
+      "ngp",
+      "ngpc",
+      "npc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle PC-FX",
+     "args": "-L \".\\cores\\mednafen_pcfx_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nec_pcfx"
+     ],
+     "exts": [
+      "7z",
+      "ccd",
+      "chd",
+      "cue",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle PCE",
+     "args": "-L \".\\cores\\mednafen_pce_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nec_supergrafx",
+      "nec_turbografx_16",
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "7z",
+      "ccd",
+      "chd",
+      "cue",
+      "m3u",
+      "pce",
+      "sgx",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle PCE Fast",
+     "args": "-L \".\\cores\\mednafen_pce_fast_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_16",
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "7z",
+      "ccd",
+      "chd",
+      "cue",
+      "m3u",
+      "pce",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle PSX",
+     "args": "-L \".\\cores\\mednafen_psx_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "ccd",
+      "chd",
+      "cue",
+      "exe",
+      "m3u",
+      "pbp",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle PSX HW",
+     "args": "-L \".\\cores\\mednafen_psx_hw_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "ccd",
+      "chd",
+      "cue",
+      "exe",
+      "m3u",
+      "pbp",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle Saturn",
+     "args": "-L \".\\cores\\mednafen_saturn_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "7z",
+      "ccd",
+      "chd",
+      "cue",
+      "m3u",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle Supafaust",
+     "args": "-L \".\\cores\\mednafen_supafaust_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle SuperGrafx",
+     "args": "-L \".\\cores\\mednafen_supergrafx_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nec_supergrafx",
+      "nec_turbografx_16",
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "7z",
+      "ccd",
+      "chd",
+      "cue",
+      "pce",
+      "sgx",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle VB",
+     "args": "-L \".\\cores\\mednafen_vb_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_virtualboy"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "vb",
+      "vboy",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Beetle WonderSwan",
+     "args": "-L \".\\cores\\mednafen_wswan_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "bandai_wonderswan",
+      "bandai_wonderswan_color"
+     ],
+     "exts": [
+      "7z",
+      "pc2",
+      "pcv2",
+      "ws",
+      "wsc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "BlastEm",
+     "args": "-L \".\\cores\\blastem_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "68k",
+      "7z",
+      "bin",
+      "gen",
+      "md",
+      "sgd",
+      "smd",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "blueMSX",
+     "args": "-L \".\\cores\\bluemsx_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "microsoft_msx",
+      "microsoft_msx2"
+     ],
+     "exts": [
+      "7z",
+      "cas",
+      "col",
+      "dsk",
+      "m3u",
+      "mx1",
+      "mx2",
+      "ri",
+      "rom",
+      "sc",
+      "sf",
+      "sg",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bnes/higan",
+     "args": "-L \".\\cores\\bnes_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "nes",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Boytacean",
+     "args": "-L \".\\cores\\boytacean_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "gb",
+      "gbc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes",
+     "args": "-L \".\\cores\\bsnes_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bs",
+      "fig",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes 2014 Accuracy",
+     "args": "-L \".\\cores\\bsnes2014_accuracy_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "bs",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "st",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes 2014 Balanced",
+     "args": "-L \".\\cores\\bsnes2014_balanced_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "bs",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "st",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes 2014 Performance",
+     "args": "-L \".\\cores\\bsnes2014_performance_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "bs",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "st",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes C++98 (v085)",
+     "args": "-L \".\\cores\\bsnes_cplusplus98_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bs",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "st",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes-hd beta",
+     "args": "-L \".\\cores\\bsnes_hd_beta_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bs",
+      "fig",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes-jg",
+     "args": "-L \".\\cores\\bsnes-jg_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bs",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "st",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes-mercury Accuracy",
+     "args": "-L \".\\cores\\bsnes_mercury_accuracy_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "bs",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "st",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes-mercury Balanced",
+     "args": "-L \".\\cores\\bsnes_mercury_balanced_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "bs",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "st",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "bsnes-mercury Performance",
+     "args": "-L \".\\cores\\bsnes_mercury_performance_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "bs",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "st",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Caprice32",
+     "args": "-L \".\\cores\\cap32_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "amstrad_cpc"
+     ],
+     "exts": [
+      "7z",
+      "cdt",
+      "cpr",
+      "dsk",
+      "m3u",
+      "sna",
+      "tap",
+      "voc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "ChimeraSNES",
+     "args": "-L \".\\cores\\chimerasnes_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bs",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "st",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Citra",
+     "args": "-L \".\\cores\\citra_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "7z",
+      "app",
+      "axf",
+      "cci",
+      "cxi",
+      "elf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Citra 2018",
+     "args": "-L \".\\cores\\citra2018_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "7z",
+      "app",
+      "axf",
+      "cci",
+      "cxi",
+      "elf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Citra Canary/Experimental",
+     "args": "-L \".\\cores\\citra_canary_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "7z",
+      "app",
+      "axf",
+      "cci",
+      "cxi",
+      "elf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "CrocoDS",
+     "args": "-L \".\\cores\\crocods_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "amstrad_cpc"
+     ],
+     "exts": [
+      "7z",
+      "dsk",
+      "kcr",
+      "sna",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DeSmuME",
+     "args": "-L \".\\cores\\desmume_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "ids",
+      "nds",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DeSmuME 2015",
+     "args": "-L \".\\cores\\desmume2015_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "ids",
+      "nds",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DirectXBox",
+     "args": "-L \".\\cores\\directxbox_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "xbox"
+     ],
+     "exts": [
+      "7z",
+      "iso",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DOSBox",
+     "args": "-L \".\\cores\\dosbox_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "7z",
+      "bat",
+      "com",
+      "conf",
+      "exe",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DOSBox-core",
+     "args": "-L \".\\cores\\dosbox_core_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "/",
+      "7z",
+      "bat",
+      "com",
+      "conf",
+      "cue",
+      "exe",
+      "img",
+      "iso",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DOSBox-Pure",
+     "args": "-L \".\\cores\\dosbox_pure_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "/",
+      "7z",
+      "bat",
+      "chd",
+      "com",
+      "conf",
+      "cue",
+      "dosz",
+      "exe",
+      "ima",
+      "img",
+      "ins",
+      "iso",
+      "jrc",
+      "m3u",
+      "m3u8",
+      "tc",
+      "vhd",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DOSBox-SVN",
+     "args": "-L \".\\cores\\dosbox_svn_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "/",
+      "7z",
+      "bat",
+      "com",
+      "conf",
+      "cue",
+      "exe",
+      "img",
+      "iso",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DOSBox-SVN CE",
+     "args": "-L \".\\cores\\dosbox_svn_ce_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "7z",
+      "bat",
+      "com",
+      "conf",
+      "cue",
+      "exe",
+      "iso",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DoubleCherryGB",
+     "args": "-L \".\\cores\\DoubleCherryGB_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "cgb",
+      "dmg",
+      "gb",
+      "gbc",
+      "sgb",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "DuckStation",
+     "args": "-L \".\\cores\\duckstation_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "chd",
+      "cue",
+      "ecm",
+      "exe",
+      "img",
+      "iso",
+      "m3u",
+      "mds",
+      "pbp",
+      "psexe",
+      "psf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Emux GB",
+     "args": "-L \".\\cores\\emux_gb_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "gb",
+      "gbc",
+      "rom",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Emux NES",
+     "args": "-L \".\\cores\\emux_nes_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "nes",
+      "rom",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Emux SMS",
+     "args": "-L \".\\cores\\emux_sms_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "bms",
+      "rom",
+      "sms",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "FCEUmm",
+     "args": "-L \".\\cores\\fceumm_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_famicom_disk",
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "fds",
+      "nes",
+      "unf",
+      "unif",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "FinalBurn Neo",
+     "args": "-L \".\\cores\\fbneo_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip",
+      "7z"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "fixGB",
+     "args": "-L \".\\cores\\fixgb_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "gb",
+      "gbc",
+      "gbs",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "fixNES",
+     "args": "-L \".\\cores\\fixnes_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_famicom_disk",
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "fds",
+      "nes",
+      "nsf",
+      "qd",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Flycast",
+     "args": "-L \".\\cores\\flycast_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_dreamcast",
+      "arcade"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cdi",
+      "chd",
+      "cue",
+      "dat",
+      "elf",
+      "gdi",
+      "lst",
+      "m3u",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Flycast GLES2",
+     "args": "-L \".\\cores\\flycast_gles2_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_dreamcast",
+      "arcade"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cdi",
+      "chd",
+      "cue",
+      "dat",
+      "elf",
+      "gdi",
+      "iso",
+      "lst",
+      "m3u",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "fMSX",
+     "args": "-L \".\\cores\\fmsx_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "microsoft_msx",
+      "microsoft_msx2"
+     ],
+     "exts": [
+      "7z",
+      "cas",
+      "dsk",
+      "fdi",
+      "m3u",
+      "mx1",
+      "mx2",
+      "rom",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "FreeIntv",
+     "args": "-L \".\\cores\\freeintv_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "mattel_intellivision"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "int",
+      "rom",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Frodo",
+     "args": "-L \".\\cores\\frodo_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "d64",
+      "lnx",
+      "lyx",
+      "p00",
+      "t64",
+      "x64",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "FS-UAE",
+     "args": "-L \".\\cores\\fsuae_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga"
+     ],
+     "exts": [
+      "7z",
+      "adf",
+      "fs-uae",
+      "ipf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Fuse",
+     "args": "-L \".\\cores\\fuse_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sinclair_zxspectrum",
+      "sinclair_zxspectrum3"
+     ],
+     "exts": [
+      "7z",
+      "dck",
+      "dsk",
+      "rzx",
+      "scl",
+      "sna",
+      "szx",
+      "tap",
+      "trd",
+      "tzx",
+      "z80",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Gambatte",
+     "args": "-L \".\\cores\\gambatte_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "dmg",
+      "gb",
+      "gbc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Gearboy",
+     "args": "-L \".\\cores\\gearboy_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "cgb",
+      "dmg",
+      "gb",
+      "gbc",
+      "sgb",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Gearcoleco",
+     "args": "-L \".\\cores\\gearcoleco_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "coleco_vision"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "col",
+      "cv",
+      "rom",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Gearsystem",
+     "args": "-L \".\\cores\\gearsystem_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "coleco_vision",
+      "sega_gamegear",
+      "sega_mastersystem",
+      "sega_sg1000"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "gg",
+      "rom",
+      "sg",
+      "sms",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Genesis Plus GX",
+     "args": "-L \".\\cores\\genesis_plus_gx_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_cd",
+      "sega_gamegear",
+      "sega_genesis",
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "68k",
+      "7z",
+      "bin",
+      "bms",
+      "chd",
+      "cue",
+      "gen",
+      "gg",
+      "iso",
+      "m3u",
+      "md",
+      "mdx",
+      "sg",
+      "sgd",
+      "smd",
+      "sms",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Genesis Plus GX Wide",
+     "args": "-L \".\\cores\\genesis_plus_gx_wide_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_cd",
+      "sega_gamegear",
+      "sega_genesis",
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "68k",
+      "7z",
+      "bin",
+      "bms",
+      "chd",
+      "cue",
+      "gen",
+      "gg",
+      "iso",
+      "m3u",
+      "md",
+      "mdx",
+      "sg",
+      "sgd",
+      "smd",
+      "sms",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Geolith",
+     "args": "-L \".\\cores\\geolith_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "snk_neogeo_aes",
+      "arcade"
+     ],
+     "exts": [
+      "neo"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "gpSP",
+     "args": "-L \".\\cores\\gpsp_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "gba",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Handy",
+     "args": "-L \".\\cores\\handy_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_lynx"
+     ],
+     "exts": [
+      "7z",
+      "lnx",
+      "lyx",
+      "o",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Hatari",
+     "args": "-L \".\\cores\\hatari_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_falcon030",
+      "atari_st"
+     ],
+     "exts": [
+      "7z",
+      "dim",
+      "gem",
+      "ide",
+      "ipf",
+      "m3u",
+      "msa",
+      "st",
+      "stx",
+      "vhd",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "higan (Super Famicom Accuracy)",
+     "args": "-L \".\\cores\\higan_sfc_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor",
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "gb",
+      "gbc",
+      "rom",
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Holani",
+     "args": "-L \".\\cores\\holani_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_lynx"
+     ],
+     "exts": [
+      "7z",
+      "lnx",
+      "o",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Kronos",
+     "args": "-L \".\\cores\\kronos_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "7z",
+      "ccd",
+      "chd",
+      "cue",
+      "iso",
+      "m3u",
+      "mds",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Mame",
+     "args": "-L \".\\cores\\mame_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Mame 2003 Plus",
+     "args": "-L \".\\cores\\mame2003_plus_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip",
+      "cdh"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "melonDS",
+     "args": "-L \".\\cores\\melonds_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "7z",
+      "dsi",
+      "ids",
+      "nds",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "melonDS DS",
+     "args": "-L \".\\cores\\melondsds_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "7z",
+      "dsi",
+      "ids",
+      "nds",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Mesen",
+     "args": "-L \".\\cores\\mesen_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_famicom_disk",
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "fds",
+      "nes",
+      "unf",
+      "unif",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Mesen-S",
+     "args": "-L \".\\cores\\mesen-s_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor",
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bs",
+      "fig",
+      "gb",
+      "gbc",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Meteor",
+     "args": "-L \".\\cores\\meteor_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "7z",
+      "gba",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "mGBA",
+     "args": "-L \".\\cores\\mgba_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboyadvance",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "gb",
+      "gba",
+      "gbc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Mupen64Plus-Next",
+     "args": "-L \".\\cores\\mupen64plus_next_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "n64",
+      "ndd",
+      "u1",
+      "v64",
+      "z64",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Mupen64Plus-Next - Nintendo - Nintendo 64 (Mupen64Plus-Next GLES2)",
+     "args": "-L \".\\cores\\mupen64plus_next_gles2_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "n64",
+      "ndd",
+      "u1",
+      "v64",
+      "z64",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Mupen64Plus-Next (Develop)",
+     "args": "-L \".\\cores\\mupen64plus_next_develop_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "n64",
+      "ndd",
+      "u1",
+      "v64",
+      "z64",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Mupen64Plus-Next GLES3",
+     "args": "-L \".\\cores\\mupen64plus_next_gles3_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "n64",
+      "ndd",
+      "u1",
+      "v64",
+      "z64",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Neko Project II",
+     "args": "-L \".\\cores\\nekop2_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nec_pc98"
+     ],
+     "exts": [
+      "2hd",
+      "7z",
+      "88d",
+      "98d",
+      "cmd",
+      "d88",
+      "d98",
+      "dup",
+      "fdd",
+      "fdi",
+      "hdd",
+      "hdi",
+      "hdm",
+      "nhd",
+      "tfd",
+      "thd",
+      "xdf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Neko Project II Kai",
+     "args": "-L \".\\cores\\np2kai_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nec_pc98"
+     ],
+     "exts": [
+      "2hd",
+      "7z",
+      "88d",
+      "98d",
+      "cmd",
+      "d88",
+      "d98",
+      "dup",
+      "fdd",
+      "fdi",
+      "hdd",
+      "hdi",
+      "hdm",
+      "hdn",
+      "nhd",
+      "tfd",
+      "thd",
+      "xdf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "NeoCD",
+     "args": "-L \".\\cores\\neocd_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "snk_neogeo_cd"
+     ],
+     "exts": [
+      "7z",
+      "chd",
+      "cue",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "nes",
+     "args": "-L \".\\cores\\nes_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "nes",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Nestopia",
+     "args": "-L \".\\cores\\nestopia_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_famicom_disk",
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "fds",
+      "nes",
+      "unf",
+      "unif",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "NooDS",
+     "args": "-L \".\\cores\\noods_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_ds"
+     ],
+     "exts": [
+      "7z",
+      "nds",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "nSide (Super Famicom Balanced)",
+     "args": "-L \".\\cores\\higan_sfc_balanced_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor",
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bml",
+      "gb",
+      "gbc",
+      "rom",
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Numero",
+     "args": "-L \".\\cores\\numero_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "ti_83"
+     ],
+     "exts": [
+      "8xp",
+      "8xk",
+      "8xg"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Opera",
+     "args": "-L \".\\cores\\opera_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "3do"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "chd",
+      "cue",
+      "iso",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Panda3DS",
+     "args": "-L \".\\cores\\panda3ds_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_3ds"
+     ],
+     "exts": [
+      "3ds",
+      "3dsx",
+      "7z",
+      "app",
+      "axf",
+      "cci",
+      "cxi",
+      "elf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "ParaLLEl (Debug)",
+     "args": "-L \".\\cores\\parallel_n64_debug_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "n64",
+      "ndd",
+      "u1",
+      "v64",
+      "z64",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "ParaLLEl N64",
+     "args": "-L \".\\cores\\parallel_n64_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "n64",
+      "ndd",
+      "u1",
+      "v64",
+      "z64",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PCem",
+     "args": "-L \".\\cores\\pcem_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "7z",
+      "bat",
+      "com",
+      "conf",
+      "exe",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PCSX ReARMed [Interpreter]",
+     "args": "-L \".\\cores\\pcsx_rearmed_interpreter_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cbn",
+      "chd",
+      "cue",
+      "img",
+      "mdf",
+      "pbp",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PCSX ReARMed [NEON]",
+     "args": "-L \".\\cores\\pcsx_rearmed_libretro_neon.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cbn",
+      "chd",
+      "cue",
+      "img",
+      "m3u",
+      "mdf",
+      "pbp",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PCSX ReARMed [NEON] - Sony - PlayStation (PCSX ReARMed) [NEON]",
+     "args": "-L \".\\cores\\pcsx_rearmed_neon_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cbn",
+      "chd",
+      "cue",
+      "img",
+      "m3u",
+      "mdf",
+      "pbp",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PCSX-ReARMed",
+     "args": "-L \".\\cores\\pcsx_rearmed_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cbn",
+      "ccd",
+      "chd",
+      "cue",
+      "exe",
+      "img",
+      "iso",
+      "m3u",
+      "mdf",
+      "pbp",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PCSX1",
+     "args": "-L \".\\cores\\pcsx1_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cbn",
+      "cue",
+      "img",
+      "m3u",
+      "mdf",
+      "pbp",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PCSX2",
+     "args": "-L \".\\cores\\pcsx2_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "chd",
+      "ciso",
+      "cso",
+      "cue",
+      "dump",
+      "elf",
+      "gz",
+      "img",
+      "iso",
+      "m3u",
+      "mdf",
+      "nrg",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PicoDrive",
+     "args": "-L \".\\cores\\picodrive_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_32x",
+      "sega_cd",
+      "sega_genesis",
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "32x",
+      "68k",
+      "7z",
+      "bin",
+      "chd",
+      "cue",
+      "gen",
+      "gg",
+      "iso",
+      "m3u",
+      "md",
+      "pco",
+      "sc",
+      "sg",
+      "sgd",
+      "smd",
+      "sms",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Play!",
+     "args": "-L \".\\cores\\play_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation2"
+     ],
+     "exts": [
+      "7z",
+      "chd",
+      "cso",
+      "cue",
+      "elf",
+      "iso",
+      "isz",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Potator",
+     "args": "-L \".\\cores\\potator_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "watara_supervision"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "sv",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PPSSPP",
+     "args": "-L \".\\cores\\ppsspp_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_psp"
+     ],
+     "exts": [
+      "7z",
+      "chd",
+      "cso",
+      "elf",
+      "iso",
+      "pbp",
+      "prx",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "ProSystem",
+     "args": "-L \".\\cores\\prosystem_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_7800"
+     ],
+     "exts": [
+      "7z",
+      "a78",
+      "bin",
+      "cdf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PUAE",
+     "args": "-L \".\\cores\\puae_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga"
+     ],
+     "exts": [
+      "7z",
+      "adf",
+      "adz",
+      "ccd",
+      "chd",
+      "cue",
+      "dms",
+      "fdi",
+      "hdf",
+      "hdz",
+      "info",
+      "ipf",
+      "iso",
+      "lha",
+      "m3u",
+      "mds",
+      "nrg",
+      "rp9",
+      "slave",
+      "uae",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PUAE 2021",
+     "args": "-L \".\\cores\\puae2021_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga"
+     ],
+     "exts": [
+      "7z",
+      "adf",
+      "adz",
+      "ccd",
+      "chd",
+      "cue",
+      "dms",
+      "fdi",
+      "hdf",
+      "hdz",
+      "info",
+      "ipf",
+      "iso",
+      "lha",
+      "m3u",
+      "mds",
+      "nrg",
+      "rp9",
+      "slave",
+      "uae",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "PX68k",
+     "args": "-L \".\\cores\\px68k_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sharp_x68000"
+     ],
+     "exts": [
+      "2hd",
+      "7z",
+      "88d",
+      "cmd",
+      "d88",
+      "dim",
+      "dup",
+      "hdf",
+      "hdm",
+      "img",
+      "m3u",
+      "xdf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "QuickNES",
+     "args": "-L \".\\cores\\quicknes_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7z",
+      "nes",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "RACE",
+     "args": "-L \".\\cores\\race_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "snk_neogeopocket",
+      "snk_neogeopocket_color"
+     ],
+     "exts": [
+      "7z",
+      "ngc",
+      "ngp",
+      "ngpc",
+      "npc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Redream",
+     "args": "-L \".\\cores\\redream_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_dreamcast"
+     ],
+     "exts": [
+      "7z",
+      "cdi",
+      "chd",
+      "gdi",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "RetroDream",
+     "args": "-L \".\\cores\\retrodream_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_dreamcast"
+     ],
+     "exts": [
+      "7z",
+      "cdi",
+      "chd",
+      "gdi",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Rustation",
+     "args": "-L \".\\cores\\rustation_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "ccd",
+      "cue",
+      "exe",
+      "m3u",
+      "toc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "SameBoy",
+     "args": "-L \".\\cores\\sameboy_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "gb",
+      "gbc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "ScummVM",
+     "args": "-L \".\\cores\\scummvm_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos",
+      "pc_windows"
+     ],
+     "exts": [
+      "scummvm"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Sinclair ZX 81",
+     "args": "-L \".\\cores\\81_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sinclair_zx81"
+     ],
+     "exts": [
+      "7z",
+      "p",
+      "t81",
+      "tzx",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "SMS Plus GX",
+     "args": "-L \".\\cores\\smsplus_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "coleco_vision",
+      "sega_gamegear",
+      "sega_mastersystem",
+      "sega_sg1000"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "col",
+      "gg",
+      "rom",
+      "sg",
+      "sms",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Snes9x",
+     "args": "-L \".\\cores\\snes9x_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bs",
+      "fig",
+      "sfc",
+      "smc",
+      "st",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Snes9x 2002",
+     "args": "-L \".\\cores\\snes9x2002_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Snes9x 2005",
+     "args": "-L \".\\cores\\snes9x2005_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Snes9x 2005 Plus",
+     "args": "-L \".\\cores\\snes9x2005_plus_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Snes9x 2010",
+     "args": "-L \".\\cores\\snes9x2010_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "7z",
+      "bsx",
+      "dx2",
+      "fig",
+      "gd3",
+      "gd7",
+      "sfc",
+      "smc",
+      "swc",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Stella",
+     "args": "-L \".\\cores\\stella_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_2600"
+     ],
+     "exts": [
+      "7z",
+      "a26",
+      "bin",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Stella 2014",
+     "args": "-L \".\\cores\\stella2014_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_2600"
+     ],
+     "exts": [
+      "7z",
+      "a26",
+      "bin",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Stella 2023",
+     "args": "-L \".\\cores\\stella2023_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_2600"
+     ],
+     "exts": [
+      "7z",
+      "a26",
+      "bin",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "SwanStation",
+     "args": "-L \".\\cores\\swanstation_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "chd",
+      "cue",
+      "ecm",
+      "exe",
+      "img",
+      "iso",
+      "m3u",
+      "mds",
+      "pbp",
+      "psexe",
+      "psf",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "TempGBA",
+     "args": "-L \".\\cores\\tempgba_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "7z",
+      "agb",
+      "bin",
+      "gba",
+      "gbz",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "TGB Dual",
+     "args": "-L \".\\cores\\tgbdual_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "cgb",
+      "dmg",
+      "gb",
+      "gbc",
+      "sgb",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "theodore",
+     "args": "-L \".\\cores\\theodore_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "thomson_mo5",
+      "thomson_to7"
+     ],
+     "exts": [
+      "7z",
+      "fd",
+      "k7",
+      "m5",
+      "m7",
+      "rom",
+      "sap",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "UAE4ARM",
+     "args": "-L \".\\cores\\uae4arm_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga"
+     ],
+     "exts": [
+      "7z",
+      "adf",
+      "adz",
+      "ccd",
+      "cue",
+      "dms",
+      "hdf",
+      "ipf",
+      "iso",
+      "lha",
+      "uae",
+      "wrp",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VBA Next",
+     "args": "-L \".\\cores\\vba_next_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "7z",
+      "gba",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VBA-M",
+     "args": "-L \".\\cores\\vbam_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboyadvance",
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "7z",
+      "cgb",
+      "dmg",
+      "gb",
+      "gba",
+      "gbc",
+      "sgb",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "vecx",
+     "args": "-L \".\\cores\\vecx_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "vectrex"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "vec",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VICE SDL",
+     "args": "-L \".\\cores\\x64sdl_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "crt",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VICE x128",
+     "args": "-L \".\\cores\\vice_x128_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VICE x64",
+     "args": "-L \".\\cores\\vice_x64_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VICE x64sc",
+     "args": "-L \".\\cores\\vice_x64sc_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VICE xcbm2",
+     "args": "-L \".\\cores\\vice_xcbm2_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_cbm2"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VICE xcbm5x0",
+     "args": "-L \".\\cores\\vice_xcbm5x0_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_cbm5x0"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VICE xpet",
+     "args": "-L \".\\cores\\vice_xpet_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_pet"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VICE xscpu64",
+     "args": "-L \".\\cores\\vice_xscpu64_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "VICE xvic",
+     "args": "-L \".\\cores\\vice_xvic_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "commodore_vci20"
+     ],
+     "exts": [
+      20,
+      40,
+      60,
+      "7z",
+      "a0",
+      "b0",
+      "bin",
+      "cmd",
+      "crt",
+      "d2m",
+      "d4m",
+      "d64",
+      "d6z",
+      "d71",
+      "d7z",
+      "d80",
+      "d81",
+      "d82",
+      "d8z",
+      "g41",
+      "g4z",
+      "g64",
+      "g6z",
+      "gz",
+      "m3u",
+      "nbz",
+      "nib",
+      "p00",
+      "prg",
+      "rom",
+      "t64",
+      "tap",
+      "vfl",
+      "vsf",
+      "x64",
+      "x6z",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Virtual Jaguar",
+     "args": "-L \".\\cores\\virtualjaguar_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "atari_jaguar"
+     ],
+     "exts": [
+      "7z",
+      "abs",
+      "bin",
+      "cof",
+      "j64",
+      "jag",
+      "prg",
+      "rom",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "virtualxt",
+     "args": "-L \".\\cores\\virtualxt_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "pc_dos"
+     ],
+     "exts": [
+      "7z",
+      "img",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "YabaSanshiro",
+     "args": "-L \".\\cores\\yabasanshiro_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "ccd",
+      "chd",
+      "cue",
+      "iso",
+      "mds",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    },
+    {
+     "name": "Yabause",
+     "args": "-L \".\\cores\\yabause_libretro.dll\" \"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "7z",
+      "bin",
+      "ccd",
+      "chd",
+      "cue",
+      "iso",
+      "m3u",
+      "mds",
+      "zip"
+     ],
+     "exe": "^retroarch\\.exe$"
+    }
+   ]
+  },
+  "rosaliesmupengui": {
+   "name": "Rosalie's Mupen GUI",
+   "website": "https://github.com/Rosalie241/RMG",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--fullscreen --quit-after-emulation \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "n64",
+      "z64",
+      "v64",
+      "ndd",
+      "d64",
+      "zip"
+     ],
+     "exe": "^RMG\\.exe$"
+    }
+   ]
+  },
+  "ruffle": {
+   "name": "Ruffle",
+   "website": "https://ruffle.rs/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "adobe_flash"
+     ],
+     "exts": [
+      "swf"
+     ],
+     "exe": "^ruffle\\.exe$"
+    }
+   ]
+  },
+  "ryujinx": {
+   "name": "Ryujinx",
+   "website": "https://ryujinx.org/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_switch"
+     ],
+     "exts": [
+      "xci",
+      "nsp"
+     ],
+     "exe": "^ryujinx\\.exe$"
+    },
+    {
+     "name": "Avalonia",
+     "args": "--fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_switch"
+     ],
+     "exts": [
+      "xci",
+      "nsp"
+     ],
+     "exe": "^ryujinx\\.ava\\.exe$"
+    }
+   ]
+  },
+  "sameboy": {
+   "name": "SameBoy",
+   "website": "https://sameboy.github.io/",
+   "profiles": [
+    {
+     "name": "Nintendo - Game Boy",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb"
+     ],
+     "exe": "^sameboy\\.exe$"
+    },
+    {
+     "name": "Nintendo - Game Boy Color",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc"
+     ],
+     "exe": "^sameboy\\.exe$"
+    }
+   ]
+  },
+  "scummvm": {
+   "name": "ScummVM",
+   "website": "https://www.scummvm.org/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-f {ImageName}",
+     "platforms": [
+      "pc_dos",
+      "pc_windows"
+     ],
+     "exts": [],
+     "exe": "^scummvm\\.exe$"
+    }
+   ]
+  },
+  "snes9x": {
+   "name": "Snes9X",
+   "website": "http://www.snes9x.com/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\" -fullscreen",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "zip",
+      "gz",
+      "jma",
+      "sfc",
+      "smc"
+     ],
+     "exe": "^snes9x.*\\.exe$"
+    }
+   ]
+  },
+  "stella": {
+   "name": "Stella",
+   "website": "https://stella-emu.github.io/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-fullscreen 1 \"{ImagePath}\"",
+     "platforms": [
+      "atari_2600"
+     ],
+     "exts": [
+      "bin",
+      "a26",
+      "zip"
+     ],
+     "exe": "^Stella\\.exe$"
+    }
+   ]
+  },
+  "sudachi": {
+   "name": "Sudachi",
+   "website": "https://github.com/sudachi-emu/sudachi/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_switch"
+     ],
+     "exts": [
+      "nso",
+      "nro",
+      "nca",
+      "xci",
+      "nsp"
+     ],
+     "exe": "^sudachi\\.exe$"
+    }
+   ]
+  },
+  "super_zsnes": {
+   "name": "SUPER ZSNES",
+   "website": "https://www.zsnes.com/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "zip",
+      "smc",
+      "sfc",
+      "swc",
+      "ufo"
+     ],
+     "exe": "^SUPERZSNES\\.exe$"
+    }
+   ]
+  },
+  "supermodel": {
+   "name": "Supermodel",
+   "website": "https://github.com/trzy/Supermodel",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\" -fullscreen",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "zip"
+     ],
+     "exe": "^supermodel\\.exe$"
+    }
+   ]
+  },
+  "suyu": {
+   "name": "Suyu",
+   "website": "https://suyu.dev/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_switch"
+     ],
+     "exts": [
+      "nso",
+      "nro",
+      "nca",
+      "xci",
+      "nsp"
+     ],
+     "exe": "^suyu\\.exe$"
+    }
+   ]
+  },
+  "teknoparrot": {
+   "name": "TeknoParrot",
+   "website": "https://teknoparrot.com",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--profile={ImageNameNoExt}.xml --startMinimized",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "teknoparrot",
+      "parrot",
+      "zip",
+      "game",
+      "7z",
+      "xml"
+     ],
+     "exe": "^TeknoParrotUi\\.exe$"
+    }
+   ]
+  },
+  "virtualjaguar": {
+   "name": "Virtual Jaguar",
+   "website": "https://icculus.org/virtualjaguar/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "atari_jaguar"
+     ],
+     "exts": [
+      "abs",
+      "rom",
+      "jag",
+      "bin"
+     ],
+     "exe": "^virtualjaguar\\.exe$"
+    }
+   ]
+  },
+  "visualboyadvance-m": {
+   "name": "VisualBoyAdvance-M",
+   "website": "https://vba-m.com/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor",
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "zip",
+      "7z",
+      "rar",
+      "bin",
+      "elf",
+      "mb",
+      "gba",
+      "agb",
+      "dmg",
+      "gb",
+      "gbc",
+      "cgb",
+      "sgb"
+     ],
+     "exe": "^visualboyadvance-m\\.exe$"
+    }
+   ]
+  },
+  "visualboyadvance": {
+   "name": "VisualBoyAdvance",
+   "website": "https://sourceforge.net/projects/vba/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy",
+      "nintendo_gameboycolor",
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "zip",
+      "7z",
+      "rar",
+      "bin",
+      "elf",
+      "mb",
+      "gba",
+      "agb",
+      "dmg",
+      "gb",
+      "gbc",
+      "cgb",
+      "sgb"
+     ],
+     "exe": "^visualboyadvance\\.exe$"
+    }
+   ]
+  },
+  "visualpinballx": {
+   "name": "Visual Pinball X",
+   "website": "",
+   "profiles": [
+    {
+     "name": "Default 64 bit",
+     "args": "-Minimized -Play \"{ImagePath}\"",
+     "platforms": [
+      "arcade"
+     ],
+     "exts": [
+      "vpx"
+     ],
+     "exe": "^VPinballX64\\.exe$"
+    }
+   ]
+  },
+  "vita3k": {
+   "name": "Vita3K",
+   "website": "https://vita3k.org/",
+   "profiles": [
+    {
+     "name": "Installed Games",
+     "args": "--installed-path {GameId} --fullscreen",
+     "platforms": [
+      "sony_vita"
+     ],
+     "exts": [
+      "bin"
+     ],
+     "exe": "^Vita3K\\.exe$"
+    },
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sony_vita"
+     ],
+     "exts": [
+      "vpk"
+     ],
+     "exe": "^Vita3K.*\\.exe$"
+    }
+   ]
+  },
+  "winuae": {
+   "name": "WinUAE",
+   "website": "http://www.winuae.net/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-s use_gui=no -s gfx_fullscreen_amiga=true -0 \"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga"
+     ],
+     "exts": [
+      "iso",
+      "ccd",
+      "cue",
+      "chd",
+      "mds",
+      "nrg",
+      "adf",
+      "adz",
+      "gz",
+      "dms",
+      "ipf",
+      "scp",
+      "fdi",
+      "lha"
+     ],
+     "exe": "^winuae.*\\.exe$"
+    },
+    {
+     "name": "Amiga CD32",
+     "args": "-s use_gui=no -s gfx_fullscreen_amiga=true -s quickstart=cd32,0 -cdimage=\"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga_cd32"
+     ],
+     "exts": [
+      "cue",
+      "chd",
+      "iso",
+      "ccd",
+      "mds",
+      "nrg"
+     ],
+     "exe": "^winuae.*\\.exe$"
+    },
+    {
+     "name": "Amiga 500",
+     "args": "-s use_gui=no -s gfx_fullscreen_amiga=true -s quickstart=a500,0 -0 \"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga"
+     ],
+     "exts": [
+      "adf",
+      "adz",
+      "gz",
+      "dms",
+      "ipf",
+      "scp",
+      "fdi",
+      "lha"
+     ],
+     "exe": "^winuae.*\\.exe$"
+    },
+    {
+     "name": "Amiga 1200",
+     "args": "-s use_gui=no -s gfx_fullscreen_amiga=true -s quickstart=a1200,0 -0 \"{ImagePath}\"",
+     "platforms": [
+      "commodore_amiga"
+     ],
+     "exts": [
+      "iso",
+      "ccd",
+      "cue",
+      "chd",
+      "mds",
+      "nrg",
+      "adf",
+      "adz",
+      "gz",
+      "dms",
+      "ipf",
+      "scp",
+      "fdi",
+      "lha"
+     ],
+     "exe": "^winuae.*\\.exe$"
+    }
+   ]
+  },
+  "winvice": {
+   "name": "WinVice",
+   "website": "https://vice-emu.sourceforge.io/",
+   "profiles": [
+    {
+     "name": "Commodore 128",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "d64",
+      "d71",
+      "d80",
+      "d81",
+      "d82",
+      "g64",
+      "g41",
+      "x64",
+      "d1m",
+      "d2m",
+      "d4m",
+      "p64",
+      "t64",
+      "tap",
+      "prg",
+      "p00",
+      "crt",
+      "bin",
+      "zip",
+      "gz",
+      "d6z",
+      "d7z",
+      "d8z",
+      "g6z",
+      "g4z",
+      "x6z"
+     ],
+     "exe": "^x128\\.exe$"
+    },
+    {
+     "name": "Commodore 64",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "d64",
+      "d71",
+      "d80",
+      "d81",
+      "d82",
+      "g64",
+      "g41",
+      "x64",
+      "d1m",
+      "d2m",
+      "d4m",
+      "p64",
+      "t64",
+      "tap",
+      "prg",
+      "p00",
+      "crt",
+      "bin",
+      "zip",
+      "gz",
+      "d6z",
+      "d7z",
+      "d8z",
+      "g6z",
+      "g4z",
+      "x6z"
+     ],
+     "exe": "^x64\\.exe$"
+    },
+    {
+     "name": "Commodore 64 (accurate)",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "commodore_64"
+     ],
+     "exts": [
+      "d64",
+      "d71",
+      "d80",
+      "d81",
+      "d82",
+      "g64",
+      "g41",
+      "x64",
+      "d1m",
+      "d2m",
+      "d4m",
+      "p64",
+      "t64",
+      "tap",
+      "prg",
+      "p00",
+      "crt",
+      "bin",
+      "zip",
+      "gz",
+      "d6z",
+      "d7z",
+      "d8z",
+      "g6z",
+      "g4z",
+      "x6z"
+     ],
+     "exe": "^x64sc\\.exe$"
+    },
+    {
+     "name": "Commodore PLUS4",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "commodore_plus4"
+     ],
+     "exts": [
+      "d64",
+      "d71",
+      "d80",
+      "d81",
+      "d82",
+      "g64",
+      "g41",
+      "x64",
+      "d1m",
+      "d2m",
+      "d4m",
+      "p64",
+      "t64",
+      "tap",
+      "prg",
+      "p00",
+      "crt",
+      "bin",
+      "zip",
+      "gz",
+      "d6z",
+      "d7z",
+      "d8z",
+      "g6z",
+      "g4z",
+      "x6z"
+     ],
+     "exe": "^xplus4\\.exe$"
+    },
+    {
+     "name": "Commodore VIC20",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "commodore_vci20"
+     ],
+     "exts": [
+      "d64",
+      "d71",
+      "d80",
+      "d81",
+      "d82",
+      "g64",
+      "g41",
+      "x64",
+      "d1m",
+      "d2m",
+      "d4m",
+      "p64",
+      "t64",
+      "tap",
+      "prg",
+      "p00",
+      "crt",
+      "bin",
+      "zip",
+      "gz",
+      "d6z",
+      "d7z",
+      "d8z",
+      "g6z",
+      "g4z",
+      "x6z"
+     ],
+     "exe": "^xvic\\.exe$"
+    }
+   ]
+  },
+  "xemu": {
+   "name": "Xemu",
+   "website": "https://xemu.app/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-dvd_path \"{ImagePath}\" -full-screen",
+     "platforms": [
+      "xbox"
+     ],
+     "exts": [
+      "iso",
+      "xiso"
+     ],
+     "exe": "^xemu\\.exe$"
+    }
+   ]
+  },
+  "xenia": {
+   "name": "Xenia",
+   "website": "https://xenia.jp/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "xbox360"
+     ],
+     "exts": [
+      "iso",
+      "xex",
+      "cci",
+      "cxi",
+      "elf",
+      "zar",
+      "<none>"
+     ],
+     "exe": "^xenia\\.exe$"
+    },
+    {
+     "name": "Canary",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "xbox360"
+     ],
+     "exts": [
+      "iso",
+      "xex",
+      "cci",
+      "cxi",
+      "elf",
+      "zar",
+      "<none>"
+     ],
+     "exe": "^xenia_canary\\.exe$"
+    },
+    {
+     "name": "Canary Netplay",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "xbox360"
+     ],
+     "exts": [
+      "iso",
+      "xex",
+      "cci",
+      "cxi",
+      "elf",
+      "zar",
+      "<none>"
+     ],
+     "exe": "^xenia_canary_netplay\\.exe$"
+    }
+   ]
+  },
+  "yabuse": {
+   "name": "Yabause",
+   "website": "https://yabause.org/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--iso=\"{ImagePath}\"",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "iso",
+      "cue",
+      "bin",
+      "mds"
+     ],
+     "exe": "^yabause.*\\.exe$"
+    }
+   ]
+  },
+  "ymir": {
+   "name": "Ymir",
+   "website": "https://github.com/StrikerX3/Ymir",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-d \"{ImagePath}\" -f",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "chd",
+      "cue",
+      "ccd",
+      "mdf",
+      "iso"
+     ],
+     "exe": "^ymir-sdl3\\.exe$"
+    }
+   ]
+  },
+  "zsnes": {
+   "name": "ZSNES",
+   "website": "https://www.zsnes.com/old/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "zip",
+      "smc",
+      "sfc",
+      "swc",
+      "fig",
+      "mgd",
+      "mgh",
+      "ufo",
+      "bin",
+      "gd3",
+      "gd7",
+      "dx2",
+      "usa",
+      "eur",
+      "jap",
+      "aus",
+      "st",
+      "bs",
+      "048",
+      "058",
+      "078"
+     ],
+     "exe": "^zsnesw\\.exe$"
+    }
+   ]
+  },
+  "ares": {
+   "name": "ares",
+   "website": "https://ares-emu.net/",
+   "profiles": [
+    {
+     "name": "Atari - Atari 2600",
+     "args": "--system \"Atari 2600\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "atari_2600"
+     ],
+     "exts": [
+      "zip",
+      "a26"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Bandai - WonderSwan",
+     "args": "--system \"WonderSwan\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "bandai_wonderswan"
+     ],
+     "exts": [
+      "zip",
+      "ws"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Bandai - WonderSwan Color",
+     "args": "--system \"WonderSwan Color\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "bandai_wonderswan_color"
+     ],
+     "exts": [
+      "zip",
+      "wsc"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Coleco - ColecoVision",
+     "args": "--system \"ColecoVision\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "coleco_vision"
+     ],
+     "exts": [
+      "zip",
+      "cv",
+      "col"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Microsoft - MSX",
+     "args": "--system \"MSX\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "microsoft_msx"
+     ],
+     "exts": [
+      "zip",
+      "msx",
+      "rom",
+      "dsk",
+      "m3u"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Microsoft - MSX2",
+     "args": "--system \"MSX2\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "microsoft_msx2"
+     ],
+     "exts": [
+      "zip",
+      "msx2",
+      "rom",
+      "dsk",
+      "m3u"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "NEC - PC Engine",
+     "args": "--system \"PC Engine\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nec_turbografx_16"
+     ],
+     "exts": [
+      "zip",
+      "pce"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "NEC - PC Engine CD",
+     "args": "--system \"PC Engine CD\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "cue",
+      "chd"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "NEC - SuperGrafx",
+     "args": "--system \"SuperGrafx\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nec_supergrafx"
+     ],
+     "exts": [
+      "zip",
+      "sgx"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Nintendo - Nintendo 64",
+     "args": "--system \"Nintendo 64\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "zip",
+      "n64",
+      "v64",
+      "z64"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Nintendo - Nintendo 64DD",
+     "args": "--system \"Nintendo 64DD\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "zip",
+      "n64dd",
+      "ndd"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Nintendo - Game Boy",
+     "args": "--system \"Game Boy\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "zip",
+      "gb"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Nintendo - Game Boy Advance",
+     "args": "--system \"Game Boy Advance\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "zip",
+      "gba"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Nintendo - Game Boy Color",
+     "args": "--system \"Game Boy Color\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "zip",
+      "gbc"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Nintendo - Famicom",
+     "args": "--system \"Famicom\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "zip",
+      "fc",
+      "nes",
+      "unf",
+      "unif"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Nintendo - Famicom Disk System",
+     "args": "--system \"Famicom Disk System\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "zip",
+      "fds"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Nintendo - Sufami Turbo",
+     "args": "--system \"Sufami Turbo\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "zip",
+      "st"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Nintendo - Super Famicom",
+     "args": "--system \"Super Famicom\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "zip",
+      "sfc",
+      "smc",
+      "swc",
+      "fig"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Sega - Game Gear",
+     "args": "--system \"Game Gear\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "zip",
+      "gg"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Sega - Master System",
+     "args": "--system \"Master System\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "zip",
+      "ms",
+      "sms"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Sega - Mega 32X",
+     "args": "--system \"Mega 32X\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_32x"
+     ],
+     "exts": [
+      "zip",
+      "32X"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Sega - Mega CD",
+     "args": "--system \"Mega CD\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_cd"
+     ],
+     "exts": [
+      "cue",
+      "chd"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Sega - Mega Drive",
+     "args": "--system \"Mega Drive\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "zip",
+      "md",
+      "smd",
+      "gen",
+      "bin"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Sega - Saturn",
+     "args": "--system \"Saturn\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_saturn"
+     ],
+     "exts": [
+      "cue",
+      "chd"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Sega - SG-1000",
+     "args": "--system \"SG-1000\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sega_sg1000"
+     ],
+     "exts": [
+      "sg1000",
+      "sg",
+      "zip"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "SNK - Neo Geo AES",
+     "args": "--system \"Neo Geo\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "snk_neogeo_aes"
+     ],
+     "exts": [
+      "zip",
+      "ng"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "SNK - Neo Geo Pocket",
+     "args": "--system \"Neo Geo Pocket\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "snk_neogeopocket"
+     ],
+     "exts": [
+      "zip",
+      "ngp"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "SNK - Neo Geo Pocket Color",
+     "args": "--system \"Neo Geo Pocket Color\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "snk_neogeopocket_color"
+     ],
+     "exts": [
+      "zip",
+      "ngpc",
+      "ngc"
+     ],
+     "exe": "^ares\\.exe$"
+    },
+    {
+     "name": "Sony - PlayStation",
+     "args": "--system \"PlayStation\" \"{ImagePath}\" --fullscreen",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "cue",
+      "chd",
+      "exe"
+     ],
+     "exe": "^ares\\.exe$"
+    }
+   ]
+  },
+  "bluemsx": {
+   "name": "blueMSX",
+   "website": "http://bluemsx.msxblue.com/index.htm",
+   "profiles": [
+    {
+     "name": "ColecoVision",
+     "args": "/rom1 \"{ImagePath}\" /fullscreen /machine \"COL - ColecoVision\"",
+     "platforms": [
+      "coleco_vision"
+     ],
+     "exts": [
+      "zip",
+      "col"
+     ],
+     "exe": "^blueMSX\\.exe$"
+    },
+    {
+     "name": "MSX",
+     "args": "/rom1 \"{ImagePath}\" /fullscreen /machine \"MSX2+\"",
+     "platforms": [
+      "microsoft_msx"
+     ],
+     "exts": [
+      "zip",
+      "rom"
+     ],
+     "exe": "^blueMSX\\.exe$"
+    },
+    {
+     "name": "MSX2",
+     "args": "/rom1 \"{ImagePath}\" /fullscreen /machine \"MSX2+\"",
+     "platforms": [
+      "microsoft_msx2"
+     ],
+     "exts": [
+      "zip",
+      "rom"
+     ],
+     "exe": "^blueMSX\\.exe$"
+    }
+   ]
+  },
+  "bsnes-hd": {
+   "name": "bsnes-hd",
+   "website": "https://github.com/DerKoun/bsnes-hd",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc",
+      "zip"
+     ],
+     "exe": "^bsnes_hd\\.exe$"
+    }
+   ]
+  },
+  "bsnes-mt": {
+   "name": "bsnes-mt",
+   "website": "https://tanalin.com/en/projects/bsnes-mt/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc",
+      "zip",
+      "7z"
+     ],
+     "exe": "^bsnes-mt\\.exe$"
+    }
+   ]
+  },
+  "bsnes": {
+   "name": "bsnes",
+   "website": "https://bsnes.dev/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--fullscreen \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc",
+      "zip",
+      "7z"
+     ],
+     "exe": "^bsnes\\.exe$"
+    }
+   ]
+  },
+  "decaf-emu": {
+   "name": "decaf-emu",
+   "website": "https://github.com/decaf-emu/decaf-emu",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "play \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_wiiu"
+     ],
+     "exts": [
+      "wud",
+      "rpx"
+     ],
+     "exe": "^decaf-sdl\\.exe$"
+    }
+   ]
+  },
+  "epsxe": {
+   "name": "ePSXe",
+   "website": "https://www.epsxe.com/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "-nogui -slowboot -loadbin \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation"
+     ],
+     "exts": [
+      "bin",
+      "iso",
+      "img",
+      "pbp",
+      "zip",
+      "cue"
+     ],
+     "exe": "^ePSXe\\.exe$"
+    }
+   ]
+  },
+  "gopher64": {
+   "name": "gopher64",
+   "website": "https://github.com/gopher64/gopher64",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\" -f",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "zip",
+      "7z",
+      "z64",
+      "n64",
+      "v64"
+     ],
+     "exe": "^gopher64-windows-x86_64\\.exe$"
+    }
+   ]
+  },
+  "higan": {
+   "name": "higan",
+   "website": "https://higan.dev/",
+   "profiles": [
+    {
+     "name": "Nintendo - NES",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "zip",
+      "nes"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "Nintendo - SNES",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc",
+      "bs",
+      "zip"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "Nintendo - Game Boy",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "zip",
+      "gb"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "Nintendo - Game Boy Color",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "zip",
+      "gbc"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "Nintendo - Game Boy Advance",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "zip",
+      "gba"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "Sega - Master System",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "zip",
+      "sms"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "Sega - Mega Drive",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "zip",
+      "bin",
+      "smd",
+      "md"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "Sega - Game Gear",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "zip",
+      "gg"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "NEC - PC Engine",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nec_turbografx_16",
+      "nec_turbografx_cd"
+     ],
+     "exts": [
+      "zip",
+      "pce",
+      "cue",
+      "ccd",
+      "chd"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "PC Engine SuperGrafx",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nec_supergrafx"
+     ],
+     "exts": [
+      "zip",
+      "pce"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "Bandai - WonderSwan",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "bandai_wonderswan"
+     ],
+     "exts": [
+      "zip",
+      "ws"
+     ],
+     "exe": "^higan.*\\.exe$"
+    },
+    {
+     "name": "Bandai - WonderSwan Color",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "bandai_wonderswan_color"
+     ],
+     "exts": [
+      "zip",
+      "wsc"
+     ],
+     "exe": "^higan.*\\.exe$"
+    }
+   ]
+  },
+  "jgenesis": {
+   "name": "jgenesis",
+   "website": "https://github.com/jsgroth/jgenesis",
+   "profiles": [
+    {
+     "name": "Master System",
+     "args": "--hardware MasterSystem --fullscreen -f \"{ImagePath}\"",
+     "platforms": [
+      "sega_mastersystem"
+     ],
+     "exts": [
+      "sms",
+      "zip",
+      "7z"
+     ],
+     "exe": "^jgenesis(-cli)?\\.exe$"
+    },
+    {
+     "name": "Game Gear",
+     "args": "--hardware MasterSystem --fullscreen -f \"{ImagePath}\"",
+     "platforms": [
+      "sega_gamegear"
+     ],
+     "exts": [
+      "gg",
+      "zip",
+      "7z"
+     ],
+     "exe": "^jgenesis(-cli)?\\.exe$"
+    },
+    {
+     "name": "Genesis",
+     "args": "--hardware Genesis --fullscreen -f \"{ImagePath}\"",
+     "platforms": [
+      "sega_genesis"
+     ],
+     "exts": [
+      "gen",
+      "md",
+      "bin",
+      "smd",
+      "zip",
+      "7z"
+     ],
+     "exe": "^jgenesis(-cli)?\\.exe$"
+    },
+    {
+     "name": "Sega CD",
+     "args": "--hardware SegaCd --fullscreen -f \"{ImagePath}\"",
+     "platforms": [
+      "sega_cd"
+     ],
+     "exts": [
+      "cue",
+      "chd",
+      "zip",
+      "7z"
+     ],
+     "exe": "^jgenesis(-cli)?\\.exe$"
+    },
+    {
+     "name": "Sega 32X",
+     "args": "--hardware Sega32X --fullscreen -f \"{ImagePath}\"",
+     "platforms": [
+      "sega_32x"
+     ],
+     "exts": [
+      "32x",
+      "bin",
+      "zip",
+      "7z"
+     ],
+     "exe": "^jgenesis(-cli)?\\.exe$"
+    },
+    {
+     "name": "NES",
+     "args": "--hardware Nes --fullscreen -f \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "nes",
+      "zip",
+      "7z"
+     ],
+     "exe": "^jgenesis(-cli)?\\.exe$"
+    },
+    {
+     "name": "SNES",
+     "args": "--hardware Snes --fullscreen -f \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_super_nes"
+     ],
+     "exts": [
+      "sfc",
+      "smc",
+      "zip",
+      "7z"
+     ],
+     "exe": "^jgenesis(-cli)?\\.exe$"
+    },
+    {
+     "name": "Game Boy",
+     "args": "--hardware GameBoy --fullscreen -f \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "gb",
+      "zip",
+      "7z"
+     ],
+     "exe": "^jgenesis(-cli)?\\.exe$"
+    },
+    {
+     "name": "Game Boy Color",
+     "args": "--hardware GameBoy --fullscreen -f \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "gbc",
+      "zip",
+      "7z"
+     ],
+     "exe": "^jgenesis(-cli)?\\.exe$"
+    }
+   ]
+  },
+  "m64p": {
+   "name": "m64p",
+   "website": "https://m64p.github.io/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--nogui \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "n64",
+      "v64",
+      "z64",
+      "zip",
+      "7z"
+     ],
+     "exe": "^mupen64plus-gui\\.exe$"
+    }
+   ]
+  },
+  "mgba": {
+   "name": "mGBA",
+   "website": "https://mgba.io/",
+   "profiles": [
+    {
+     "name": "Nintendo Game Boy",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboy"
+     ],
+     "exts": [
+      "zip",
+      "7z",
+      "rar",
+      "bin",
+      "gb",
+      "dmg"
+     ],
+     "exe": "^mGBA.exe$"
+    },
+    {
+     "name": "Nintendo Game Boy Color",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboycolor"
+     ],
+     "exts": [
+      "zip",
+      "7z",
+      "rar",
+      "bin",
+      "gbc",
+      "cgb",
+      "sgb"
+     ],
+     "exe": "^mGBA.exe$"
+    },
+    {
+     "name": "Nintendo Game Boy Advance",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_gameboyadvance"
+     ],
+     "exts": [
+      "zip",
+      "7z",
+      "rar",
+      "bin",
+      "elf",
+      "mb",
+      "gba",
+      "agb"
+     ],
+     "exe": "^mGBA.exe$"
+    }
+   ]
+  },
+  "melonds": {
+   "name": "melonDS",
+   "website": "http://melonds.kuribo64.net/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\" -f",
+     "platforms": [
+      "nintendo_ds",
+      "nintendo_dsi"
+     ],
+     "exts": [
+      "nds",
+      "zip"
+     ],
+     "exe": "^melonDS\\.exe$"
+    }
+   ]
+  },
+  "punes": {
+   "name": "puNES",
+   "website": "https://github.com/punesemu/puNES",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_nes"
+     ],
+     "exts": [
+      "7zip",
+      "rar",
+      "nes",
+      "unf",
+      "unif",
+      "fds",
+      "nsf",
+      "nfse",
+      "fm2",
+      "zip"
+     ],
+     "exe": "^punes64\\.exe$"
+    }
+   ]
+  },
+  "redream": {
+   "name": "redream",
+   "website": "https://redream.io/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "sega_dreamcast"
+     ],
+     "exts": [
+      "cdi",
+      "gdi",
+      "chd",
+      "cue"
+     ],
+     "exe": "^redream\\.exe$"
+    }
+   ]
+  },
+  "shadps4": {
+   "name": "shadPS4",
+   "website": "https://shadps4.net/",
+   "profiles": [
+    {
+     "name": "Default QT",
+     "args": "-d -g \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation4"
+     ],
+     "exts": [],
+     "exe": "^shadPS4.*\\.exe$"
+    },
+    {
+     "name": "Qt Launcher",
+     "args": "-d -g \"{ImagePath}\"",
+     "platforms": [
+      "sony_playstation4"
+     ],
+     "exts": [],
+     "exe": "^shadPS4QtLauncher\\.exe$"
+    }
+   ]
+  },
+  "simple64": {
+   "name": "simple64",
+   "website": "https://simple64.github.io/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "--nogui \"{ImagePath}\"",
+     "platforms": [
+      "nintendo_64"
+     ],
+     "exts": [
+      "n64",
+      "v64",
+      "z64",
+      "rom",
+      "zip",
+      "7z"
+     ],
+     "exe": "^simple64-gui\\.exe$"
+    }
+   ]
+  },
+  "xbased": {
+   "name": "xbased",
+   "website": "https://github.com/crazyriddler/xbased",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "xbox"
+     ],
+     "exts": [
+      "iso",
+      "xiso"
+     ],
+     "exe": "^xbased\\.exe$"
+    }
+   ]
+  },
+  "yuzu": {
+   "name": "yuzu",
+   "website": "https://yuzu-emu.org/",
+   "profiles": [
+    {
+     "name": "Default",
+     "args": "\"{ImagePath}\"",
+     "platforms": [
+      "nintendo_switch"
+     ],
+     "exts": [
+      "nso",
+      "nro",
+      "nca",
+      "xci",
+      "nsp"
+     ],
+     "exe": "^yuzu\\.exe$"
+    }
+   ]
+  }
+ }
+}

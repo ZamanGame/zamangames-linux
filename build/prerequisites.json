@@ -1,0 +1,22 @@
+{
+  "comment": "Windows prerequisites. Add an entry only when an emulator's OFFICIAL docs state the requirement. Source is always the vendor's own URL, fetched at install time (never embedded unless the vendor license clearly allows redistribution).",
+  "items": [
+    {
+      "id": "vcredist_x64",
+      "name": "Microsoft Visual C++ x64 runtime",
+      "registry": { "key": "SOFTWARE\\Microsoft\\VisualStudio\\14.0\\VC\\Runtimes\\x64", "value": "Major", "min": 14 },
+      "url": "https://aka.ms/vc14/vc_redist.x64.exe",
+      "signer": "O=Microsoft Corporation",
+      "args": "/install /quiet /norestart",
+      "bundledPath": "resources\\prerequisites\\vc_redist.x64.exe",
+      "messageAr": "البرنامج اتثبّت تمام، بس لازم تنزّل برنامج مايكروسوفت المساعد (Visual C++) عشان بعض المشغّلات تشتغل.",
+      "neededBy": [
+        "DuckStation (vcruntime140_1.dll note): https://github.com/stenzek/duckstation/",
+        "PCSX2: https://pcsx2.net/docs/troubleshooting/windows/",
+        "Eden: https://git.eden-emu.dev/eden-emu/eden/src/branch/master/docs/user/QuickStart.md",
+        "RPCS3: https://rpcs3.net/quickstart"
+      ],
+      "detectDoc": "https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files?view=msvc-170"
+    }
+  ]
+}

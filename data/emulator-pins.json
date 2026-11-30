@@ -1,0 +1,135 @@
+{
+  "_note": "Pinned official downloads. sha256 was computed by us from the official host over HTTPS when the pin was made; the installer refuses anything that does not match. Refresh with: node scripts/refresh-pins.js (review the diff before committing).",
+  "retroarch": {
+    "name": "RetroArch",
+    "version": "1.22.2",
+    "site": "https://www.retroarch.com/?page=platforms",
+    "exe": "^retroarch\\.exe$",
+    "parts": [
+      {
+        "url": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch.7z",
+        "type": "7z",
+        "sha256": "b2139b1d0f9d4526dc6b5ce23cbb3efdc766096fa6f2c3df016818b486ac6372",
+        "bytes": 202509078
+      },
+      {
+        "url": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch_cores.7z",
+        "type": "7z",
+        "sha256": "86b871e11b9b4772ac644b40a38f2c8e9449da1f355eae7da08aa061148547b0",
+        "bytes": 229761684
+      }
+    ]
+  },
+  "mgba": {
+    "name": "mGBA",
+    "version": "0.10.5",
+    "site": "https://mgba.io/downloads.html",
+    "exe": "^mgba\\.exe$",
+    "parts": [
+      {
+        "url": "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-win64.7z",
+        "type": "7z",
+        "sha256": "b497a57c7d9093834dadc64f33a90f7c411439c21fdb8a0143255a45ea37563a",
+        "bytes": 14156919
+      }
+    ]
+  },
+  "stella": {
+    "name": "Stella",
+    "version": "7.0c",
+    "site": "https://stella-emu.github.io/downloads.html",
+    "exe": "^stella\\.exe$",
+    "parts": [
+      {
+        "url": "https://github.com/stella-emu/stella/releases/download/7.0/Stella-7.0c-windows.zip",
+        "type": "zip",
+        "sha256": "44102ccf8af74b021cf143db346e561c5d6ed2a2e91d79ee6d3c99d7c42f4653",
+        "bytes": 4255411
+      }
+    ]
+  },
+  "play": {
+    "name": "Play!",
+    "version": "0.72",
+    "site": "https://purei.org",
+    "exe": "^Play-x86-64\\.exe$",
+    "parts": [
+      {
+        "url": "https://purei.org/downloads/play/stable/0.72/Play-x86-64.exe",
+        "type": "exe",
+        "sha256": "466e3bebc4839726682c95c63004847b43244cbe74fb0afcbbba413561fb0f3a",
+        "bytes": 10868964
+      }
+    ]
+  },
+  "chdman": {
+    "name": "chdman (MAME tools)",
+    "version": "0.289",
+    "site": "https://github.com/mamedev/mame/releases/latest",
+    "exe": "^chdman\\.exe$",
+    "parts": [
+      {
+        "url": "https://github.com/mamedev/mame/releases/download/mame0289/mame0289b_x64.exe",
+        "type": "7z",
+        "sha256": "a1aa7912168c9d1b05e611906bc21b8b9be3935822aead36d12a1da363150b7d",
+        "bytes": 87626249
+      }
+    ]
+  },
+  "zamanconverter": {
+    "name": "Zaman Games Converter",
+    "version": "0.1.0",
+    "site": "https://github.com/ZamanGame/zamangames-converter",
+    "exe": "^ZamanGamesConverter\\.exe$",
+    "parts": [
+      {
+        "url": "https://github.com/ZamanGame/zamangames-converter-releases/releases/download/v0.1.0/ZamanGamesConverter-portable-0.1.0.zip",
+        "type": "zip",
+        "sha256": "3fb9a3ef76a9a33a8b38fa45a995f200af85d48d18fd9379f299f597f0ebd467",
+        "bytes": 42648697
+      }
+    ]
+  },
+  "ppsspp": {
+    "name": "PPSSPP",
+    "version": "1.20.3",
+    "site": "https://www.ppsspp.org/download",
+    "exe": "^PPSSPPWindows64\\.exe$",
+    "parts": [
+      {
+        "url": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.3/PPSSPP-v1.20.3-Windows-x64.zip",
+        "type": "zip",
+        "sha256": "4748c8f24f4e8b31e2b4371812eb65434b1aa45228be28d35f895e6e7581180d",
+        "bytes": 20256448
+      }
+    ]
+  },
+  "desmume": {
+    "name": "DeSmuME",
+    "version": "0.9.13",
+    "site": "https://github.com/TASEmulators/desmume/releases",
+    "exe": "^DeSmuME_0\\.9\\.13_x64\\.exe$",
+    "parts": [
+      {
+        "url": "https://github.com/TASEmulators/desmume/releases/download/release_0_9_13/desmume-0.9.13-win64.zip",
+        "type": "zip",
+        "sha256": "cbf710b8e6b29f0904e289a9b9a895548a2d7c7af5a3145c8279b97a69a09276",
+        "bytes": 6086795
+      }
+    ]
+  },
+  "eden": {
+    "name": "Eden",
+    "version": "0.2.1",
+    "site": "https://eden-emu.dev/",
+    "exe": "^eden\\.exe$",
+    "parts": [
+      {
+        "url": "https://stable.eden-emu.dev/v0.2.1/Eden-Windows-v0.2.1-amd64-msvc-standard.zip",
+        "type": "zip",
+        "sha256": "ff498e5da9630216926ac3cbe9fb493b14930665c728a40a8f5b59507fdd7ebf",
+        "bytes": 31319001
+      }
+    ]
+  }
+}

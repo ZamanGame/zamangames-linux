@@ -1,0 +1,5 @@
+/* Zaman Games - bundled font: IBM Plex Sans Arabic (SIL OFL 1.1, text in ../assets/fonts/OFL-IBMPlexSansArabic.txt).
+   Local files only, no CDN, no network. Latin letters and digits come from the same family. */
+@font-face { font-family: "IBM Plex Sans Arabic"; src: url("../assets/fonts/IBMPlexSansArabic-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans Arabic"; src: url("../assets/fonts/IBMPlexSansArabic-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans Arabic"; src: url("../assets/fonts/IBMPlexSansArabic-SemiBold.ttf") format("truetype"); font-weight: 600 800; font-style: normal; font-display: swap; }

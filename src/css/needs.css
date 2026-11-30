@@ -1,0 +1,6 @@
+/* OWNER: helper B. "حاجات لازم تعملها" (needs) — now a full-page view, not a popup.
+   Layout rules live in settings.css (.zg-needs, .needs-*); this file keeps the legacy
+   class hooks so older markup never renders unstyled. Flat navy, --ds-* tokens, rem. */
+.needs-dlg{max-width:40rem;max-height:86vh;overflow:auto;display:block;width:min(40rem,92vw);padding:var(--ds-sp-6)}
+.needs-dlg h1{font-size:var(--ds-fs-24);margin:0 0 var(--ds-sp-2);width:auto}
+.needs-dlg .row{margin-top:var(--ds-sp-3)}

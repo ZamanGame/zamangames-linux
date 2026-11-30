@@ -1,0 +1,111 @@
+{
+  "_note": "Official artifacts bundled in the Full edition. Hashes and sizes were computed from the official HTTPS hosts when this file was written; scripts/fetch-bundle-emulators.js refuses anything else. No BIOS, firmware, keys or games are bundled. RetroArch-first: systems run pinned libretro cores (data/core-pins.json, shipped inside the app), so standalone DuckStation/Stella/melonDS/DeSmuME/mGBA/PPSSPP/Flycast/Azahar are no longer bundled; PCSX2, RPCS3 and Xenia stay as documented fallback programs, Eden is the Switch emulator, Play! is the PS2 no-BIOS mode. RetroArch ships without its full cores pack - the exact pinned cores are restored from the app's own data/cores zips.",
+  "retroarch": {
+    "name": "RetroArch",
+    "version": "1.22.2",
+    "folder": "RetroArch",
+    "site": "https://www.retroarch.com/?page=platforms",
+    "sourceUrl": "https://github.com/libretro/RetroArch",
+    "licenseUrl": "https://raw.githubusercontent.com/libretro/RetroArch/master/COPYING",
+    "license": "GPL-3.0",
+    "exe": "^retroarch\\.exe$",
+    "parts": [
+      {
+        "url": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch.7z",
+        "type": "7z",
+        "sha256": "b2139b1d0f9d4526dc6b5ce23cbb3efdc766096fa6f2c3df016818b486ac6372",
+        "bytes": 202509078
+      }
+    ]
+  },
+  "pcsx2": {
+    "name": "PCSX2",
+    "version": "2.8.2",
+    "folder": "PCSX2",
+    "site": "https://pcsx2.net/downloads",
+    "sourceUrl": "https://github.com/PCSX2/pcsx2",
+    "licenseUrl": "https://raw.githubusercontent.com/PCSX2/pcsx2/master/COPYING.GPLv3",
+    "license": "GPL-3.0",
+    "exe": "^pcsx2-qt\\.exe$",
+    "marker": "portable.txt",
+    "parts": [
+      {
+        "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.8.2/pcsx2-v2.8.2-windows-x64-Qt.7z",
+        "type": "7z",
+        "sha256": "7dfc829ca1994cc1045ac49f05e39b6cf968b72e6a374c40e05c2a2b4ac200b4",
+        "bytes": 25670075
+      }
+    ]
+  },
+  "rpcs3": {
+    "name": "RPCS3",
+    "version": "0.0.43-20663",
+    "folder": "RPCS3",
+    "site": "https://rpcs3.net/download",
+    "sourceUrl": "https://github.com/RPCS3/rpcs3",
+    "licenseUrl": "https://raw.githubusercontent.com/RPCS3/rpcs3/master/LICENSE",
+    "license": "GPL-2.0",
+    "exe": "^rpcs3\\.exe$",
+    "parts": [
+      {
+        "url": "https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-0ca5eb0efe50ec4e8aa07892ab86d57842246eb4/rpcs3-v0.0.43-20663-0ca5eb0e_win64_msvc.7z",
+        "type": "7z",
+        "sha256": "e7b7494419dbe2b488f17903bf6e2a28438d32172a54cd55f324c9657b071e80",
+        "bytes": 37310715
+      }
+    ]
+  },
+  "xenia": {
+    "name": "Xenia",
+    "version": "1.0.2844-master",
+    "folder": "Xenia",
+    "site": "https://xenia.jp/download",
+    "sourceUrl": "https://github.com/xenia-project/xenia",
+    "licenseUrl": "https://raw.githubusercontent.com/xenia-project/xenia/master/LICENSE",
+    "license": "BSD-3-Clause",
+    "exe": "^xenia\\.exe$",
+    "parts": [
+      {
+        "url": "https://github.com/xenia-project/release-builds-windows/releases/download/v1.0.2844-master/xenia_master.zip",
+        "type": "zip",
+        "sha256": "6d41aa4bef26b395b0d48230dc4be6c43cf6ba0a93f43c0674ca2f7150f846e0",
+        "bytes": 18242678
+      }
+    ]
+  },
+  "eden": {
+    "name": "Eden",
+    "version": "0.2.1",
+    "folder": "Eden",
+    "site": "https://eden-emu.dev/",
+    "sourceUrl": "https://git.eden-emu.dev/eden-emu/eden",
+    "license": "GPL-3.0 (من ملف الترخيص داخل الأرشيف)",
+    "exe": "^eden\\.exe$",
+    "parts": [
+      {
+        "url": "https://stable.eden-emu.dev/v0.2.1/Eden-Windows-v0.2.1-amd64-msvc-standard.zip",
+        "type": "zip",
+        "sha256": "ff498e5da9630216926ac3cbe9fb493b14930665c728a40a8f5b59507fdd7ebf",
+        "bytes": 31319001
+      }
+    ]
+  },
+  "play": {
+    "name": "Play!",
+    "version": "0.72",
+    "folder": "Play!",
+    "site": "https://purei.org",
+    "sourceUrl": "https://github.com/jpd002/Play-",
+    "licenseUrl": "https://raw.githubusercontent.com/jpd002/Play-/master/License.txt",
+    "license": "BSD-3-Clause",
+    "exe": "^Play-x86-64\\.exe$",
+    "parts": [
+      {
+        "url": "https://purei.org/downloads/play/stable/0.72/Play-x86-64.exe",
+        "type": "exe",
+        "sha256": "466e3bebc4839726682c95c63004847b43244cbe74fb0afcbbba413561fb0f3a",
+        "bytes": 10868964
+      }
+    ]
+  }
+}

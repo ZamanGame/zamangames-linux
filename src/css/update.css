@@ -1,0 +1,9 @@
+/* Update notifier: one quiet floating line on the home view. Fixed so it never
+   disturbs a view's own layout (the rail home positions children absolutely). */
+.upd-banner { position: fixed; bottom: 4.5rem; left: 50%; transform: translateX(-50%); /* physical centering: logical props mirror under RTL and break the offset */ z-index: 98;
+  display: flex; align-items: center; gap: var(--ds-sp-3); max-width: 90vw;
+  padding: var(--ds-sp-2) var(--ds-sp-3); background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-r-box); font-size: var(--ds-fs-13); }
+.upd-banner .upd-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.bp .upd-banner { bottom: auto; top: 12vh; }
+.lk-banner { bottom: 8.5rem; }
+body.bp .lk-banner { bottom: auto; top: 19vh; }

@@ -1,0 +1,29 @@
+/* OWNER: C1. Gamepad test + remap (src/ui/pad-setup.js). Content styles only: the
+   dialog chrome is the shared GH.dialog component (css/dialog.css, class .c1-dialog).
+   Flat navy: --ds-* tokens, rem sizes, no gradients/glows/shadows/blur. */
+.c1-body{display:block}
+.c1-intro{color:var(--ds-text-2);line-height:1.8;margin:var(--ds-sp-2) 0 0}
+.c1-status{display:flex;align-items:center;gap:var(--ds-sp-2);flex-wrap:wrap;background:var(--ds-bg);border:1px solid var(--ds-border);border-radius:var(--ds-r-control);padding:var(--ds-sp-2) var(--ds-sp-3);margin:var(--ds-sp-3) 0;min-height:1.375rem;direction:ltr;unicode-bidi:plaintext}
+.c1-warn{background:var(--ds-surface-hover);border:1px solid var(--ds-border);color:var(--ds-warn);border-radius:var(--ds-r-control);padding:var(--ds-sp-2) var(--ds-sp-3);margin:var(--ds-sp-2) 0;font-size:var(--ds-fs-13)}
+.c1-note{color:var(--ds-text-2);font-size:var(--ds-fs-13);margin:var(--ds-sp-1) 0}
+.c1-cols{display:grid;grid-template-columns:1fr 1fr;gap:var(--ds-sp-6);margin-top:var(--ds-sp-2)}
+@media (max-width:720px){.c1-cols{grid-template-columns:1fr}}
+.c1-cols h3{margin:0 0 var(--ds-sp-1);font-size:var(--ds-fs-16);font-weight:600}
+.c1-muted{color:var(--ds-text-3);font-size:var(--ds-fs-13);margin:0 0 var(--ds-sp-2)}
+.c1-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--ds-sp-2);margin-bottom:var(--ds-sp-3)}
+.c1-btn{display:flex;align-items:center;justify-content:center;height:2.375rem;background:var(--ds-bg);border:1px solid var(--ds-border);border-radius:var(--ds-r-control);font-size:var(--ds-fs-13);color:var(--ds-text-3);transition:background var(--ds-t-fast) var(--ds-ease),color var(--ds-t-fast) var(--ds-ease),border-color var(--ds-t-fast) var(--ds-ease)}
+.c1-btn.on{background:var(--ds-accent);color:#fff;border-color:var(--ds-accent)}
+.c1-axes{display:flex;gap:var(--ds-sp-6);margin:var(--ds-sp-1) 0 var(--ds-sp-3)}
+.c1-stick{width:4.875rem;height:4.875rem;border:1px solid var(--ds-border);border-radius:50%;background:var(--ds-bg);display:flex;align-items:center;justify-content:center}
+.c1-stick i{width:1.625rem;height:1.625rem;border-radius:50%;background:var(--ds-accent);transition:transform 30ms linear}
+.c1-trigs{display:grid;grid-template-columns:auto 1fr;gap:var(--ds-sp-1) var(--ds-sp-2);align-items:center;font-size:var(--ds-fs-12);color:var(--ds-text-3);direction:ltr}
+.c1-bar{height:0.5rem;background:var(--ds-bg);border:1px solid var(--ds-border);border-radius:0.25rem;overflow:hidden}
+.c1-bar i{display:block;height:100%;width:0;background:var(--ds-accent);transition:width 30ms linear}
+.c1-remap .c1-row{display:flex;align-items:center;gap:var(--ds-sp-2);padding:var(--ds-sp-1) 0;border-bottom:1px solid var(--ds-border)}
+.c1-row-name{flex:1;font-size:var(--ds-fs-14)}
+.c1-row-key{min-width:3.5rem;text-align:center;background:var(--ds-bg);border:1px solid var(--ds-border);border-radius:var(--ds-r-control);padding:var(--ds-sp-1) var(--ds-sp-2);font-size:var(--ds-fs-13)}
+.c1-row-key.c1-waiting{outline:2px solid var(--ds-accent);outline-offset:2px;color:var(--ds-text)}
+.c1-remap>.btn{margin-top:var(--ds-sp-2)}
+.c1-footnote{margin-top:var(--ds-sp-4);padding-top:var(--ds-sp-3);border-top:1px solid var(--ds-border)}
+.c1-panel .c1-tools{margin-top:var(--ds-sp-2)}
+html.f4-reduce .c1-stick i,html.f4-reduce .c1-bar i,html.f4-reduce .c1-btn{transition:none;animation:none}

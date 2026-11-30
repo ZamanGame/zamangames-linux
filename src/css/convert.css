@@ -1,0 +1,7 @@
+/* CHD converter page: compact one-screen flow. */
+.zg-convert .cnv-btns { display: flex; gap: .75rem; align-items: center; margin: 1rem 0; flex-wrap: wrap; }
+.zg-convert .cnv-file { margin: 1rem 0; padding: 1rem; border-radius: var(--ds-r-control, .75rem); background: var(--ds-bg-soft, rgba(255,255,255,.04)); }
+.zg-convert .cnv-r { display: block; margin: .25rem 0; }
+.zg-convert details.adv { margin: 1rem 0; }
+.zg-convert .cnv-prog { margin: .75rem 0; }
+.zg-convert [hidden] { display: none !important; }

@@ -1,0 +1,37 @@
+/* Zaman Games PS5-style library (integrator, docs/PS5-UI.md). Flat navy spec:
+   --ds-* tokens only, no gradients, no glows, no shadows - hairline borders. */
+.zpl { position: fixed; inset: 0; z-index: 40; overflow: hidden; background: var(--ds-bg); color: var(--ds-text); font-family: inherit; display: flex; flex-direction: column; }
+#content > .zpl { animation: none !important; }
+
+.zpl-top { display: flex; justify-content: space-between; align-items: center; gap: var(--ds-sp-4); padding: var(--ds-sp-4) var(--ds-sp-8); }
+.zpl-top h2 { margin: 0; font-size: var(--ds-fs-24); font-weight: 600; }
+
+/* ---- filter chips ---- */
+.zpl-chips { display: flex; gap: var(--ds-sp-2); flex-wrap: wrap; padding: 0 var(--ds-sp-8) var(--ds-sp-4); }
+.zpl-chip { background: var(--ds-surface); border: 1px solid var(--ds-border); color: var(--ds-text-2); font: 600 var(--ds-fs-14) inherit; padding: var(--ds-sp-2) var(--ds-sp-4); border-radius: var(--ds-r-control); cursor: pointer; transition: background var(--ds-t-fast) var(--ds-ease), color var(--ds-t-fast) var(--ds-ease); }
+.zpl-chip .zpl-n { color: var(--ds-text-3); font-weight: 400; }
+.zpl-chip.on { background: var(--ds-accent); color: var(--ds-text); border-color: transparent; }
+.zpl-chip.on .zpl-n { color: var(--ds-text); }
+.zpl-chip:hover, .zpl-chip:focus-visible { color: var(--ds-text); background: var(--ds-surface-hover); }
+.zpl-chip.on:hover { background: var(--ds-accent-hover); }
+
+/* ---- system rows ---- */
+.zpl-body { flex: 1; overflow-y: auto; padding: 0 var(--ds-sp-8) var(--ds-sp-4); }
+.zpl-row h3 { margin: var(--ds-sp-4) 0 var(--ds-sp-3); font-size: var(--ds-fs-16); font-weight: 600; color: var(--ds-text); }
+.zpl-row h3 .zpl-n { color: var(--ds-text-3); font-weight: 400; font-size: var(--ds-fs-14); }
+.zpl-strip { display: flex; gap: var(--ds-sp-4); overflow-x: auto; padding: var(--ds-sp-4) var(--ds-sp-1); scrollbar-width: none; }
+.zpl-strip::-webkit-scrollbar { display: none; }
+.zpl-tile { flex: 0 0 auto; width: 9rem; border: 0; padding: 0; background: none; cursor: pointer; text-align: start; transition: transform var(--ds-t) var(--ds-ease), opacity var(--ds-t) var(--ds-ease); opacity: .75; }
+.zpl-art { display: flex; width: 100%; height: 12rem; align-items: center; justify-content: center; border-radius: var(--ds-r-box); background-size: cover; background-position: center; border: 1px solid var(--ds-border); }
+.zpl-init { font: 600 var(--ds-fs-32) inherit; color: var(--ds-text-2); }
+.zpl-title { display: block; margin-top: var(--ds-sp-2); color: var(--ds-text-2); font-size: var(--ds-fs-13); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.zpl-tile.on { transform: scale(1.05); opacity: 1; }
+.zpl-tile.on .zpl-art { outline: 0.125rem solid var(--ds-accent); outline-offset: 0.125rem; }
+.zpl-tile.on .zpl-title { color: var(--ds-text); }
+.zpl-tile:hover { opacity: 1; }
+.zpl-tile:focus-visible .zpl-art { outline: 0.125rem solid var(--ds-accent); outline-offset: 0.125rem; }
+
+.zpl-empty { padding: var(--ds-sp-8); color: var(--ds-text-2); }
+.zpl-hint { text-align: center; font-size: max(0.75rem, 12px); color: var(--ds-text-3); padding: 0 0 var(--ds-sp-3); }
+@media (prefers-reduced-motion: reduce) { .zpl-tile { transition: none; } }
+.zpl-search{width:100%;max-width:22rem;margin:0 0 .5rem}

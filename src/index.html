@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>Zaman Games</title>
+<link rel="stylesheet" href="app.css">
+<!-- Feature styles (integrator owns this list) -->
+<link rel="stylesheet" href="css/onboarding.css">
+<link rel="stylesheet" href="css/bigpicture.css">
+<link rel="stylesheet" href="css/bigpicture-v2.css">
+<link rel="stylesheet" href="css/library.css">
+<link rel="stylesheet" href="css/detail.css">
+<link rel="stylesheet" href="css/shell.css">
+<link rel="stylesheet" href="css/modal.css">
+<link rel="stylesheet" href="css/pad-setup.css">
+<link rel="stylesheet" href="css/preflight.css">
+<link rel="stylesheet" href="css/ps-home.css">
+<link rel="stylesheet" href="css/systems-grid.css">
+<link rel="stylesheet" href="css/ps-library.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/classic-blue.css">
+<link rel="stylesheet" href="css/settings.css">
+<link rel="stylesheet" href="css/catalog.css">
+<link rel="stylesheet" href="css/history.css">
+<link rel="stylesheet" href="css/needs.css">
+<link rel="stylesheet" href="css/convert.css">
+<link rel="stylesheet" href="css/modes.css">
+<link rel="stylesheet" href="css/design.css">
+<link rel="stylesheet" href="css/dialog.css">
+<link rel="stylesheet" href="css/qa-extra.css">
+<link rel="stylesheet" href="css/update.css">
+<link rel="stylesheet" href="css/tv.css">
+<link rel="stylesheet" href="css/gameday.css">
+<link rel="stylesheet" href="css/tutorial.css">
+<link rel="stylesheet" href="css/redesign.css">
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <div class="brand"><img class="logo" src="assets/brand/logo-mark.svg" alt="" width="30" height="30" style="width:1.875rem;height:1.875rem"><span id="brandName"></span></div>
+    <nav id="nav"></nav>
+    <div class="side-foot"><button id="btnBp" class="navbtn"></button><button id="btnSettings" class="navbtn"></button></div>
+  </aside>
+  <main id="main">
+    <header id="top">
+      <input id="search" type="search" autocomplete="off">
+      <select id="sort"></select>
+      <button id="btnScan" class="btn ghost"></button>
+    </header>
+    <section id="content" tabindex="-1"></section>
+  </main>
+</div>
+<div id="modal" class="hidden"></div>
+<div id="toast" class="hidden"></div>
+<script src="brand.js"></script>
+<script src="i18n.js"></script>
+<script src="ux.js"></script>
+<script src="app.js"></script>
+<!-- Feature modules (integrator owns this list). Each loads after app.js and uses window.GH. -->
+<script src="ui/settings-extra.js"></script>
+<script src="ui/convert.js"></script>
+<script src="ui/onboarding.js"></script>
+<script src="ui/input.js"></script>
+<script src="ui/pad-db.js"></script>
+<script src="ui/pad-profiles.js"></script>
+<script src="ui/pad-setup.js"></script>
+<script src="ui/bigpicture.js"></script>
+<script src="ui/bigpicture-v2.js"></script>
+<script src="ui/library.js"></script>
+<script src="ui/update-notice.js"></script>
+<script src="ui/settings-more.js"></script>
+<script src="ui/core-update.js"></script>
+<script src="ui/hw-profile-note.js"></script>
+<script src="ui/locked-notice.js"></script>
+<script src="ui/detail.js"></script>
+<script src="ui/readiness.js"></script>
+<script src="ui/icons.js"></script>
+<script src="ui/covers.js"></script>
+<script src="ui/covers-auto.js"></script>
+<script src="ui/ps-library.js"></script>
+<script src="ui/modes.js"></script>
+<script src="ui/shell-polish.js"></script>
+<script src="graphics.js"></script>
+<script src="ui/home.js"></script>
+<script src="ui/gameday.js"></script>
+<script src="ui/graphics.js"></script>
+<script src="ui/preflight.js"></script>
+<script src="ui/ps-home.js"></script>
+<script src="ui/systems-grid.js"></script>
+<script src="ui/ps3-card.js"></script>
+<script src="ui/help.js"></script>
+<script src="ui/catalog.js"></script>
+<script src="ui/history.js"></script>
+<script src="ui/pad-layout.js"></script>
+<script src="ui/saves-backup.js"></script>
+<script src="ui/logs.js"></script>
+<script src="ui/dialog.js"></script>
+<script src="ui/tutorial.js"></script>
+</body>
+</html>

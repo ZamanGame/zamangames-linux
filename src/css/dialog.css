@@ -1,0 +1,27 @@
+/* Shared dialog + buttons. Flat navy spec: hairline border, no shadow, no gradient, no blur. All lengths rem. */
+#ds-dialog-root { position: relative; z-index: 1000; }
+.ds-layer { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 1.5rem; background: rgba(2, 24, 63, .78); opacity: 0; transition: opacity 160ms var(--ds-ease, ease); }
+.ds-layer.ds-in { opacity: 1; } .ds-layer.ds-out { opacity: 0; }
+.ds-dialog { display: flex; flex-direction: column; width: 100%; max-height: calc(100vh - 3rem); background: var(--ds-surface, #071f45); color: var(--ds-text, #e8edf4); border: 1px solid var(--ds-border, rgba(158,190,226,.10)); border-radius: .5rem; font-family: var(--ds-font, inherit); transform: translateY(.25rem); transition: transform 160ms var(--ds-ease, ease); }
+.ds-in .ds-dialog { transform: none; }
+.ds-sm { max-width: 28rem; } .ds-md { max-width: 40rem; } .ds-lg { max-width: 56rem; }
+.ds-page { max-width: 64rem; height: calc(100vh - 3rem); }
+.ds-head { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.5rem; border-bottom: 1px solid var(--ds-border, rgba(158,190,226,.10)); }
+.ds-title { flex: 1; margin: 0; font-size: 1.25rem; font-weight: 600; line-height: 1.4; }
+.ds-x { display: inline-flex; align-items: center; justify-content: center; width: 2.25rem; height: 2.25rem; padding: 0; background: transparent; color: var(--ds-text-2, #a2b4c9); border: 1px solid transparent; border-radius: .375rem; cursor: pointer; }
+.ds-x:hover { background: var(--ds-surface-hover, #0c2a55); color: var(--ds-text, #e8edf4); }
+.ds-body { flex: 1 1 auto; overflow: auto; padding: 1.5rem; font-size: 1rem; line-height: 1.8; }
+.ds-body > :first-child { margin-top: 0; } .ds-body > :last-child { margin-bottom: 0; }
+.ds-p { margin: 0 0 1rem; color: var(--ds-text-2, #a2b4c9); }
+.ds-foot { display: flex; flex-wrap: wrap; gap: .75rem; padding: 1rem 1.5rem; border-top: 1px solid var(--ds-border, rgba(158,190,226,.10)); }
+.ds-foot[hidden] { display: none; }
+/* buttons: one primary (accent) per dialog, the rest ghost */
+.ds-btn { min-height: 2.5rem; padding: .5rem 1.25rem; font: 500 1rem/1.2 var(--ds-font, inherit); color: var(--ds-text, #e8edf4); background: transparent; border: 1px solid var(--ds-border, rgba(158,190,226,.10)); border-radius: .375rem; cursor: pointer; transition: background var(--ds-t-fast, 120ms) var(--ds-ease, ease), border-color var(--ds-t-fast, 120ms) var(--ds-ease, ease); }
+.ds-btn:hover { background: var(--ds-surface-hover, #0c2a55); }
+.ds-btn--primary { background: var(--ds-accent, #0465a6); border-color: var(--ds-accent, #0465a6); color: #fff; }
+.ds-btn--primary:hover { background: var(--ds-accent-hover, #0d74ba); border-color: var(--ds-accent-hover, #0d74ba); }
+.ds-btn--danger { color: var(--ds-bad, #c25a4e); border-color: var(--ds-bad, #c25a4e); }
+.ds-btn[disabled] { opacity: .5; cursor: default; }
+.ds-dialog :focus-visible { outline: 2px solid var(--ds-accent, #0465a6); outline-offset: 2px; }
+.ds-layer button:focus-visible { outline-color: #5aa9e6; } /* keeps the outline visible on the accent button */
+@media (max-width: 700px) { .ds-layer { padding: .5rem; } .ds-dialog { max-height: calc(100vh - 1rem); } }
