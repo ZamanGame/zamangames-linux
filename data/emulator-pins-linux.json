@@ -1,0 +1,10 @@
+{
+  "_note": "Linux edition runtime pins. RetroArch comes from libretro's own buildbot (nightly channel, the same host RetroArch's Core Downloader uses); the 7z is the official Linux x86_64 bundle. Nothing here contains BIOS, firmware, keys or ROMs - those stay user-supplied. Re-pin by re-running scripts/linux-build/fetch-linux-assets.js --refresh.",
+  "retroarch": {
+    "version": "1.22.2",
+    "url": "https://buildbot.libretro.com/nightly/linux/x86_64/2026-11-27_RetroArch.7z",
+    "sha256": "0abb9cd606b4250648aa3fe770739a9d941e7f6e41c8d406cd4f578dcd4c5aeb",
+    "bytes": 194388681,
+    "exe": "usr/bin/retroarch"
+  }
+}
