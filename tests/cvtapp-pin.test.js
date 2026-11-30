@@ -10,7 +10,7 @@ test('converter pin is installable from the published release', () => {
   assert.ok(m.CATALOG.zamanconverter, 'pin must be in the install catalog');
   assert.strictEqual(pin.parts.length, 1);
   const part = pin.parts[0];
-  assert.match(part.url, /^https:\/\/github\.com\/ZamanGame\/zamangames-converter-releases\/releases\/download\/v0\.1\.0\//);
+  assert.match(part.url, /^https:\/\/github\.com\/ZamanGame\/zamangames-releases\/releases\/download\/converter-0\.1\.0\//);
   assert.match(part.sha256, /^[0-9a-f]{64}$/);
   assert.ok(part.bytes > 0);
 });

@@ -83,7 +83,7 @@
     "exe": "^ZamanGamesConverter\\.exe$",
     "parts": [
       {
-        "url": "https://github.com/ZamanGame/zamangames-converter-releases/releases/download/v0.1.0/ZamanGamesConverter-portable-0.1.0.zip",
+        "url": "https://github.com/ZamanGame/zamangames-releases/releases/download/converter-0.1.0/ZamanGamesConverter-portable-0.1.0.zip",
         "type": "zip",
         "sha256": "3fb9a3ef76a9a33a8b38fa45a995f200af85d48d18fd9379f299f597f0ebd467",
         "bytes": 42648697

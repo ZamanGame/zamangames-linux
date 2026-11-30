@@ -62,3 +62,16 @@ test('check: caches for 12h, force bypasses', async () => {
   await uc.check('1.3.1', { get, force: true });
   assert.equal(get.calls.length, 2);
 });
+
+test('pickRelease ignores android/linux/converter tags and prereleases in the shared repo', () => {
+  const uc = require('../main/update-check');
+  const list = [
+    { tag_name: 'android-0.47.1-alpha', prerelease: true },
+    { tag_name: 'converter-0.1.0', prerelease: false },
+    { tag_name: 'v1.0.9', prerelease: true },
+    { tag_name: 'v1.0.8', prerelease: false },
+    { tag_name: 'v1.0.7', prerelease: false },
+  ];
+  assert.equal(uc.pickRelease(list).tag_name, 'v1.0.8');
+  assert.equal(uc.pickRelease([{ tag_name: 'android-1' }]), null);
+});

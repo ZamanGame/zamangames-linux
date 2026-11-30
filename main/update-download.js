@@ -23,7 +23,7 @@ const hashFile = (file) => new Promise((resolve, reject) => {
 const { extractZip } = require('../src/lib/zipExtract.cjs');
 const uc = require('./update-check');
 
-const API = 'https://api.github.com/repos/' + uc.REPO + '/releases/latest';
+const API = 'https://api.github.com/repos/' + uc.REPO + '/releases?per_page=30';
 const HOSTS = [/^api\.github\.com$/, /^github\.com$/, /^objects\.githubusercontent\.com$/, /^release-assets\.githubusercontent\.com$/];
 // The Full zip contains every official emulator, so its cap must be larger than the
 // Lite one; both are still bounded and every byte is hashed before anything is installed.
@@ -60,7 +60,10 @@ function pickAssets(json, edition) {
 async function fetchJson(deps) {
   const res = await (deps.fetch || fetch)(API, { headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'ZamanGames-Update' } });
   if (!res.ok) throw new Error('http_' + res.status);
-  return res.json();
+  const j = await res.json();
+  const r = uc.pickRelease ? uc.pickRelease(j) : j;
+  if (!r) throw new Error('no_release');
+  return r;
 }
 
 const sleepMs = (ms) => new Promise((r) => setTimeout(r, ms));

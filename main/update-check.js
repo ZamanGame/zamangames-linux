@@ -5,7 +5,13 @@
 const https = require('https');
 
 const REPO = 'ZamanGame/zamangames-releases';
-const API = 'https://api.github.com/repos/' + REPO + '/releases/latest';
+// One repo holds every product, told apart by tag prefix (v1.x = desktop app, android-*, linux-*, converter-*).
+// So we read the list and pick the newest non-prerelease v<number> release instead of /releases/latest.
+const API = 'https://api.github.com/repos/' + REPO + '/releases?per_page=30';
+function pickRelease(j) {
+  if (!Array.isArray(j)) return j;
+  return j.find((r) => r && !r.draft && !r.prerelease && /^v\d/.test(r.tag_name || '')) || null;
+}
 const PAGE = 'https://github.com/' + REPO + '/releases/latest';
 const RECHECK_MS = 12 * 60 * 60 * 1000;
 
@@ -31,10 +37,11 @@ function fetchLatest(o = {}) {
       req = get(API, { headers: { 'User-Agent': 'ZamanGames-UpdateCheck', Accept: 'application/vnd.github+json' }, timeout: o.timeoutMs || 5000 }, (res) => {
         if (res.statusCode !== 200) { res.resume(); return done({ ok: false, error: 'http_' + res.statusCode }); }
         let body = '';
-        res.on('data', (d) => { body += d; if (body.length > 65536) { try { req.destroy(); } catch {} } });
+        res.on('data', (d) => { body += d; if (body.length > 4 * 1024 * 1024) { try { req.destroy(); } catch {} } });
         res.on('end', () => {
           try {
-            const j = JSON.parse(body);
+            const j = pickRelease(JSON.parse(body));
+            if (!j) return done({ ok: false, error: 'no_release' });
             const zipRe = o.edition === 'full' ? /^ZamanGames-Full-v[\d.]+\.zip$/ : /^ZamanGames-Windows-v[\d.]+\.zip$/;
             const zip = (Array.isArray(j.assets) ? j.assets : []).find((a) => a && zipRe.test(a.name || ''));
             done({ ok: true, tag: typeof j.tag_name === 'string' ? j.tag_name : '', zipSize: zip && typeof zip.size === 'number' ? zip.size : 0 });
@@ -60,4 +67,4 @@ async function check(current, o = {}) {
 }
 const _reset = () => { cache = { at: 0, result: null }; };
 
-module.exports = { check, newerThan, parseVer, PAGE, REPO, RECHECK_MS, _reset };
+module.exports = { pickRelease, check, newerThan, parseVer, PAGE, REPO, RECHECK_MS, _reset };
