@@ -1,4 +1,4 @@
-// PS3 controller polish (docs/PS3-1.4.5.md G4): a pad plays with zero setup.
+// PS3 controller polish: a pad plays with zero setup.
 // Xbox pads match the bundled xinput autoconfig profiles under RetroArch's default
 // joypad driver; PlayStation pads get input_joypad_driver = "sdl2" seeded by
 // main/pad-apply.js (family detection in src/pad-presets.js) and match the sdl2

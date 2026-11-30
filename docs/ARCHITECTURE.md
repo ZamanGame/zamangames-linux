@@ -36,4 +36,4 @@ Electron app. Two sides that talk only through IPC (`window.api.invoke(channel, 
 
 ## Testing
 - `npm test`: plain-Node unit tests (`tests/*.test.js`) for storage, scanner, emulators (no Electron needed).
-- E2E: Electron under `xvfb-run` with `GH_USERDATA=<temp dir> GH_TEST_HOOK=<script>`; see `scripts/demo-data.js` (fake empty game files + fake emulator that logs args) and `scripts/shots-hook*.js` (drives the UI and captures screenshots).
+- E2E: Electron under `xvfb-run` with `GH_USERDATA=<temp dir> GH_TEST_HOOK=<script>`; see `scripts/demo-data.js` (fake empty game files + fake emulator that logs args) and `tests/*-hook.js` (drive the UI and capture screenshots).

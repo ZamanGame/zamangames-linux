@@ -1,7 +1,7 @@
 # Design foundation (for the UI helpers)
 
 Rules, in force from this commit:
-1. Every length is rem (16px = 1rem). `scripts/px2rem.js` already converted all existing CSS (1px and 2px hairlines stay). Never write px for sizes. Inline styles in JS still have some px (19 places): convert them when you touch the file.
+1. Every length is rem (16px = 1rem). a one-off script (since removed) already converted all existing CSS (1px and 2px hairlines stay). Never write px for sizes. Inline styles in JS still have some px (19 places): convert them when you touch the file.
 2. Root size comes from `src/css/design.css`: 14px under 1100 wide, 16px, 18px from 1920, 24px from 2560, 32px from 3200. TV mode / user scale: `html[data-ui-scale="tv"]` (x1.25) or `--ds-ui-scale`.
 3. Colors, type scale, spacing, radius, motion are `--ds-*` tokens in design.css (the flat navy spec). Legacy `--zg-*` / `--bg` variables still exist in theme.css and app.css; migrate screens to `--ds-*` and delete the legacy use as you go.
 4. Font: IBM Plex Sans Arabic 400/500/600 (SIL OFL), local files in src/assets/fonts. Cairo, Inter and Tajawal were removed.

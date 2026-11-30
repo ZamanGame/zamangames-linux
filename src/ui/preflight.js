@@ -1,7 +1,7 @@
 // OWNER: G2 — pre-launch check dialog. Loaded after app.js; uses only window.GH.
 // Shows a blocking dialog with every problem (in the current language, each with a fix hint)
 // before a game launches, and launches only when the check comes back clean.
-// The integrator routes Play through GH.preflight.launch(gameId) (see docs/archive/G2-PREFLIGHT.md).
+// The integrator routes Play through GH.preflight.launch(gameId).
 // Dialog chrome (overlay/backdrop) moves to the shared GH.dialog component when it lands;
 // show()/showFailure() only build content + buttons, one accent button per screen.
 (() => {

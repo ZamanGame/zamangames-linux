@@ -16,3 +16,6 @@ src/app.bundle.css
 !data/cores/*.zip
 ci-emu-out/
 build/bundled-ra/
+
+# test fixtures are source
+!tests/fixtures/*.zip

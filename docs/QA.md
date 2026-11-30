@@ -29,7 +29,7 @@ Screenshots land in `screenshots/<screen>-<size>@<dsf>.png`, machine findings in
 
 1. **Hardcoded px -> rem.** Source scan (`qa/check.js` scanSources) is now clean:
    zero px outside 0/1/2px hairlines, @media conditions, the `--ds-root` base
-   definitions and intentional `max(..., 12px)` floors. `scripts/px2rem.js` (extended
+   definitions and intentional `max(..., 12px)` floors. a one-off px-to-rem script (since removed) (extended
    with dry-run, font-size scale snapping and JS inline-style support) did the
    mechanical pass; `src/ui/detail.js` margins and the `src/ui/library.js`
    IntersectionObserver rootMargin (px-only API, now derived from the live root
