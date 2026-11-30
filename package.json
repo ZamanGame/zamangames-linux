@@ -8,12 +8,11 @@
   "license": "MIT",
   "scripts": {
     "start": "electron .",
-    "pack:win": "node scripts/pack.js",
     "test:shots": "xvfb-run -a electron --no-sandbox . ",
     "test": "node scripts/run-tests.js",
     "test:e2e": "xvfb-run -a electron --no-sandbox .",
     "brand": "node scripts/brand-sync.js",
-    "bundle": "node scripts/brand-sync.js && node scripts/bundle-ui.js && node scripts/pack.js"
+    "build:linux": "sh scripts/linux-build/build-appimage.sh"
   },
   "build": {
     "appId": "com.sanasoftware.zamangames",
@@ -39,7 +38,6 @@
     }
   },
   "devDependencies": {
-    "electron": "^33.2.0",
-    "@electron/packager": "^18.3.6"
+    "electron": "^33.2.0"
   }
 }
