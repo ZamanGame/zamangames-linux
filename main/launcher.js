@@ -355,7 +355,15 @@ function launch(id, launchOpts = {}) {
     if (sys.id === 'ps3' && !rec.stopping && !failed) {
       try { require('./ps3-stats').record({ secs, picture: false, compiled: false }); } catch { /* stats never break a launch */ }
     }
-    notify('game:ended', { id, secs, code: exitCode, failed: !!failed, stopped: rec.stopping, error: spawnError || undefined });
+    // PS3 only: keep what the core said during this session in one file the user can send, and turn the
+    // three real failures it can hide (no pad, missing game files, a save that failed) into one line each
+    // in the app's language. Best effort: diagnostics never change the outcome of a launch.
+    let ps3Say = [];
+    if (sys.id === 'ps3') {
+      try { require('./ps3-diag').saveRunTails({ secs, code: exitCode, stopped: rec.stopping ? 'yes' : 'no', out: rec.tail.slice(-12) }); } catch { /* best effort */ }
+      try { ps3Say = require('./ps3-diagnose').messages(require('./ps3-diagnose').analyze(require('./ps3-diag').coreLogTail(400)), 'ar'); } catch { ps3Say = []; }
+    }
+    notify('game:ended', { id, secs, code: exitCode, failed: !!failed, stopped: rec.stopping, error: spawnError || undefined, ps3: ps3Say.length ? ps3Say : undefined });
     const win = ctx.win;
     if (win && !win.isDestroyed()) { if (win.isMinimized()) win.restore(); win.focus(); }
   };
@@ -375,6 +383,9 @@ function launch(id, launchOpts = {}) {
       const raSys = require('./lib/emu-bios-wire').raSystemDir(exe);
       out.ps3OnlineHint = !exists(path.join(raSys, 'rpcs3', 'config', 'rpcn.yml'));
     } catch { /* the hint is best effort */ }
+    // One log line per PS3 launch: firmware state, the options that decide whether a frame reaches the
+    // screen, and where the logs are, so a black screen leaves a trace instead of a guess.
+    try { require('./ps3-diag').logEnv({ exe }); } catch { /* logging never breaks a launch */ }
   }
   return out;
 }
