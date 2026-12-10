@@ -22,3 +22,9 @@ How the Linux build differs from Windows (Windows output is untouched):
 - Every system card carries the "تجريبي" badge on Linux: no system has been played on a real Linux
   desktop yet. PS3 still needs the user's own firmware; nothing BIOS/firmware/ROM is ever bundled.
 
+
+## نشر إصدار لينكس
+
+`GITHUB_TOKEN=... node scripts/linux-build/publish-release.js --version 1.0.26-linux.N --notes-file /tmp/notes.md`
+
+السكربت هو اللي بيحدد التاج (`v` + النسخة، مثال `v1.0.26-linux.18`) والعنوان (`ZamanGames Linux 1.0.26-linux.N`، ASCII بس)، بيرفع الـ AppImage والـ tar.gz مع ملفات sha256، وبيكتب البصمات ولينكات VirusTotal في وصف الإصدار. `--dry-run` بيطبع التاج والعنوان من غير ما يرفع حاجة.
