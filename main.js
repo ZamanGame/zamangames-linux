@@ -70,9 +70,10 @@ else {
     applog.init(path.join(app.getPath('userData'), 'logs'));
     applog.log('startup', { version: app.getVersion(), platform: process.platform, arch: process.arch });
     storage.load(); ctx.debounceSave = true; ipc.register(); createWindow();
-    // Leftover sweep (main/paths-cleanup.js): download work folders this app left in the temp folder,
-    // an old holding folder, a lock whose process is gone. Nothing is deleted; everything moved is
-    // named in the log. One pass, after startup settles, and it never throws.
+    // Leftover sweep (main/paths-cleanup.js): download work folders and helper scripts this app left in
+    // the temp folder (24h old or more), a holding folder from an older build (7 days or more) and a lock
+    // whose process is gone are deleted. The kv .bak and anything that is not one of those patterns stay.
+    // Every deletion is one line in the log; a failure is logged as kept. One pass, never throws.
     setTimeout(() => { try { require('./main/paths-cleanup').sweep(); } catch { /* none */ } }, 8000);
     // Cover front-crop for covers downloaded before this version: one lazy pass after
     // startup settles. Best effort; originals are never modified.
