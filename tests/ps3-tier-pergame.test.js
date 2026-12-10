@@ -11,11 +11,11 @@ test('tierSections builds rpcs3 sections for each profile and rejects an unknown
 test('per-game tier writes a managed custom config and removes it when the tier goes away', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ps3t-'));
   const extra = P.tierSections({ profile: 'quality', multiplier: 2 }, 'mid');
-  const r = P.writePerGameConfigForCore(dir, 'BLUS30001', extra);
+  const r = P.writePerGameConfigForCore(dir, 'BLUS99999', extra);
   assert.ok(r.ok && r.changed);
-  const file = path.join(dir, 'rpcs3', 'config', 'custom_configs', 'config_BLUS30001.yml');
+  const file = path.join(dir, 'rpcs3', 'config', 'custom_configs', 'config_BLUS99999.yml');
   assert.ok(fs.readFileSync(file, 'utf8').startsWith('# zaman-games: managed per-game config'));
-  P.writePerGameConfigForCore(dir, 'BLUS30001', null);
+  P.writePerGameConfigForCore(dir, 'BLUS99999', null);
   assert.ok(!fs.existsSync(file));
 });
 test('a custom config the user made is never touched', () => {

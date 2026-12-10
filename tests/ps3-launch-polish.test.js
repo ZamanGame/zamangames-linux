@@ -124,7 +124,7 @@ test('per-game config: Minecraft gets Frame limit Off; user-made configs are lef
   assert.strictEqual(r2.changed, false); assert.strictEqual(r2.reason, 'user-config');
   assert.match(fs.readFileSync(file, 'utf8'), /Frame limit: 60/);
   // an unknown title seeds nothing
-  const other = path.join(romsDir, 'Other.iso'); fs.writeFileSync(other, buildIso('BLUS30001'));
+  const other = path.join(romsDir, 'Other.iso'); fs.writeFileSync(other, buildIso('BLUS99999'));
   const r3 = ps3cfg.applyForGame(rpcs3Exe, other);
   assert.strictEqual(r3.reason, 'unknown-title');
 });

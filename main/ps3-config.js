@@ -19,6 +19,7 @@ const fs = require('fs');
 const path = require('path');
 const G = require('../src/graphics');
 const { SPECS } = require('./perf-apply');
+const sfo = require('./ps3-sfo');
 
 const MARKER = '# zaman-games: managed per-game config';
 
@@ -32,7 +33,30 @@ const KNOWN_GAME_KEYS = {
   'NPEB01899': { 'Video': { 'Frame limit': 'Off' } }, // Minecraft (EU PSN)
   'NPUB31419': { 'Video': { 'Frame limit': 'Off' } }, // Minecraft (US PSN)
   'NPJB00549': { 'Video': { 'Frame limit': 'Off' } }, // Minecraft (JP PSN)
+  // WWE 2K17: the RPCS3 wiki page's only deviation from defaults is "Write color buffers | On |
+  // Fixes visual issues in-game". Per game only, never global. Owner's report 2026-12-06: red
+  // characters in WWE 2K17.
+  'BLUS31599': { 'Video': { 'Write Color Buffers': 'true' } },
 };
+
+// The wiki table (main/ps3-wiki-configs.js, generated from the RPCS3 wiki, each entry citing its page)
+// adds every other title. Wiki-sourced, NOT verified on anyone's hardware. The hand-written entries
+// above are applied last, so they win on a clash. KNOWN_TITLES also covers titles whose only wiki
+// answer is "runs on defaults" - those write no per-game file.
+const WIKI = require('./ps3-wiki-configs').ENTRIES;
+const GAMETDB_ONLY = require('./ps3-wiki-configs').GAMETDB_ONLY;
+const MANUAL_GAME_KEYS = JSON.parse(JSON.stringify(KNOWN_GAME_KEYS));
+const KNOWN_TITLES = {};
+// The wiki's own reason for a seeded setting, keyed by the setting label, so the UI can say why a game
+// wants it. Empty for a row the wiki gives no reason for: nothing is written here the page did not say.
+const KNOWN_GAME_NOTES = {};
+for (const e of WIKI) for (const serial of e.serials) {
+  KNOWN_TITLES[serial] = { title: e.title, url: e.url };
+  if (Object.keys(e.keys).length) KNOWN_GAME_KEYS[serial] = JSON.parse(JSON.stringify(e.keys));
+  if (e.notes && Object.keys(e.notes).length) KNOWN_GAME_NOTES[serial] = Object.assign({}, e.notes);
+}
+for (const e of GAMETDB_ONLY) for (const serial of e.serials) KNOWN_TITLES[serial] = { title: e.title, url: null };
+for (const [serial, keys] of Object.entries(MANUAL_GAME_KEYS)) KNOWN_GAME_KEYS[serial] = keys;
 
 // Hardware tier -> the defaults table main/graphics-auto.js seeds from (kept in sync by
 // the shared G.* tables themselves).
@@ -135,6 +159,24 @@ function serialFromSfo(buf, off, maxLen) {
     }
   }
   return null;
+}
+
+// The TITLE_ID a boot target really is, resolved the way the file on disk is laid out: an ISO by its
+// ISO9660 record, a PS3_GAME folder by its PARAM.SFO, an installed game by its own folder name. The
+// wiki tables are keyed by SERIAL, so asking them with a path answers false for every game.
+function serialForBoot(bootPath) {
+  try {
+    if (!bootPath || typeof bootPath !== 'string') return null;
+    if (/\.iso$/i.test(bootPath)) return serialFromIso(bootPath);
+    const up = (n) => String(n).toUpperCase();
+    const base = up(path.basename(bootPath));
+    const dir = path.dirname(bootPath);
+    let r = null;
+    if (base === 'PS3_DISC.SFB') r = sfo.sfoFromDir(dir);
+    else if (base === 'PARAM.SFO') r = up(path.basename(dir)) === 'PS3_GAME' ? sfo.sfoFromDir(path.dirname(dir)) : sfo.sfoFromInstalledDir(dir);
+    else if (fs.statSync(bootPath).isDirectory()) r = sfo.sfoFromDir(bootPath) || sfo.sfoFromInstalledDir(bootPath);
+    return r && r.titleId ? r.titleId : null;
+  } catch { return null; }
 }
 
 function serialFromIso(isoPath) {
@@ -275,4 +317,4 @@ function ensureDs4Input(exe) {
   } catch (e) { return { ok: false, reason: String(e && e.message || e) }; }
 }
 
-module.exports = { ensureDs4Input, ds4InputYaml, tierSections, ensureSparseConfig, ensureSparseConfigForCore, ensureSparseConfigAt, serialFromIso, writePerGameConfig, writePerGameConfigForCore, applyForGame, applyForGameCore, KNOWN_GAME_KEYS, MARKER, sparseYaml };
+module.exports = { serialForBoot, KNOWN_TITLES, KNOWN_GAME_NOTES, ensureDs4Input, ds4InputYaml, tierSections, ensureSparseConfig, ensureSparseConfigForCore, ensureSparseConfigAt, serialFromIso, writePerGameConfig, writePerGameConfigForCore, applyForGame, applyForGameCore, KNOWN_GAME_KEYS, MARKER, sparseYaml };

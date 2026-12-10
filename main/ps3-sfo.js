@@ -165,4 +165,30 @@ function sfoForGamePath(gamePath) {
   return null;
 }
 
-module.exports = { parseSfo, sfoFromDir, sfoFromIso, sfoForGamePath, isoRead, isoRootNames };
+
+// An installed (folder) game: PARAM.SFO and USRDIR sit at the top of the folder, and the folder name
+// must equal the TITLE_ID inside the SFO. A mismatch returns null: the app never guesses which of two
+// disagreeing ids is the game.
+function sfoFromInstalledDir(dir) {
+  try {
+    if (!fs.statSync(dir).isDirectory()) return null;
+    let sfoFile = null, usrdir = null;
+    for (const n of fs.readdirSync(dir)) {
+      const un = n.toUpperCase();
+      if (un === 'PARAM.SFO') sfoFile = path.join(dir, n);
+      else if (un === 'USRDIR') usrdir = path.join(dir, n);
+    }
+    if (!sfoFile || !usrdir) return null;
+    let eboot = false;
+    for (const n of fs.readdirSync(usrdir)) { if (n.toUpperCase() === 'EBOOT.BIN') { eboot = true; break; } }
+    if (!eboot) return null;
+    const fst = fs.statSync(sfoFile);
+    if (!fst.isFile() || fst.size > 1024 * 1024) return null;
+    const sfo = parseSfo(fs.readFileSync(sfoFile));
+    if (!sfo || !sfo.titleId || !/^[A-Z]{4}\d{5}$/.test(sfo.titleId)) return null;
+    if (sfo.titleId !== path.basename(dir).toUpperCase()) return null;
+    return sfo;
+  } catch { return null; }
+}
+
+module.exports = { parseSfo, sfoFromDir, sfoFromInstalledDir, sfoFromIso, sfoForGamePath, isoRead, isoRootNames };
