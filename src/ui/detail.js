@@ -111,7 +111,14 @@
     return { code, exitCode, lastLine: lastLine.slice(0, 200), at: payload.at || Date.now(), id: payload.id || payload.gameId || payload.game || '' };
   }
 
-  const pure = { parseTags, normalizeSessions, bucketSessions, chartSvg, reduceProgress, failureInfo };
+  function discWarn(game) {
+    if (!game || !game.system) return null;
+    const ev = game.discEvidence;
+    if (typeof ev === 'string' && ev && ev !== game.system) return { system: ev };
+    return null;
+  }
+
+  const pure = { parseTags, normalizeSessions, bucketSessions, chartSvg, reduceProgress, failureInfo, discWarn };
 
   /* ---------------- renderer module ---------------- */
 
@@ -150,6 +157,8 @@
       f2EmuSettings: 'إعدادات برنامج التشغيل ({name})', f2EmuRevealed: 'فتحتلك مكان المشغّل. شغّله بإيدك وافتح إعداداته.', f2EmuMissing: 'قولي المشغّل فين من الإعدادات الأول',
       f2PadHint: 'بالدراع: A العب · Y مفضلة · B اقفل · بالكيبورد: Enter العب و Esc اقفل',
       f2PadBy: 'بالدراع', f2PadKb: 'بالكيبورد',
+      f2DiscWarnTitle: 'الملف شكله بتاع جهاز تاني',
+      f2DiscWarn: (a, b) => 'المحتوى جوّه الملف بيقول إنه ' + a + '، بس الملف محطوط في فولدر ' + b + '. الأفضل تنقله لمكانه الصح أو تتأكد منه قبل ما تشغّله.',
     });
     Object.assign(I18N.en, {
       f2Tags: 'Tags', f2TagsPh: 'Add a tag and press Enter', f2Add: 'Add',
@@ -178,6 +187,8 @@
       f2EmuSettings: '{name} settings', f2EmuRevealed: 'Revealed the emulator file. Run it manually to open its settings.', f2EmuMissing: 'Set the emulator path in Settings first',
       f2PadHint: 'Gamepad: A play · Y favorite · B close · Keyboard: Enter play, Esc close',
       f2PadBy: 'Gamepad', f2PadKb: 'Keyboard',
+      f2DiscWarnTitle: 'This file looks like another system',
+      f2DiscWarn: (a, b) => 'The content inside says ' + a + ', but the file sits in the ' + b + ' folder. Move it to the right folder, or check it before playing.',
     });
 
     const f2get = () => ({ ...(GH.state.settings.f2 || {}) });
@@ -352,6 +363,18 @@
             if (GH.refresh) await GH.refresh();
           });
         },
+      };
+    });
+
+    GH.registerModalSection((g) => {
+      const w = pure.discWarn(g);
+      if (!w) return null;
+      return {
+        html: `<div class="f2-sec">
+          <div class="f2-lbl">${esc(t('f2DiscWarnTitle'))}</div>
+          <div class="hint">${esc(t('f2DiscWarn', t('sys')[w.system] || w.system, t('sys')[g.system] || g.system))}</div>
+        </div>`,
+        bind() {},
       };
     });
 

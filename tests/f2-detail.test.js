@@ -79,3 +79,13 @@ test('failureInfo: the launcher crash payload (numeric code + reason text) is ex
   // the emulator's last line falls back to the reason tail when lastLine is absent
   assert.strictEqual(f2.failureInfo({ id: 'g1', code: 1, reason: 'Exited with code 1 after 3s: EBOOT failed' }).lastLine, 'EBOOT failed');
 });
+
+test('discWarn flags a disc whose evidence disagrees with its folder system', () => {
+  assert.deepStrictEqual(f2.discWarn({ system: 'ps1', discEvidence: 'ps2' }), { system: 'ps2' });
+});
+
+test('discWarn returns null when there is no mismatch or input is unusable', () => {
+  assert.strictEqual(f2.discWarn({ system: 'ps1', discEvidence: null }), null);
+  assert.strictEqual(f2.discWarn({ system: 'ps1', discEvidence: 'ps1' }), null);
+  assert.strictEqual(f2.discWarn(null), null);
+});
