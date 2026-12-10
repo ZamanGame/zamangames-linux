@@ -3,6 +3,7 @@
 // /PSP_GAME (PSP) inside a plain ISO9660 image. CD vs DVD, size, or extension never
 // proves a console. No evidence -> null, and the caller keeps the file ambiguous.
 const fs = require('fs');
+const path = require('path');
 const ps3sfo = require('./ps3-sfo');
 const chdRead = require('./chd-read');
 
@@ -106,6 +107,46 @@ function fileReader(file) {
   return { readAt: (pos, n) => { try { const b = Buffer.alloc(n); return fs.readSync(fd, b, 0, n, pos) === n ? b : null; } catch { return null; } }, close() { try { fs.closeSync(fd); } catch { /* closed */ } } };
 }
 function isoEvidence(isoPath) { const r = fileReader(isoPath); try { return contentEvidence(r.readAt); } finally { r.close(); } }
+// CUE/BIN: find the BINARY track and read through its sector layout, so the same ISO9660
+// content check works for every mode (MODE1/2048 through MODE2/2352).
+function cueEvidence(cuePath) {
+  let bin, size = 2352, offset = 24;
+  try {
+    if (fs.statSync(cuePath).size > 1024 * 1024) return null;
+    const text = fs.readFileSync(cuePath, 'utf8');
+    const fm = text.match(/^\s*FILE\s+(?:"([^"]+)"|(\S+))\s+BINARY\s*$/im);
+    if (!fm) return null;
+    bin = path.resolve(path.dirname(cuePath), fm[1] || fm[2]);
+    if (!fs.existsSync(bin)) return null;
+    const tm = text.match(/^\s*TRACK\s+\d+\s+(\S+)\s*$/im);
+    const mode = tm ? tm[1].toUpperCase() : '';
+    if (mode === 'MODE1/2048') { size = 2048; offset = 0; }
+    else if (mode === 'MODE2/2336') { size = 2336; offset = 8; }
+    else if (mode === 'MODE1/2352') { size = 2352; offset = 16; }
+  } catch { /* no evidence */ return null; }
+  let fd;
+  try { fd = fs.openSync(bin, 'r'); } catch { return null; }
+  try {
+    // pos/n are in the 2048-byte-per-sector logical image; map each piece onto its sector.
+    const readAt = (pos, n) => {
+      try {
+        const out = Buffer.alloc(n);
+        let got = 0;
+        while (got < n) {
+          const p = pos + got, sector = Math.floor(p / 2048), inner = p % 2048;
+          const want = Math.min(n - got, 2048 - inner);
+          const b = Buffer.alloc(want);
+          if (fs.readSync(fd, b, 0, want, sector * size + offset + inner) !== want) return null;
+          b.copy(out, got);
+          got += want;
+        }
+        return out;
+      } catch { return null; }
+    };
+    return contentEvidence(readAt);
+  } catch { /* no evidence */ } finally { if (fd != null) try { fs.closeSync(fd); } catch { /* ignore */ } }
+  return null;
+}
 // CHD: decode a few sectors in pure Node. Returns { console, media, decoded } so callers can tell
 // "decoded, no console marker" from "could not decode (flac, parent, v1-4, damaged)".
 function chdEvidence(file) {
@@ -157,4 +198,4 @@ function resolveShared(perSystem, opts = {}) {
   for (const e of added) perSystem.push(e);
   return perSystem;
 }
-module.exports = { chdMedia, isoEvidence, chdEvidence, resolveShared };
+module.exports = { chdMedia, isoEvidence, chdEvidence, cueEvidence, resolveShared };

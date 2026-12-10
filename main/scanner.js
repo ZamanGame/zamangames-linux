@@ -354,6 +354,7 @@ function contentConsole(p) {
   try {
     if (/\.chd$/i.test(p)) return require('./disc-class').chdEvidence(p).console || null;
     if (/\.iso$/i.test(p)) return require('./disc-class').isoEvidence(p) || null;
+    if (/\.cue$/i.test(p)) return require('./disc-class').cueEvidence(p) || null;
   } catch { /* no evidence */ }
   return null;
 }
