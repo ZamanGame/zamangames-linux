@@ -35,12 +35,36 @@ const CHECK_ONLY = process.argv.includes('--check-updates');
 const playNow = (id) => { try { require('./main/launcher').launch(id); } catch { /* game missing: the app just opens */ } };
 
 function createWindow() {
+  // Window placement memory (main/window-state.js): the app opens fullscreen the first time, and whatever
+  // the user last had - windowed bounds, maximized, fullscreen - comes back on the next launch. Saved
+  // coordinates are only restored when they still land on a connected display, so a monitor that went
+  // away can never strand the window off-screen.
+  const wstate = require('./main/window-state');
+  const wsFile = path.join(app.getPath('userData'), 'window-state.json');
+  const prev = wstate.load(wsFile);
+  let place = {};
+  try {
+    const { screen } = require('electron');
+    if (wstate.visibleOn(screen.getAllDisplays(), prev)) place = { x: prev.x, y: prev.y };
+  } catch { /* screen not ready: the window manager places it */ }
   const win = ctx.win = new BrowserWindow({
-    width: 1280, height: 800, minWidth: 900, minHeight: 600, backgroundColor: '#0d1117',
+    width: prev.width, height: prev.height, ...place, minWidth: 900, minHeight: 600, backgroundColor: '#0d1117',
     title: BRAND.name.en, autoHideMenuBar: true, icon: path.join(__dirname, 'build', 'icon.png'),
+    fullscreen: prev.fullscreen !== false, // fullscreen by default, F11 toggles (same as the Windows build)
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, nodeIntegration: false, sandbox: true },
   });
   win.removeMenu();
+  if (prev.maximized && prev.fullscreen === false) win.maximize();
+  // F11 toggles fullscreen. Linux window managers may also offer their own shortcut; this one is ours so
+  // the app behaves the same wherever it runs.
+  win.webContents.on('before-input-event', (e, input) => {
+    if (input.type === 'keyDown' && input.key === 'F11') { e.preventDefault(); win.setFullScreen(!win.isFullScreen()); }
+  });
+  // Placement memory: debounced while the user drags or resizes, final on close.
+  let wsT = null;
+  const saveLater = () => { clearTimeout(wsT); wsT = setTimeout(() => wstate.save(wsFile, win), 500); };
+  win.on('resize', saveLater); win.on('move', saveLater);
+  win.on('close', () => wstate.save(wsFile, win));
   const bundled = path.join(__dirname, 'src', 'index.bundled.html');
   win.loadFile(require('fs').existsSync(bundled) && !process.env.GH_NO_BUNDLE ? bundled : path.join(__dirname, 'src', 'index.html'));
   win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
@@ -104,6 +128,38 @@ else {
       } catch { /* none */ }
     }, 15000);
   });
-  app.on('before-quit', () => { try { storage.flush(); } catch {} try { storage.autoBackup(); } catch {} });
+  // Closing the app while a game runs: the running game is stopped the safe way first (close, then hard
+  // kill only after the writes), so quitting never leaves an orphaned emulator behind and never cuts a
+  // save in half. With nothing running this changes nothing.
+  try {
+    require('./main/quit-games').guardQuit({
+      app,
+      sessions: require('./main/sessions'),
+      stop: (id) => require('./main/launcher').stop(id),
+      log: (ev, o) => { try { applog.log(ev, o); } catch { /* log only */ } },
+    });
+  } catch { /* never blocks quitting */ }
+  app.on('before-quit', () => {
+    try { storage.flush(); } catch {} try { storage.autoBackup(); } catch {}
+    // Watchdog AFTER data is flushed: logs a stalled quit (handles still alive, games still running), then
+    // forces the exit so a hung renderer or a stuck emulator teardown cannot leave the app half-closed with
+    // no evidence. Nothing is lost but the stuck shutdown itself.
+    try { require('./main/lib/quit-watchdog').arm({ app, applog, sessions: require('./main/sessions') }); } catch { /* never block quit */ }
+    // A way out of a fullscreen game that cannot hang: the emulator no longer owns its own exit, so the app
+    // does. Ctrl+Alt+Q stops the running game the safe way - close first, hard kill only after the writes.
+    try {
+      require('electron').globalShortcut.register('Control+Alt+Q', () => {
+        try {
+          const sessions = require('./main/sessions');
+          const id = [...sessions.running.keys()][0];
+          if (id) {
+            try { applog.log('game.exit_key', { key: 'ctrlaltq', id }); } catch { /* log only */ }
+            require('./main/launcher').stop(id);
+          }
+        } catch { /* the app's own stop button still works */ }
+      });
+      app.on('will-quit', () => { try { require('electron').globalShortcut.unregisterAll(); } catch { /* ignore */ } });
+    } catch { /* no shortcut support: nothing else changes */ }
+  });
   app.on('window-all-closed', () => app.quit());
 }
