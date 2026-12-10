@@ -25,4 +25,5 @@ module.exports = [
   require('./update-check'), // update notifier (read-only check)
   require('./catalog'), // library catalog + user-supplied URL downloads into console folders
   require('./update-download'), // one-click update: user click, SHA-256 verified, confirmed install
+  require('./game-data'), // PS3: delete exactly one title's game data (never saves, never another title)
 ];
