@@ -40,6 +40,10 @@ function register() {
     applog.log('renderer.' + kind, { msg: String(d.msg || '').slice(0, 300), src: String(d.src || '').slice(0, 200) });
     return true;
   });
+  // Frame-rate sources on this machine (main/perf-source.js): which source can really report frames
+  // (MangoHud), and why the others cannot (nvidia-smi and radeontop have no frame counter). The UI
+  // shows this instead of a number nothing measured.
+  h('perf:sources', () => require('./perf-source').detect());
   // The sync scan() walks every ROM folder on the main process; on a real library it blocked
   // fav toggles, settings changes and the first paint for seconds (the "not smooth" report).
   // The hot paths now await the incremental async scan: warm mtime cache = no disk walk, and the

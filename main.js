@@ -115,6 +115,9 @@ else {
     // A pinned thread count below what the CPU has is replaced with the core's own Auto and logged with
     // the hardware reading that produced it; nothing else in the config is touched.
     try { require('./main/hw-audit').run(); } catch { /* never blocks startup */ }
+    // Which frame-rate source this machine has, logged once so a report of "no numbers" can be traced
+    // to the machine instead of the app. Nothing is measured here.
+    try { const ps = require('./main/perf-source').detect(); applog.log('perf.sources', { session: ps.session, usable: ps.usable }); } catch { /* log only */ }
     createWindow();
     // Leftover sweep (main/paths-cleanup.js): download work folders and helper scripts this app left in
     // the temp folder (24h old or more), a holding folder from an older build (7 days or more) and a lock
