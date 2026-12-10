@@ -32,6 +32,7 @@ if (typeof window !== 'undefined' && window.GH) (() => {
     upErrPerm: 'الويندوز أو برنامج الحماية منع الكتابة. جرّب تقفل برامج الحماية لحظة، أو شغّل التطبيق من فولدر مش جوه Program Files.',
     upErrBroken: 'ملف التحديث وصل ناقص أو بايظ. حمّل النسخة من الموقع بدل كده.',
     upErrSpawn: 'ما قدرناش نبدأ التثبيت. اقفل التطبيق وافتحه تاني وجرّب، أو حمّل النسخة من الموقع.',
+    upRolled: 'آخر تحديث ما اشتغلش: النسخة اللي شغالة دلوقتي هي القديمة. السبب في اللوج، وتقدر تحمّل النسخة الجديدة من الموقع.',
   });
   Object.assign(I18N.en, {
     upNew: 'A newer version of Zaman Games is out:',
@@ -56,6 +57,7 @@ if (typeof window !== 'undefined' && window.GH) (() => {
     upErrPerm: 'Windows or your antivirus blocked writing. Try running from a folder outside Program Files.',
     upErrBroken: 'The update file arrived incomplete or damaged. Download it from the site instead.',
     upErrSpawn: 'Could not start the install. Restart the app and try again, or download from the site.',
+    upRolled: 'The last update did not take: the version running now is the old one. The reason is in the log, and you can download the new build from the site.',
     upErrVerify: 'The update file arrived damaged and failed verification, so it was deleted. Get the release from the site instead.',
     upWinOnly: 'In-app install works on Windows only.',
   });
@@ -171,6 +173,15 @@ if (typeof window !== 'undefined' && window.GH) (() => {
 
   GH.onRender(paint);
   setTimeout(refresh, 8000); // after startup settles; offline fails silent
+
+  // Post-update verification (main/update-verify.js): say it once when the build that is running is not
+  // the one the last verified download was for. The log has the exact reason.
+  setTimeout(async () => {
+    try {
+      const v = await window.api.invoke('update:verify');
+      if (v && v.rolledBack) GH.toast(T('upRolled'));
+    } catch { /* nothing to say */ }
+  }, 9000);
 
   // QA hooks: paint the real banner from a fake check / progress result.
   GH.updateNotice = {

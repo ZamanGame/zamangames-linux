@@ -83,6 +83,9 @@ else {
       return;
     }
     applog.log('startup', { version: app.getVersion(), platform: process.platform, arch: process.arch });
+    // Post-update check (main/update-verify.js): the running build against the version the last verified
+    // download was for. A mismatch is logged with a plain reason and reported to the UI once.
+    try { require('./main/update-verify').onAppStart({ app, log: (ev, o) => applog.log(ev, o) }); } catch { /* never blocks startup */ }
     storage.load(); ctx.debounceSave = true; ipc.register(); createWindow();
     // Leftover sweep (main/paths-cleanup.js): download work folders and helper scripts this app left in
     // the temp folder (24h old or more), a holding folder from an older build (7 days or more) and a lock

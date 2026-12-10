@@ -98,6 +98,9 @@ exports.register = (ipcMain) => {
       return r;
     }
     Object.assign(status, { state: 'ready', pct: 100, version: r.version, setup: r.setup || null, portable: r.portable ? { appDir: r.appDir, exe: r.exe } : null });
+    // The download is verified: remember which version it is, so the next start can check whether that
+    // build is really the one running (main/update-verify.js). Best effort, never blocks the result.
+    try { require('../update-verify').recordTarget(app.getPath('userData'), r.version); } catch { /* none */ }
     send({ state: 'ready', pct: 100, version: r.version });
     return { ok: true, version: r.version };
   }
