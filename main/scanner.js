@@ -12,6 +12,7 @@ const ps3sfo = require('./ps3-sfo');
 const MAX_DEPTH = 6;
 const IMG_EXTS = ['jpg', 'jpeg', 'png', 'webp'];
 const ARTICLES = 'The|A|An|Der|Die|Das|Le|La|Les|El|Il|Los|Las';
+const DISC_EVIDENCE_SYSTEMS = new Set(['ps1', 'ps2', 'psp', 'ps3', 'saturn', 'dc', 'gamecube', 'wii']);
 
 // ---------- title cleaning ----------
 const REGION_RE = /\b(USA|Europe|Japan|World|Asia|Korea|Brazil|Australia|Germany|France|Spain|Italy|UK|En|Fr|De|Es|It|Ja|Pt)\b/i;
@@ -329,6 +330,7 @@ function* buildGamesGen(perSystem) {
         snap: snapOf(id),
         exe: m.exe || '', args: m.args || null, customCover: !!hasOwn, size,
         hleMode: typeof m.hleMode === 'boolean' ? m.hleMode : null,
+        discEvidence: DISC_EVIDENCE_SYSTEMS.has(sys.id) ? contentConsole(p) : null,
       });
     }
   }
@@ -346,6 +348,14 @@ async function buildGamesAsync(perSystem) {
   let r;
   while (!(r = it.next()).done) { await new Promise((r2) => setImmediate(r2)); }
   return r.value;
+}
+// The folder decides the system; this only records what the disc's own content says.
+function contentConsole(p) {
+  try {
+    if (/\.chd$/i.test(p)) return require('./disc-class').chdEvidence(p).console || null;
+    if (/\.iso$/i.test(p)) return require('./disc-class').isoEvidence(p) || null;
+  } catch { /* no evidence */ }
+  return null;
 }
 // Duplicates: same system and same cleaned title, or same system, same size and same base name ignoring tags.
 function findDuplicates(games) {
