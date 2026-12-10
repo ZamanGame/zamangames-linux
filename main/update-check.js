@@ -13,6 +13,33 @@ function pickRelease(j) {
   return j.find((r) => r && !r.draft && !r.prerelease && /^v\d/.test(r.tag_name || '')) || null;
 }
 const PAGE = 'https://github.com/' + REPO + '/releases/latest';
+// The Linux edition is published as prereleases with its own tag shape: v1.0.26-linux.4. The Windows
+// picker ignores those, so Linux needs its own: newest base version, then newest linux build number.
+const LINUX_TAG = /^v?(\d+)\.(\d+)\.(\d+)-linux\.(\d+)$/;
+function parseLinuxVer(v) {
+  const m = String(v || '').trim().match(LINUX_TAG);
+  return m ? { base: [+m[1], +m[2], +m[3]], linux: +m[4] } : null;
+}
+function cmpLinux(a, b) {
+  for (let i = 0; i < 3; i++) { if (a.base[i] !== b.base[i]) return a.base[i] - b.base[i]; }
+  return a.linux - b.linux;
+}
+function newerLinuxThan(latest, current) {
+  const a = parseLinuxVer(latest), b = parseLinuxVer(current);
+  if (!a || !b) return false;
+  return cmpLinux(a, b) > 0;
+}
+function pickLinuxRelease(j) {
+  if (!Array.isArray(j)) return null;
+  let best = null, bestV = null;
+  for (const r of j) {
+    if (!r || r.draft) continue;
+    const v = parseLinuxVer(r.tag_name);
+    if (!v) continue;
+    if (!bestV || cmpLinux(v, bestV) > 0) { best = r; bestV = v; }
+  }
+  return best;
+}
 const RECHECK_MS = 12 * 60 * 60 * 1000;
 
 // v1.3.10 > v1.3.2; a tag that is not semver never counts as newer.
@@ -40,11 +67,15 @@ function fetchLatest(o = {}) {
         res.on('data', (d) => { body += d; if (body.length > 4 * 1024 * 1024) { try { req.destroy(); } catch {} } });
         res.on('end', () => {
           try {
-            const j = pickRelease(JSON.parse(body));
+            const parsed = JSON.parse(body);
+            const product = o.product === 'linux' ? 'linux' : 'windows';
+            const j = product === 'linux' ? pickLinuxRelease(parsed) : pickRelease(parsed);
             if (!j) return done({ ok: false, error: 'no_release' });
-            const zipRe = o.edition === 'full' ? /^ZamanGames-Full-v[\d.]+\.zip$/ : /^ZamanGames-Windows-v[\d.]+\.zip$/;
-            const zip = (Array.isArray(j.assets) ? j.assets : []).find((a) => a && zipRe.test(a.name || ''));
-            done({ ok: true, tag: typeof j.tag_name === 'string' ? j.tag_name : '', zipSize: zip && typeof zip.size === 'number' ? zip.size : 0 });
+            const assetRe = product === 'linux'
+              ? /^ZamanGames-Linux-.*\.AppImage$/
+              : (o.edition === 'full' ? /^ZamanGames-Full-v[\d.]+\.zip$/ : /^ZamanGames-Windows-v[\d.]+\.zip$/);
+            const asset = (Array.isArray(j.assets) ? j.assets : []).find((a) => a && assetRe.test(a.name || ''));
+            done({ ok: true, tag: typeof j.tag_name === 'string' ? j.tag_name : '', zipSize: asset && typeof asset.size === 'number' ? asset.size : 0 });
           } catch { done({ ok: false, error: 'bad_json' }); }
         });
       });
@@ -59,12 +90,13 @@ async function check(current, o = {}) {
   const now = Date.now();
   if (!o.force && cache.result && now - cache.at < RECHECK_MS) return cache.result;
   const r = await fetchLatest(o);
+  const newer = o.product === 'linux' ? newerLinuxThan : newerThan;
   const result = !r.ok
     ? { ok: false, error: r.error }
-    : { ok: true, update: newerThan(r.tag, current), latest: String(r.tag || '').replace(/^v/i, ''), zipSize: r.zipSize || 0, checkedAt: new Date(now).toISOString() };
+    : { ok: true, update: newer(r.tag, current), latest: String(r.tag || '').replace(/^v/i, ''), zipSize: r.zipSize || 0, checkedAt: new Date(now).toISOString() };
   cache = { at: now, result };
   return result;
 }
 const _reset = () => { cache = { at: 0, result: null }; };
 
-module.exports = { pickRelease, check, newerThan, parseVer, PAGE, REPO, RECHECK_MS, _reset };
+module.exports = { pickRelease, pickLinuxRelease, check, newerThan, newerLinuxThan, parseVer, parseLinuxVer, PAGE, REPO, RECHECK_MS, _reset };

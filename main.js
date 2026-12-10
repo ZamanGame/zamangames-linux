@@ -28,6 +28,10 @@ const ipc = require('./main/ipc');
 const applog = require('./main/applog');
 const { parsePlayArg } = require('./main/lib/play-arg');
 let pendingPlay = parsePlayArg(process.argv);
+// --check-updates is the background run started by the systemd user timer (main/update-task.js):
+// one API call, no window, then it quits. It does not take the single-instance lock, so the app it
+// opens when there is something new is a normal first instance and not a second-instance ping.
+const CHECK_ONLY = process.argv.includes('--check-updates');
 const playNow = (id) => { try { require('./main/launcher').launch(id); } catch { /* game missing: the app just opens */ } };
 
 function createWindow() {
@@ -63,11 +67,21 @@ const safeLog = (kind, e) => { try { applog.logErr(kind, e); } catch { /* the lo
 process.on('uncaughtException', (e) => safeLog('uncaughtException', e));
 process.on('unhandledRejection', (e) => safeLog('unhandledRejection', e));
 for (const s of [process.stdout, process.stderr]) { try { s && s.on && s.on('error', (e) => safeLog('stdio', e)); } catch { /* none */ } }
-if (!app.requestSingleInstanceLock()) app.quit();
+if (!CHECK_ONLY && !app.requestSingleInstanceLock()) app.quit();
 else {
   app.on('second-instance', (_e, argv) => { const pid = parsePlayArg(argv); if (pid) playNow(pid); const w = ctx.win; if (w) { if (w.isMinimized()) w.restore(); w.focus(); } });
   app.whenReady().then(() => {
     applog.init(path.join(app.getPath('userData'), 'logs'));
+    if (CHECK_ONLY) {
+      // Background run: no window, no storage load, nothing downloaded. Quit whatever the answer is.
+      const done = () => { try { app.quit(); } catch { /* already gone */ } };
+      try {
+        require('./main/update-notify').run({ app, log: (ev, o) => applog.log(ev, o) })
+          .then((r) => { applog.log('bg-check.done', r || {}); done(); })
+          .catch((e) => { applog.log('bg-check.failed', { why: String((e && e.message) || e).slice(0, 120) }); done(); });
+      } catch (e) { applog.log('bg-check.failed', { why: String((e && e.message) || e).slice(0, 120) }); done(); }
+      return;
+    }
     applog.log('startup', { version: app.getVersion(), platform: process.platform, arch: process.arch });
     storage.load(); ctx.debounceSave = true; ipc.register(); createWindow();
     // Leftover sweep (main/paths-cleanup.js): download work folders and helper scripts this app left in
@@ -75,6 +89,9 @@ else {
     // whose process is gone are deleted. The kv .bak and anything that is not one of those patterns stay.
     // Every deletion is one line in the log; a failure is logged as kept. One pass, never throws.
     setTimeout(() => { try { require('./main/paths-cleanup').sweep(); } catch { /* none */ } }, 8000);
+    // Background update check (main/update-task.js): a systemd user timer, or an autostart entry when the
+    // session has no systemd. Idempotent, best effort, and the log says which mode is in place.
+    setTimeout(() => { try { require('./main/update-task').ensure({ log: (ev, o) => applog.log(ev, o) }); } catch { /* none */ } }, 12000);
     // Cover front-crop for covers downloaded before this version: one lazy pass after
     // startup settles. Best effort; originals are never modified.
     setTimeout(() => {
