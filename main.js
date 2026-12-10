@@ -70,6 +70,10 @@ else {
     applog.init(path.join(app.getPath('userData'), 'logs'));
     applog.log('startup', { version: app.getVersion(), platform: process.platform, arch: process.arch });
     storage.load(); ctx.debounceSave = true; ipc.register(); createWindow();
+    // Leftover sweep (main/paths-cleanup.js): download work folders this app left in the temp folder,
+    // an old holding folder, a lock whose process is gone. Nothing is deleted; everything moved is
+    // named in the log. One pass, after startup settles, and it never throws.
+    setTimeout(() => { try { require('./main/paths-cleanup').sweep(); } catch { /* none */ } }, 8000);
     // Cover front-crop for covers downloaded before this version: one lazy pass after
     // startup settles. Best effort; originals are never modified.
     setTimeout(() => {

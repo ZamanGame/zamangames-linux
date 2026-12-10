@@ -7,6 +7,7 @@ const os = require('os');
 const path = require('path');
 const cp = require('child_process');
 const ud = require('../update-download');
+const lock = require('../lib/update-lock');
 
 const status = { state: 'idle', pct: 0, error: null, version: null, setup: null, portable: null };
 let controller = null;
@@ -61,6 +62,23 @@ exports.register = (ipcMain) => {
 
   ipcMain.handle('update:dl:start', async (e) => {
     if (status.state === 'downloading' || status.state === 'verifying') return { ok: false, error: 'busy' };
+    // U-05: one update at a time across windows and processes too, not only in this one. The lock
+    // file holds our pid; a lock whose process is gone is stale and taken over.
+    let lockDir = null;
+    try { lockDir = app.getPath('userData'); } catch { lockDir = null; }
+    if (lockDir) {
+      const got = lock.acquire(lockDir);
+      if (!got.ok) return { ok: false, error: got.reason === 'busy' ? 'busy' : 'lock_failed' };
+    }
+    try {
+      return await startDownload(e);
+    } finally {
+      if (lockDir) { try { lock.release(lockDir); } catch { /* best effort */ } }
+    }
+  });
+
+  // The download itself, kept separate so the lock above is released on every path out.
+  async function startDownload(e) {
     cleanup();
     workDir = fs.mkdtempSync(path.join(os.tmpdir(), 'zg-update-'));
     controller = new AbortController();
@@ -82,7 +100,7 @@ exports.register = (ipcMain) => {
     Object.assign(status, { state: 'ready', pct: 100, version: r.version, setup: r.setup || null, portable: r.portable ? { appDir: r.appDir, exe: r.exe } : null });
     send({ state: 'ready', pct: 100, version: r.version });
     return { ok: true, version: r.version };
-  });
+  }
 
   ipcMain.handle('update:dl:install', () => {
     if (status.state !== 'ready' || process.platform !== 'win32') {
