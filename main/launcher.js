@@ -257,6 +257,15 @@ function launch(id, launchOpts = {}) {
     return { ok: false, error: 'spawn_failed', detail: String(e) };
   }
   rec.pid = child.pid; rec.child = child;
+  // Bring the emulator's own window to the front (main/x11-window.js). Best effort and never awaited:
+  // on X11 with xdotool or wmctrl the window is raised; on Wayland, or with neither tool installed,
+  // the reason is logged once and the launch carries on exactly as before. Nothing is claimed that
+  // did not happen.
+  try {
+    require('./x11-window').focusWindow(child.pid).then((r) => {
+      try { require('./applog').log('emu.focus', { id, ok: !!r.ok, tool: r.tool || '', why: r.why || '', attempts: r.attempts }); } catch { /* log only */ }
+    }).catch(() => { /* never blocks a launch */ });
+  } catch { /* best effort */ }
   // Give the running game CPU priority over background apps. Best effort on Windows: the
   // child is a same-user process, so PriorityClass High needs no admin, and any failure is
   // ignored. The shell itself stays at normal priority; it already freezes its renderer

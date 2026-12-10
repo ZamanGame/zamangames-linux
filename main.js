@@ -118,6 +118,18 @@ else {
     // Which frame-rate source this machine has, logged once so a report of "no numbers" can be traced
     // to the machine instead of the app. Nothing is measured here.
     try { const ps = require('./main/perf-source').detect(); applog.log('perf.sources', { session: ps.session, usable: ps.usable }); } catch { /* log only */ }
+    // Leftovers from a run that ended badly (main/stale-emu.js): a process still running OUR emulator
+    // binary, with no live session behind it, gets SIGTERM before it can fight the next launch for the
+    // port or the save files. The user's own RetroArch (same name, other path) is never touched.
+    try {
+      const emu = require('./main/emulators');
+      const exe = emu.emulatorPath('retroarch');
+      const sessions = require('./main/sessions');
+      if (exe) {
+        const r = require('./main/stale-emu').killStray({ exePath: exe, running: [...sessions.running.keys()].map((k) => (sessions.running.get(k) || {}).pid).filter(Boolean) });
+        if (r.found.length) applog.log('emu.stray', { found: r.found, killed: r.killed });
+      }
+    } catch { /* never blocks startup */ }
     createWindow();
     // Leftover sweep (main/paths-cleanup.js): download work folders and helper scripts this app left in
     // the temp folder (24h old or more), a holding folder from an older build (7 days or more) and a lock
