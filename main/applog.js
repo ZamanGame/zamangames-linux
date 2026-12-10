@@ -115,4 +115,4 @@ function bundleText(info) {
   return head + '\n' + readAll().split('\n').filter(Boolean).join('\n') + '\n';
 }
 
-module.exports = { init, log, logErr, file: () => file, dir: () => dirPath, tail, sizeBytes, clearOld, bundleText, stamp, TOTAL_MAX };
+module.exports = { init, log, logErr, file: () => file, dir: () => dirPath, readAll, tail, sizeBytes, clearOld, bundleText, stamp, TOTAL_MAX };

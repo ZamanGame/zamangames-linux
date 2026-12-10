@@ -19,6 +19,13 @@ exports.register = (ipcMain) => {
   h('status', () => ({ ok: true, size: mb(applog.sizeBytes()), maxMb: mb(applog.TOTAL_MAX), }));
   h('open', async () => { const d = applog.dir(); if (!d) return { ok: false, error: 'no_log' }; await shell.openPath(d); return { ok: true }; });
   h('tail', () => ({ ok: true, text: applog.tail(200) }));
+  // The readable view: one entry per real event, repeats grouped, plain Arabic. The raw file and the
+  // export stay exactly as they were; this is only what the screen shows.
+  h('view', () => {
+    const st = (() => { try { return require('../ctx').store.settings || {}; } catch { return {}; } })();
+    const d = require('../lib/log-digest').digest(applog.readAll(), { lang: st.lang === 'en' ? 'en' : 'ar', limit: 120 });
+    return { ok: true, ...d };
+  });
   h('export', () => {
     const d = applog.dir(); if (!d) return { ok: false, error: 'no_log' };
     const f = path.join(d, 'zamangames-log-to-send.txt');

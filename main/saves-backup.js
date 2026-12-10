@@ -328,14 +328,22 @@ function status(cfg, emulatorPathFn, o = {}) {
 
 // Automatic runs: only when enabled, and at most one per minGapMs.
 let lastAuto = 0;
-function autoRun(cfg, emulatorPathFn, o = {}) {
+// The cheap half of autoRun: decide whether a backup is due and claim the slot. No file work, so a
+// caller that copies on a worker thread (main/lib/saves-backup-async.js) never touches the UI thread.
+function autoDue(cfg, o = {}) {
   const c = normalizeConfig(cfg);
-  if (!c.enabled) return { ok: true, skipped: 'disabled' };
+  if (!c.enabled) return { due: false, skipped: 'disabled' };
   const gap = o.minGapMs == null ? 10 * 60 * 1000 : o.minGapMs;
   const t = Date.now();
-  if (t - lastAuto < gap) return { ok: true, skipped: 'too_soon' };
+  if (t - lastAuto < gap) return { due: false, skipped: 'too_soon' };
   lastAuto = t;
-  return backup({ ...o, root: c.dir || defaultRoot(o), keep: c.keep, kind: 'auto', emulatorPath: emulatorPathFn });
+  return { due: true, root: c.dir || undefined, keep: c.keep };
+}
+
+function autoRun(cfg, emulatorPathFn, o = {}) {
+  const d = autoDue(cfg, o);
+  if (!d.due) return { ok: true, skipped: d.skipped };
+  return backup({ ...o, root: d.root || defaultRoot(o), keep: d.keep, kind: 'auto', emulatorPath: emulatorPathFn });
 }
 const _resetAuto = () => { lastAuto = 0; };
 
@@ -357,4 +365,4 @@ function weeklyRun(cfg, emulatorPathFn, o = {}) {
   return backup({ ...o, root: c.dir || defaultRoot(o), keep: c.keep, kind: 'weekly', emulatorPath: emulatorPathFn });
 }
 
-module.exports = { removeSnapshots, locations, retroarchDirs, EMU_IDS, backup, restore, listSnapshots, rotate, status, autoRun, weeklyDue, weeklyRun, normalizeConfig, defaultRoot, fingerprint, collect, clampKeep, DEFAULTS, WEEK_MS, _resetAuto };
+module.exports = { removeSnapshots, locations, retroarchDirs, EMU_IDS, backup, restore, listSnapshots, rotate, status, autoDue, autoRun, weeklyDue, weeklyRun, normalizeConfig, defaultRoot, fingerprint, collect, clampKeep, DEFAULTS, WEEK_MS, _resetAuto };

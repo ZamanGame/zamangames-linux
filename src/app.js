@@ -42,7 +42,7 @@
     b.onclick = async () => { el.classList.add('hidden'); clearTimeout(toast.t); try { await fn(); } catch { /* none */ } };
     el.appendChild(b); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.add('hidden'), 8000);
   }
-  const fileUrl = (p) => 'file:///' + p.replace(/\\/g, '/').split('/').map((x, i) => i === 0 && /^[A-Za-z]:$/.test(x) ? x : encodeURIComponent(x)).join('/').replace(/^\/+/, '');
+  const fileUrl = (p) => 'file:///' + p.replace(/\\/g, '/').split('/').map((x, i) => i === 0 && /^[A-Za-z]:$/.test(x) ? x : encodeURIComponent(x).replace(/['()]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase())).join('/').replace(/^\/+/, '');
 
   function applyLang() {
     const l = S.settings.lang;

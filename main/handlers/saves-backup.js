@@ -2,6 +2,7 @@
 // Config lives in its own file (saves-backup.json in userData) so it never collides with settings.
 // Auto backup: once ~30 s after start, and whenever another module calls onSessionEnd() (a game closed).
 const sb = require('../saves-backup');
+const sbAsync = require('../lib/saves-backup-async');
 const kv = require('../kv');
 const emu = require('../emulators');
 const sessions = (() => { try { return require('../sessions'); } catch { return null; } })();
@@ -12,22 +13,37 @@ const epath = (id) => emu.emulatorPath(id);
 const gamesList = () => { try { return require("../ctx").games || []; } catch { return []; } };
 const runningIds = () => { try { return sessions && sessions.running ? [...sessions.running.keys()] : []; } catch { return []; } };
 
+// The copy runs on a worker thread (main/lib/saves-backup-async.js). It used to run right here, on
+// the UI process, inside the game-exit handler and before the window was told the game had ended:
+// with a real RetroArch states folder that froze the whole app ("not responding") until it finished.
+function runBackup({ kind, root, keep, tag, force }) {
+  const t0 = Date.now();
+  return sbAsync.backupAsync({ root, keep, kind, force: !!force, emulatorPath: epath, games: gamesList() })
+    .then((r) => {
+      try { require('../applog').log(tag, { ok: r.ok !== false, files: r.files, bytes: r.bytes, ms: Date.now() - t0, skipped: r.skipped, error: r.error }); } catch { /* logging never breaks */ }
+      return r;
+    })
+    .catch((e) => { try { require('../applog').log(tag, { ok: false, error: String((e && e.message) || e) }); } catch { /* logging never breaks */ } return { ok: false, error: 'failed' }; });
+}
+
+// A game closed. Returns at once; the backup finishes in the background.
 function onSessionEnd() {
   try {
-    const r = sb.autoRun(cfg(), epath, { minGapMs: 2 * 60 * 1000, games: gamesList() });
-    try { if (r && !r.skipped) require('../applog').log('backup.auto', { ok: r.ok !== false, files: r.files, error: r.error }); } catch { /* logging never breaks */ }
-    return r;
+    const d = sb.autoDue(cfg(), { minGapMs: 2 * 60 * 1000 });
+    if (!d.due) return { ok: true, skipped: d.skipped };
+    runBackup({ kind: 'auto', root: d.root, keep: d.keep, tag: 'backup.auto' });
+    return { ok: true, started: true };
   } catch { return { ok: false, error: 'failed' }; }
 }
 
 exports.onSessionEnd = onSessionEnd;
+exports.runBackup = runBackup;
 exports.register = (ipcMain) => {
   const h = (ch, fn) => ipcMain.handle('savesBackup:' + ch, async (_e, a) => { try { return await fn(a && typeof a === 'object' ? a : {}); } catch { return { ok: false, error: 'failed' }; } });
   h('status', () => sb.status(cfg(), epath));
-  h('run', () => {
+  h('run', async () => {
     const c = cfg();
-    const r = sb.backup({ root: c.dir || undefined, keep: c.keep, kind: 'manual', emulatorPath: epath, force: true, games: gamesList() });
-    try { require('../applog').log('backup.manual', { ok: r.ok !== false, files: r.files, skipped: r.skipped, error: r.error }); } catch { /* logging never breaks */ }
+    const r = await runBackup({ kind: 'manual', root: c.dir || undefined, keep: c.keep, tag: 'backup.manual', force: true });
     return { ...r, status: sb.status(c, epath) };
   });
   h('restore', (a) => {
@@ -60,7 +76,14 @@ exports.register = (ipcMain) => {
     const err = await shell.openPath(root);
     return err ? { ok: false, error: 'open_failed' } : { ok: true };
   });
-  const weeklyTick = () => { try { return sb.weeklyRun(cfg(), epath, { games: gamesList() }); } catch { return { ok: false, error: 'failed' }; } };
+  const weeklyTick = () => {
+    try {
+      const c = cfg();
+      if (!sb.weeklyDue(c)) return { ok: true, skipped: 'not_due' };
+      runBackup({ kind: 'weekly', root: c.dir || undefined, keep: c.keep, tag: 'backup.weekly' });
+      return { ok: true, started: true };
+    } catch { return { ok: false, error: 'failed' }; }
+  };
   const t = setTimeout(() => { onSessionEnd(); weeklyTick(); }, 30000); if (t.unref) t.unref();
   const iv = setInterval(weeklyTick, 6 * 60 * 60 * 1000); if (iv.unref) iv.unref();
 };
