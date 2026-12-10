@@ -25,7 +25,7 @@ const I18N = {
     
     gfxTv: 'نوع الشاشة', gfxTvHint: 'اضبط الصورة على تليفزيون عريض أو 4K. الإعداد ده بيكتب مفاتيح العرض في ملفات المشغّلات، وملء الشاشة بيتبع إعداد «ملء الشاشة» في الإعدادات.',
     gfxModeDefault: 'زي ما المشغّل بيختار', gfxModeWide: 'تليفزيون عريض / 4K (16:9)', gfxModePixel: 'بكسل كامل (أدق صورة)', gfxModeStretch: 'مدّ الصورة لملء الشاشة',
-    sys: { ds: 'نينتندو دي إس', '3ds': 'نينتندو 3DS', dc: 'دريم كاست', n64: 'نينتندو 64', xbox360: 'إكس بوكس 360', gba: 'جيم بوي أدفانس', gb: 'جيم بوي', gbc: 'جيم بوي كالر', mastersystem: 'ماستر سيستم', snes: 'سوبر نينتندو', nes: 'نينتندو NES', atari: 'أتاري 2600', genesis: 'سيجا جينيسيس', ps1: 'بلايستيشن 1', ps2: 'بلايستيشن 2', ps3: 'بلايستيشن 3', psp: 'PSP', switch: 'نينتندو سويتش' },
+    sys: { ds: 'نينتندو دي إس', '3ds': 'نينتندو 3DS', dc: 'دريم كاست', n64: 'نينتندو 64', xbox360: 'إكس بوكس 360', gamecube: 'نينتندو جيم كيوب', wii: 'نينتندو وي', saturn: 'سيجا ساترن', gba: 'جيم بوي أدفانس', gb: 'جيم بوي', gbc: 'جيم بوي كالر', mastersystem: 'ماستر سيستم', snes: 'سوبر نينتندو', nes: 'نينتندو NES', atari: 'أتاري 2600', genesis: 'سيجا جينيسيس', ps1: 'بلايستيشن 1', ps2: 'بلايستيشن 2', ps3: 'بلايستيشن 3', psp: 'PSP', switch: 'نينتندو سويتش' },
   },
   en: {
     advOpts: 'Advanced options',
@@ -53,6 +53,6 @@ const I18N = {
     nGames: n => `${n} games`, pad: 'Keyboard and gamepad: arrows to move, Enter or A to play, Esc or B to go back.',
     statsGames: 'Games', statsTime: 'Total play time', statsSystems: 'Active systems', continueEmpty: 'Play a game and it shows up here.',
     favEmpty: 'Tap the star to add a game to favorites.', version: 'Version',
-    sys: { ds: 'Nintendo DS', '3ds': 'Nintendo 3DS', dc: 'Dreamcast', n64: 'Nintendo 64', xbox360: 'Xbox 360', gba: 'Game Boy Advance', gb: 'Game Boy', gbc: 'Game Boy Color', mastersystem: 'Master System', snes: 'Super Nintendo', nes: 'NES', atari: 'Atari 2600', genesis: 'Sega Genesis', ps1: 'PlayStation 1', ps2: 'PlayStation 2', ps3: 'PlayStation 3', psp: 'PSP', switch: 'Nintendo Switch' },
+    sys: { ds: 'Nintendo DS', '3ds': 'Nintendo 3DS', dc: 'Dreamcast', n64: 'Nintendo 64', xbox360: 'Xbox 360', gamecube: 'GameCube', wii: 'Wii', saturn: 'Sega Saturn', gba: 'Game Boy Advance', gb: 'Game Boy', gbc: 'Game Boy Color', mastersystem: 'Master System', snes: 'Super Nintendo', nes: 'NES', atari: 'Atari 2600', genesis: 'Sega Genesis', ps1: 'PlayStation 1', ps2: 'PlayStation 2', ps3: 'PlayStation 3', psp: 'PSP', switch: 'Nintendo Switch' },
   },
 };

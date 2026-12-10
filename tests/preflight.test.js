@@ -162,7 +162,7 @@ test('several problems are reported together, in a stable order', () => {
 
 test('unknown system reports unknown_system and nothing else', () => {
   fresh();
-  const problems = preflight('saturn', { path: '/x' }, noWin()); // saturn: never in the catalog, a stable unknown id
+  const problems = preflight('virtualboy', { path: '/x' }, noWin()); // virtualboy: never in the catalog, a stable unknown id
   assert.deepStrictEqual(codes(problems), ['unknown_system']);
   assert.deepStrictEqual(codes(preflight(null, {}, noWin())), ['unknown_system']);
 });

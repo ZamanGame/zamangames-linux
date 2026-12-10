@@ -4,7 +4,7 @@ if (typeof window !== 'undefined' && window.GH) (() => {
   const GH = window.GH;
   Object.assign(I18N.ar, { sgTitle: 'الأنظمة', sgGames: (n) => n === 0 ? 'مفيش ألعاب' : n === 1 ? 'لعبة واحدة' : n === 2 ? 'لعبتين' : n <= 10 ? `${n.toLocaleString('ar-EG-u-nu-latn')} ألعاب` : `${n.toLocaleString('ar-EG-u-nu-latn')} لعبة`, sgExp: 'تجريبي', psSystems: 'الأنظمة' });
   Object.assign(I18N.en, { sgTitle: 'Systems', sgGames: (n) => `${n} game${n === 1 ? '' : 's'}`, sgExp: 'Experimental', psSystems: 'Systems' });
-  const EXPERIMENTAL = new Set(['n64', '3ds', 'xbox360', 'switch', 'dc']);
+  const EXPERIMENTAL = new Set(['n64', '3ds', 'xbox360', 'switch', 'dc', 'gamecube', 'wii', 'saturn']);
   const t = (k) => GH.t(k) || k;
   let cards = [], cur = 0;
   const counts = () => { const c = {}; (GH.state.games || []).filter((g) => !g.hidden).forEach((g) => { c[g.system] = (c[g.system] || 0) + 1; }); return c; };

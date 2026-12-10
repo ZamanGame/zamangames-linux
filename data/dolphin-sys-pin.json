@@ -1,0 +1,9 @@
+{
+  "name": "dolphin-sys",
+  "version": 1,
+  "note": "Dolphin's open-source Sys data for the GameCube/Wii libretro core (shaders, fonts, game DB). GPL data, NOT a BIOS, firmware, key or ROM. Downloaded on first use of a GameCube or Wii game and verified against this sha256; never bundled in the package.",
+  "url": "https://github.com/ZamanGame/zamangames-releases/releases/download/v1.0.26-linux.7/dolphin-sys-1.zip",
+  "bytes": 3244112,
+  "sha256": "43c470ef4a7fae1c830978477e16c22083025dbb83cbea5e21427af4457e8696",
+  "files": 2653
+}

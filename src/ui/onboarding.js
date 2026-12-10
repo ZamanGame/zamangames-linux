@@ -94,7 +94,7 @@
   };
 
   // Same experimental set as the systems page (n64, 3ds, xbox360, switch, dc).
-  const EXP_DEV = new Set(['n64', '3ds', 'xbox360', 'switch', 'dc']);
+  const EXP_DEV = new Set(['n64', '3ds', 'xbox360', 'switch', 'dc', 'gamecube', 'wii', 'saturn']);
   function body() {
     const id = stepIds()[step], S = GH.state;
     if (id === 'lang') return `<p style="margin:0 0 0.25rem;text-align:center;color:var(--accent2);font-weight:700">${esc(BRAND_TITLE)}</p><div style="display:flex;justify-content:center;align-items:center;margin:0 0 0.75rem;font-weight:700" dir="rtl">${esc(BRAND_NAMES)}</div><p style="margin:-0.5rem 0 0.75rem;text-align:center;color:var(--muted);font-size:0.75rem">© سنا للبرمجيات</p><h3>${esc(t('f3wLangH'))}</h3><p>${esc(t('f3wLangP'))}</p>

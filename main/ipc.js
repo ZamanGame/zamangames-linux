@@ -92,6 +92,20 @@ function register() {
   // buildbot, SHA-256-checked - with live progress events for the UI, then retry the launch once.
   // Light cores still restore instantly from the shipped zips inside launcher.launch itself.
   h('launch', async (id, opts) => {
+    // GameCube/Wii need Dolphin's open-source Sys data (shaders, fonts, game DB; GPL, not a BIOS) in
+    // RetroArch's system dir. It is downloaded on first use and checksum-verified (main/lib/dolphin-sys.js);
+    // a failure is reported with a reason instead of starting a core that cannot work.
+    try {
+      const g = ctx.games.find((x) => x.id === id);
+      if (g && (g.system === 'gamecube' || g.system === 'wii')) {
+        const raExe = emu.emulatorPath('retroarch');
+        if (raExe) {
+          const sendD = (st) => { try { if (ctx.win && !ctx.win.isDestroyed()) ctx.win.webContents.send('dolphin-data', st); } catch { /* progress is best effort */ } };
+          const dr = await require('./lib/dolphin-sys').ensure(raExe, { onProgress: sendD, log: (ev, o) => applog.log(ev, o) });
+          if (!dr.ok) return { ok: false, error: 'dolphin_data_failed', why: dr.error || '' };
+        }
+      }
+    } catch (e) { applog.log('dolphin.data', { step: 'failed', error: String((e && e.message) || e).slice(0, 120) }); }
     let r = launcher.launch(id, opts);
     if (!r.ok && r.error === 'core_missing' && r.core) {
       const cr = require('./handlers/core-restore');

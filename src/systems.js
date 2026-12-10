@@ -72,6 +72,17 @@ const SYSTEMS = [
   // documented fallback code path). The core has no dotted-filename quirk (that was standalone Xenia's).
   { id: 'xbox360', biosClass: 'none', emulator: 'retroarch', core: 'xenia_edge_libretro.dll', exts: ['iso', 'xex', 'zar'], optional: true,
     color: '#107c10', args: ['-L', '{core}', '{rom}', '{fullscreen}'], fullscreenArg: ['-f'] },
+  // GameCube + Wii run the Dolphin libretro core (the .so build is pinned in data/core-pins-linux.json).
+  // No BIOS: the core needs Dolphin's open-source Sys data folder (shaders, fonts, game DB, GPL data,
+  // NOT a BIOS). It is downloaded on first use and checksum-verified, never bundled in the package.
+  { id: 'gamecube', biosClass: 'none', emulator: 'retroarch', core: 'dolphin_libretro.dll', exts: ['gcm', 'iso', 'gcz', 'ciso', 'rvz', 'dol', 'elf'], optional: true,
+    color: '#6d5bd0', args: ['-L', '{core}', '{rom}', '{fullscreen}'], fullscreenArg: ['-f'] },
+  { id: 'wii', biosClass: 'none', emulator: 'retroarch', core: 'dolphin_libretro.dll', exts: ['iso', 'wbfs', 'rvz', 'gcz', 'ciso', 'wad', 'dol'], optional: true,
+    color: '#38bdf8', args: ['-L', '{core}', '{rom}', '{fullscreen}'], fullscreenArg: ['-f'] },
+  // Sega Saturn runs the Yabause core with its built-in HLE BIOS forced on, so no saturn_bios.bin is needed
+  // (same choice as the Windows edition; upstream warns HLE can fail on some commercial games).
+  { id: 'saturn', biosClass: 'none', emulator: 'retroarch', core: 'yabause_libretro.dll', exts: ['cue', 'chd', 'iso', 'ccd', 'mds', 'bin'], optional: true,
+    color: '#0ea5e9', args: ['-L', '{core}', '{rom}', '{fullscreen}'], fullscreenArg: ['-f'] },
 ];
 const EMULATORS = [
   { id: 'retroarch', name: 'RetroArch', candidates: ['RetroArch-Win64\\retroarch.exe', 'RetroArch\\retroarch.exe', 'Emulators\\RetroArch\\retroarch.exe', 'Emulators/RetroArch/retroarch', 'RetroArch/retroarch', 'Emulators/RetroArch/AppRun', 'RetroArch/AppRun'] },

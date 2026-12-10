@@ -128,6 +128,18 @@
     "vb": "0 0 48 48",
     "body": "<circle cx=\"24\" cy=\"24\" r=\"18\"/><path d=\"M15.5 15.5l17 17M32.5 15.5l-17 17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".45\"/>"
   },
+  "sys:gamecube": {
+    "vb": "0 0 48 48",
+    "body": "<path d=\"M24 6 41 15.5v17L24 42 7 32.5v-17Z\"/><path d=\"M24 24 7 15.5M24 24l17-8.5M24 24v18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" opacity=\".45\"/>"
+  },
+  "sys:wii": {
+    "vb": "0 0 48 48",
+    "body": "<rect x=\"15\" y=\"4\" width=\"18\" height=\"40\" rx=\"5\"/><circle cx=\"24\" cy=\"15\" r=\"3.5\" opacity=\".45\"/><rect x=\"19\" y=\"24\" width=\"10\" height=\"3\" rx=\"1.2\" opacity=\".45\"/>"
+  },
+  "sys:saturn": {
+    "vb": "0 0 48 48",
+    "body": "<circle cx=\"24\" cy=\"24\" r=\"11\"/><ellipse cx=\"24\" cy=\"24\" rx=\"21\" ry=\"6.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" opacity=\".45\" transform=\"rotate(-20 24 24)\"/>"
+  },
   "sys:switch": {
     "vb": "0 0 48 48",
     "body": "<rect x=\"6\" y=\"10\" width=\"7.5\" height=\"28\" rx=\"3.75\"/><rect x=\"34.5\" y=\"10\" width=\"7.5\" height=\"28\" rx=\"3.75\"/><rect x=\"16\" y=\"12\" width=\"16\" height=\"24\" rx=\"2\"/><rect x=\"18.5\" y=\"14.5\" width=\"11\" height=\"19\" rx=\"1\" opacity=\".35\"/><circle cx=\"9.75\" cy=\"17\" r=\"2\" opacity=\".45\"/><circle cx=\"38.25\" cy=\"31\" r=\"2\" opacity=\".45\"/>"

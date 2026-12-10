@@ -19,7 +19,8 @@ const BUILDBOT = 'https://buildbot.libretro.com/nightly/linux/x86_64/latest/';
 // The cores the app launches, by the name used in src/systems.js (Windows keeps the .dll names;
 // platform.coreFile maps them to these .so builds).
 const CORES = ['stella', 'genesis_plus_gx', 'mednafen_psx_hw', 'pcsx_rearmed', 'pcsx2', 'rpcs3',
-  'ppsspp', 'mgba', 'snes9x', 'fceumm', 'melonds', 'azahar', 'flycast', 'mupen64plus_next', 'xenia_edge'];
+  'ppsspp', 'mgba', 'snes9x', 'fceumm', 'melonds', 'azahar', 'flycast', 'mupen64plus_next', 'xenia_edge',
+  'dolphin', 'yabause'];
 
 const sha256 = (f) => createHash('sha256').update(fs.readFileSync(f)).digest('hex');
 

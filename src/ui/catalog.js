@@ -49,8 +49,8 @@
   const jobsHtml = () => (jobs.size ? [...jobs.values()].reverse().map(jobHtml).join('') : `<div class="cat-msg">${esc(t('catNone'))}</div>`);
 
   const mine = (id) => (GH.state.games || []).filter((g) => !g.hidden && g.system === id);
-  const ORDER = ['ps1', 'ps2', 'psp', 'ps3', 'nes', 'snes', 'n64', 'gb', 'gbc', 'gba', 'ds', '3ds', 'switch', 'mastersystem', 'genesis', 'dc', 'xbox360', 'atari'];
-  const EN = { ps1: 'PlayStation 1', ps2: 'PlayStation 2', ps3: 'PlayStation 3', psp: 'PSP', nes: 'NES', snes: 'Super Nintendo', n64: 'Nintendo 64', gb: 'Game Boy', gbc: 'Game Boy Color', gba: 'Game Boy Advance', ds: 'Nintendo DS', '3ds': 'Nintendo 3DS', switch: 'Nintendo Switch', mastersystem: 'Master System', genesis: 'Sega Genesis', dc: 'Dreamcast', xbox360: 'Xbox 360', atari: 'Atari 2600' };
+  const ORDER = ['ps1', 'ps2', 'psp', 'ps3', 'xbox360', 'nes', 'snes', 'n64', 'gamecube', 'wii', 'gb', 'gbc', 'gba', 'ds', '3ds', 'switch', 'mastersystem', 'genesis', 'saturn', 'dc', 'atari'];
+  const EN = { ps1: 'PlayStation 1', ps2: 'PlayStation 2', ps3: 'PlayStation 3', psp: 'PSP', nes: 'NES', snes: 'Super Nintendo', n64: 'Nintendo 64', gb: 'Game Boy', gbc: 'Game Boy Color', gba: 'Game Boy Advance', ds: 'Nintendo DS', '3ds': 'Nintendo 3DS', switch: 'Nintendo Switch', mastersystem: 'Master System', genesis: 'Sega Genesis', dc: 'Dreamcast', xbox360: 'Xbox 360', gamecube: 'GameCube', wii: 'Wii', saturn: 'Sega Saturn', atari: 'Atari 2600' };
   const enLine = (id) => { const ar = GH.sysName(id) || id; const en = EN[id]; return en && en !== ar ? `<span class="zsg-en" dir="ltr">${esc(en)}</span>` : ''; };
   const FAMILIES = [
     { ar: 'سوني', en: 'Sony', logo: 'sony', ids: ['ps1', 'ps2', 'psp', 'ps3'] },
