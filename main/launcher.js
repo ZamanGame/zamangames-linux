@@ -267,6 +267,7 @@ function launch(id, launchOpts = {}) {
   const prevPlay = {};
   let crtFellBack = false;
   let exitCode = null, exitSignal = null, exitAt = null, spawnError = null, finished = false;
+  let ps3Prep = null; // the preparing watcher, PS3 sessions only (main/ps3-prep.js)
   const onData = (stream) => (d) => {
     const lines = String(d).split(/\r?\n/).filter(Boolean);
     rec.tail.push(...lines); if (rec.tail.length > 50) rec.tail.splice(0, rec.tail.length - 50);
@@ -352,8 +353,21 @@ function launch(id, launchOpts = {}) {
     // left next time instead of a number nobody measured (main/ps3-stats.js). Linux has no frame-motion
     // signal yet, so a run is never claimed to have reached a picture: the estimate is worded as the
     // weaker "any finished run" basis, which the stats module labels honestly.
+    let ps3PrepEnd = null;
+    if (sys.id === 'ps3' && ps3Prep) {
+      try { ps3PrepEnd = ps3Prep.stop(); } catch { ps3PrepEnd = null; }
+      ps3Prep = null;
+    }
     if (sys.id === 'ps3' && !rec.stopping && !failed) {
-      try { require('./ps3-stats').record({ secs, picture: false, compiled: false }); } catch { /* stats never break a launch */ }
+      // How long the preparation really took, and whether the core ever stopped compiling for it: the
+      // watcher measured both, so the next launch can say how much time is left instead of a guess.
+      try {
+        require('./ps3-stats').record({
+          secs: ps3PrepEnd && ps3PrepEnd.prepSecs != null ? ps3PrepEnd.prepSecs : secs,
+          picture: !!(ps3PrepEnd && ps3PrepEnd.compiled),
+          compiled: !!(ps3PrepEnd && ps3PrepEnd.compiled),
+        });
+      } catch { /* stats never break a launch */ }
     }
     if (sys.id === 'ps3') {
       try { require('./ps3-stage').end(); } catch { /* the marker is best effort */ }
@@ -391,6 +405,18 @@ function launch(id, launchOpts = {}) {
     // One log line per PS3 launch: firmware state, the options that decide whether a frame reaches the
     // screen, and where the logs are, so a black screen leaves a trace instead of a guess.
     try { require('./ps3-diag').logEnv({ exe }); } catch { /* logging never breaks a launch */ }
+    // While the core compiles, the screen says what is really happening instead of a black window: the
+    // module counter the core itself prints, a rate measured from it, and the moment the game begins.
+    // Everything it says comes from the log; when the log says nothing it says that, and never a number.
+    try {
+      const raSys2 = require('./lib/emu-bios-wire').raSystemDir(exe);
+      const est = (() => { try { return require('./ps3-stats').estimate(); } catch { return null; } })();
+      ps3Prep = require('./ps3-prep').start({
+        logFile: path.join(raSys2, 'rpcs3', 'rpcs3_detailed.log'),
+        notify: (o) => notify('ps3:prepare', Object.assign({}, o, { system: 'ps3', est: est && o && o.secs != null ? require('./ps3-stats').left(o.secs, est) : null })),
+        log: (ev, o) => { try { require('./applog').log(ev, o); } catch { /* log only */ } },
+      });
+    } catch { ps3Prep = null; }
     // The isolation ladder (main/ps3-stage.js), only when the user turned it on: a leftover marker from
     // the last launch means that session never ended, which names the rung that hung; then the current
     // rung's options are written and a fresh marker goes down before the emulator is handed the game.
