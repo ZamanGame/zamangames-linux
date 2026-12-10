@@ -1,0 +1,57 @@
+/* Busy indicator: one floating line with a bar, bottom centre, above the toast. */
+.busy { position: fixed; bottom: 7rem; left: 50%; transform: translateX(-50%); z-index: 80; width: min(34rem, 90vw);
+  padding: var(--ds-sp-3, 0.9rem) var(--ds-sp-4, 1.2rem); background: var(--ds-surface, #1b1f2a); color: inherit;
+  border: 1px solid var(--ds-border, #394055); border-radius: var(--ds-r-box, 0.75rem); text-align: center; }
+.busy.hidden { display: none; }
+.busy-txt { font-size: var(--ds-fs-14, 1rem); margin-bottom: 0.6rem; }
+.busy-bar { direction: inherit; position: relative; height: 0.5rem; border-radius: 0.5rem; background: color-mix(in srgb, currentColor 18%, transparent); overflow: hidden; }
+.busy-bar i { display: block; height: 100%; width: 0; border-radius: 0.5rem; background: var(--accent, #4aa3ff); transition: width 0.25s ease; }
+.busy-bar.moving i { width: 35%; animation: busy-slide 1.3s ease-in-out infinite alternate; }
+@keyframes busy-slide { from { transform: translateX(0); } to { transform: translateX(185%); } }
+/* The app is Arabic-first: the bar fills from the right in both states, moving or measured (owner
+   2026-12-06: the two screens disagreed about the direction). */
+@keyframes busy-slide-rtl { from { transform: translateX(0); } to { transform: translateX(-185%); } }
+[dir="rtl"] .busy-bar.moving i { animation-name: busy-slide-rtl; }
+@media (prefers-reduced-motion: reduce) { .busy-bar.moving i { animation-duration: 3s; } }
+.busy-sub { margin-top: 0.55rem; font-size: var(--ds-fs-13, 0.9rem); opacity: 0.8; }
+.busy-sub[hidden] { display: none; }
+
+/* Owner 2026-12-06: "the preparing window must be fullscreen, not a small dialog". While a core is
+   preparing, the indicator is the whole screen: a dark scrim, the title and bar centred, nothing else
+   of the app showing through. It goes away by itself when the game starts (reveal) or the session ends. */
+.busy.busy-full {
+  inset: 0;
+  bottom: 0;
+  left: 0;
+  transform: none;
+  width: auto;
+  padding: 0 6vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #07080b;
+  color: #f2f5f9;
+  z-index: 9999;
+  border: 0;
+  box-shadow: none;
+}
+.busy.busy-full .busy-txt { font-size: clamp(1.4rem, 3.2vw, 2.6rem); margin-bottom: 1.4rem; }
+.busy.busy-full .busy-bar { width: min(70vw, 46rem); height: 0.9rem; }
+.busy.busy-full .busy-sub { margin-top: 1.2rem; max-width: min(70vw, 46rem); font-size: clamp(1rem, 1.5vw, 1.3rem); opacity: 0.85; }
+.busy.busy-full .busy-reveal { margin-top: 2rem; }
+
+/* The preparing screen's figures (owner 2026-12-08): how much is done, how much is left, how long is
+   left. The first is the big one, the bar below it moves with the same number, and the third says
+   "expected" whenever it comes from this machine's past runs rather than from the core itself. */
+.busy-nums { display: flex; align-items: flex-end; justify-content: center; gap: clamp(1.6rem, 4.5vw, 4.5rem); margin: 0 0 1.5rem; }
+.busy-nums[hidden] { display: none; }
+.busy-nums .pn { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; }
+.busy-nums .pn b { font-size: clamp(1.9rem, 3.4vw, 2.8rem); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.busy-nums .pn-big b { font-size: clamp(3.4rem, 7.5vw, 6.4rem); color: var(--accent, #4aa3ff); }
+.busy-nums .pn-sm b { font-size: clamp(1.05rem, 1.6vw, 1.4rem); line-height: 1.35; font-weight: 600; max-width: 22ch; }
+.busy-nums .pn span { font-size: clamp(0.85rem, 1.15vw, 1.05rem); opacity: 0.72; }
+/* The bar follows the number smoothly instead of jumping between log lines. */
+.busy.busy-full .busy-bar i { transition: width 0.55s cubic-bezier(0.4, 0, 0.2, 1); }
+@media (prefers-reduced-motion: reduce) { .busy.busy-full .busy-bar i { transition: none; } }

@@ -27,7 +27,8 @@ async function launch(o) {
   const state = demoState(o.state); state.settings.lang = o.lang || 'en';
   await page.evaluateOnNewDocument((st) => {
     window.__S = st; window.__calls = [];
-    window.api = { on() {}, invoke: async (ch, ...a) => {
+    window.__handlers = {};
+    window.api = { on(ch, fn) { (window.__handlers[ch] = window.__handlers[ch] || []).push(fn); }, invoke: async (ch, ...a) => {
       window.__calls.push([ch, ...a]);
       if (ch === 'state' || ch === 'scan') return window.__S;
       if (ch === 'settings:patch') { const p = a[0] || {}; for (const k of Object.keys(p)) window.__S.settings[k] = (p[k] && typeof p[k] === 'object' && !Array.isArray(p[k]) && typeof window.__S.settings[k] === 'object') ? Object.assign({}, window.__S.settings[k], p[k]) : p[k]; return window.__S; }
@@ -36,11 +37,13 @@ async function launch(o) {
       return null; } };
     // injected pad lives in GH.input.inject; the real one is hidden
   }, state);
+  const emit = (ch, payload) => page.evaluate((c, pl) => { for (const fn of (window.__handlers[c] || [])) { try { fn(pl); } catch (e) { /* a listener that throws must not stop the rest */ } } }, ch, payload);
+
   const errors = []; page.on('pageerror', e => errors.push(String(e)));
   await page.goto('file://' + path.join(SRC, 'index.html'));
   await page.waitForFunction('window.GH && GH.state && GH.input && GH.bigPicture', { timeout: 15000 });
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const api = { page, browser, errors, sleep,
+  const api = { page, browser, errors, sleep, emit,
     ev: (f, ...a) => page.evaluate(f, ...a),
     pad: async (...b) => { await page.evaluate(x => GH.input.inject({ buttons: x }), b); await sleep(60); await page.evaluate(() => GH.input.inject(null)); await sleep(60); },
     padAxis: async (axes, ms) => { await page.evaluate(x => GH.input.inject({ axes: x }), axes); await sleep(ms); await page.evaluate(() => GH.input.inject(null)); await sleep(60); },

@@ -380,7 +380,14 @@ function launch(id, launchOpts = {}) {
     let ps3Say = [];
     if (sys.id === 'ps3') {
       try { require('./ps3-diag').saveRunTails({ secs, code: exitCode, stopped: rec.stopping ? 'yes' : 'no', out: rec.tail.slice(-12) }); } catch { /* best effort */ }
-      try { ps3Say = require('./ps3-diagnose').messages(require('./ps3-diagnose').analyze(require('./ps3-diag').coreLogTail(400)), 'ar'); } catch { ps3Say = []; }
+      try {
+        const dx = require('./ps3-diagnose');
+        const items = dx.analyze(require('./ps3-diag').coreLogTail(400));
+        ps3Say = dx.messages(items, 'ar');
+        // The same three findings as codes, so the renderer words them itself in the app's language
+        // (src/ui/busy.js listens for ps3:diagnosis and shows one line per code).
+        notify('ps3:diagnosis', { items: items.filter((i) => !i.logOnly).map((i) => i.code) });
+      } catch { ps3Say = []; }
     }
     notify('game:ended', { id, secs, code: exitCode, failed: !!failed, stopped: rec.stopping, error: spawnError || undefined, ps3: ps3Say.length ? ps3Say : undefined });
     const win = ctx.win;
