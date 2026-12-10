@@ -355,6 +355,11 @@ function launch(id, launchOpts = {}) {
     if (sys.id === 'ps3' && !rec.stopping && !failed) {
       try { require('./ps3-stats').record({ secs, picture: false, compiled: false }); } catch { /* stats never break a launch */ }
     }
+    if (sys.id === 'ps3') {
+      try { require('./ps3-stage').end(); } catch { /* the marker is best effort */ }
+      // A session that ended on its own and ran long enough is evidence the current rung is not the hang.
+      if (!failed && !rec.stopping) { try { require('./ps3-stage').onCleanSession(secs); } catch { /* ladder is best effort */ } }
+    }
     // PS3 only: keep what the core said during this session in one file the user can send, and turn the
     // three real failures it can hide (no pad, missing game files, a save that failed) into one line each
     // in the app's language. Best effort: diagnostics never change the outcome of a launch.
@@ -386,6 +391,15 @@ function launch(id, launchOpts = {}) {
     // One log line per PS3 launch: firmware state, the options that decide whether a frame reaches the
     // screen, and where the logs are, so a black screen leaves a trace instead of a guess.
     try { require('./ps3-diag').logEnv({ exe }); } catch { /* logging never breaks a launch */ }
+    // The isolation ladder (main/ps3-stage.js), only when the user turned it on: a leftover marker from
+    // the last launch means that session never ended, which names the rung that hung; then the current
+    // rung's options are written and a fresh marker goes down before the emulator is handed the game.
+    try {
+      const ladder = require('./ps3-stage');
+      ladder.detectOnStartup();
+      ladder.applyStageOptions(exe);
+      ladder.begin({ game: path.basename(boot) });
+    } catch { /* the ladder never blocks a launch */ }
   }
   return out;
 }
