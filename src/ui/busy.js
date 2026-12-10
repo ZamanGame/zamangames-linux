@@ -69,9 +69,13 @@
   let el = null;
   const num = (n) => Number(n || 0).toLocaleString(((GH.state && GH.state.settings && GH.state.settings.lang) || 'ar') === 'ar' ? 'ar-EG' : 'en');
   // "1:05" - elapsed time, never a percentage. Same digits as the rest of the app.
+  // Arabic-Indic digits for the Arabic UI, Latin for English. A clock keeps its leading zero, so this
+  // maps the digits itself instead of going through Number (which turned "01" into "1").
+  const digitMap = (s) => (((GH.state && GH.state.settings && GH.state.settings.lang) || 'ar') === 'ar'
+    ? String(s).replace(/\d/g, (c) => '٠١٢٣٤٥٦٧٨٩'[c]) : String(s));
   const fmtClock = (secs) => {
     const t = Math.max(0, Math.round(Number(secs) || 0));
-    return num(Math.floor(t / 60)) + ':' + num(String(t % 60).padStart(2, '0'));
+    return digitMap(Math.floor(t / 60)) + ':' + digitMap(String(t % 60).padStart(2, '0'));
   };
   function paint() {
     if (!el) {

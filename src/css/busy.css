@@ -6,7 +6,10 @@
 .busy-txt { font-size: var(--ds-fs-14, 1rem); margin-bottom: 0.6rem; }
 .busy-bar { direction: inherit; position: relative; height: 0.5rem; border-radius: 0.5rem; background: color-mix(in srgb, currentColor 18%, transparent); overflow: hidden; }
 .busy-bar i { display: block; height: 100%; width: 0; border-radius: 0.5rem; background: var(--accent, #4aa3ff); transition: width 0.25s ease; }
-.busy-bar.moving i { width: 35%; animation: busy-slide 1.3s ease-in-out infinite alternate; }
+/* Indeterminate: a narrow chunk slides back and forth and pulses, so a still frame reads as "working"
+   and never as a percentage that happens to be sitting at 40% (owner 2026-12-10). */
+.busy-bar.moving i { width: 22%; animation: busy-slide 1.3s ease-in-out infinite alternate, busy-pulse 1.3s ease-in-out infinite; }
+@keyframes busy-pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
 @keyframes busy-slide { from { transform: translateX(0); } to { transform: translateX(185%); } }
 /* The app is Arabic-first: the bar fills from the right in both states, moving or measured (owner
    2026-12-06: the two screens disagreed about the direction). */
