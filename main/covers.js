@@ -345,6 +345,121 @@ async function aoFetch(itemId, fileName, o, fetchOpts) {
 }
 
 // Default extra sources, in order. Each resolves { body, name } or null.
+// Wikipedia box art: the last source in the chain, for systems whose own set is thin (Xbox 360
+// ships 12 box arts in the libretro set). English Wikipedia keeps the official cover on the game's
+// article as a fair-use file, and the API needs no key. Resolution is small (roughly 250-400 px on
+// the long side), which is what a card actually shows, so this never replaces a real set cover; it
+// only fills a tile that would otherwise show bare letters. The API answers 429 to rapid calls, so
+// requests are spaced out and a title that misses is remembered for the session.
+const WIKI_API = 'https://en.wikipedia.org/w/api.php';
+const WIKI_GAP_MS = 1100;
+let wikiLastCall = 0;
+const wikiMisses = new Set();
+async function wikiSpacing() {
+  const wait = WIKI_GAP_MS - (Date.now() - wikiLastCall);
+  if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+  wikiLastCall = Date.now();
+}
+// Wikipedia answers 429 when a whole library is scanned, and a throttled answer says nothing about
+// whether the article has a cover. Two live measurements of the same 10 Xbox 360 titles gave 8/12
+// and then 2/10 purely from throttling, so a throttled title must not be remembered as "no cover"
+// for the rest of the session (that is what made a scanned library look permanently coverless).
+const WIKI_BACKOFF_MS = [3000, 8000];
+function wikiBackoffMs(attempt) {
+  const i = Math.max(0, Math.min(attempt | 0, WIKI_BACKOFF_MS.length - 1));
+  return WIKI_BACKOFF_MS[i];
+}
+// Only a real answer - a page that exists and has no usable cover, or no article at all - is worth
+// remembering. Throttled or failed attempts stay retryable.
+function wikiRememberMiss(throttled) { return !throttled; }
+// One title must not hold a whole cover job hostage: a live run of "Halo - Reach" walked every
+// candidate form and took 18 s, then 38 s on the next pass. A single title gets this long, then the
+// pass gives up on it without remembering it as coverless, so a later job can try again.
+const WIKI_TITLE_BUDGET_MS = 20000;
+function wikiOutOfTime(started, now) { return (now - started) >= WIKI_TITLE_BUDGET_MS; }
+// Article titles to try, most specific first. A dump name is not an article name: region and
+// revision tags are dropped, and " (video game)" disambiguates titles that share a name.
+function wikiArticleTitles(title) {
+  const t = String(title || '').replace(/\s*[\[(][^\])]*[\])]/g, ' ').replace(/[™®©]/g, '').replace(/\s+/g, ' ').trim();
+  if (t.length < 2 || !/[a-z]/i.test(t)) return [];
+  const out = [];
+  const add = (v) => { const s = String(v || '').trim(); if (s && !out.includes(s)) out.push(s); };
+  add(t); add(t + ' (video game)');
+  // A dump name often carries a subtitle the article does not ("Winning Eleven 3 - Final Version").
+  const head = t.replace(/\s+-\s+.*$/, '').trim();
+  if (head && head !== t) { add(head); add(head + ' (video game)'); }
+  // No-Intro dump names use " - " where Wikipedia uses ": " (Call of Duty 4 - Modern Warfare).
+  const colon = t.replace(/\s+-\s+/g, ': ');
+  if (colon !== t) { add(colon); add(colon + ' (video game)'); }
+  return out.slice(0, 5);
+}
+// Pick the cover file out of an article's image list. Anything that is clearly a logo, an icon or
+// a gameplay shot is refused: a wrong picture is worse than the letters it would replace.
+const WIKI_COVER_RE = /(cover|box\s*art|boxart|boxshot|box_art)/i;
+const WIKI_NOT_RE = /(logo|icon|symbol|screenshot|map|chart|font)/i;
+function wikiPickFile(files) {
+  const imgs = (Array.isArray(files) ? files : []).filter((f) => typeof f === 'string' && /\.(png|jpe?g)$/i.test(f));
+  return imgs.find((f) => WIKI_COVER_RE.test(f) && !WIKI_NOT_RE.test(f)) || null;
+}
+// The article we landed on has to BE this game, not just mention it. "Halo - Reach" once resolved
+// through the bare title "Halo" to the Combat Evolved box art; a cover of the wrong game is worse
+// than the letters it would replace, so a title that only matches loosely is refused.
+function wikiTitleMatches(pageTitle, candidate) {
+  const norm = (v) => String(v || '').toLowerCase().replace(/\s*\(video game\)\s*$/i, '').replace(/[^a-z0-9]+/g, '');
+  const a = norm(pageTitle), b = norm(candidate);
+  return !!a && a === b;
+}
+
+function wikiJson(body) { try { return JSON.parse(body.toString('utf8')); } catch { return null; } }
+async function wikipediaSource(g, o, fetchOpts) {
+  const titles = wikiArticleTitles(g && g.title);
+  if (!titles.length) return null;
+  const key = titles[0].toLowerCase();
+  if (wikiMisses.has(key)) return null;
+  let throttled = false;
+  const started = Date.now();
+  for (const t of titles) {
+    if (wikiOutOfTime(started, Date.now())) { throttled = true; break; }
+    await wikiSpacing();
+    let d = null;
+    try {
+      let r = await fetchOnce(WIKI_API + '?action=query&format=json&redirects=1&prop=images&imlimit=40&titles=' + encodeURIComponent(t),
+        { timeoutMs: 8000, track: fetchOpts && fetchOpts.track });
+      for (let a = 0; r.status === 429 && a < WIKI_BACKOFF_MS.length; a++) {
+        throttled = true;
+        await new Promise((x) => setTimeout(x, wikiBackoffMs(a)));
+        r = await fetchOnce(WIKI_API + '?action=query&format=json&redirects=1&prop=images&imlimit=40&titles=' + encodeURIComponent(t), { timeoutMs: 8000 });
+      }
+      if (r.status === 429) continue;
+      if (r.status === 200 && r.body) d = wikiJson(r.body);
+    } catch { throttled = true; continue; }
+    const page = d && d.query && d.query.pages && Object.values(d.query.pages)[0];
+    if (!page || page.missing !== undefined) continue;
+    if (!wikiTitleMatches(page.title, t)) continue;
+    const file = wikiPickFile((page.images || []).map((i) => i && i.title));
+    if (!file) continue;
+    await wikiSpacing();
+    let info = null;
+    try {
+      const r = await fetchOnce(WIKI_API + '?action=query&format=json&prop=imageinfo&iiprop=url%7Csize&titles=' + encodeURIComponent(file),
+        { timeoutMs: 8000, track: fetchOpts && fetchOpts.track });
+      if (r.status === 200 && r.body) info = wikiJson(r.body);
+    } catch { continue; }
+    const ip = info && info.query && info.query.pages && Object.values(info.query.pages)[0];
+    const meta = ip && ip.imageinfo && ip.imageinfo[0];
+    if (!meta || !meta.url || (meta.width && meta.width < 200)) continue;
+    await wikiSpacing();
+    // fetchRetry needs retries/backoffMs/isCancelled present: with retries undefined its loop never
+    // runs and it throws undefined, which is what made the first live run miss every title.
+    const imgOpts = { retries: 2, backoffMs: 400, ...fetchOpts, timeoutMs: 12000, isCancelled: (fetchOpts && fetchOpts.isCancelled) || (() => false) };
+    const img = await fetchRetry(meta.url, imgOpts).catch(() => null);
+    if (!img || img.status !== 200 || !img.body || !sniffExt(img.body)) continue;
+    return { body: img.body, name: 'Wikipedia ' + String(file).replace(/^File:/, ''), source: 'wikipedia' };
+  }
+  if (wikiRememberMiss(throttled)) wikiMisses.add(key);
+  return null;
+}
+
 function defaultExtraSources() {
   return [
     async (g, o, fetchOpts) => {
@@ -375,6 +490,9 @@ function defaultExtraSources() {
       }
       return null;
     },
+    // Last: a fair-use cover from the game's own Wikipedia article. Small, but real box art beats
+    // a card that shows nothing but letters.
+    wikipediaSource,
   ];
 }
 
@@ -662,4 +780,4 @@ function clearOwnCover(destDir, id) {
   return true;
 }
 
-module.exports = { imgSize, suggestFromIndex, bundledIndex, importOwnCover, clearOwnCover, sniffImage, sniffExt, OWN_MAX_BYTES, GITHUB_RAW, buildGithubUrl, DEFAULT_BASE, LIBRETRO_FOLDERS, folderFor, libretroName, buildUrl, candidateNames, createJob, fetchIndex, matchInIndex, normKey, readIndexCache, writeIndexCache, parseGameIndex, gametdbUrls, aoQueries, aoPickItem, aoTitleIsAbout, aoPickFile, defaultExtraSources, GAMEINDEX_URL, GAMETDB_BASE };
+module.exports = { wikipediaSource, wikiArticleTitles, wikiBackoffMs, wikiRememberMiss, wikiOutOfTime, WIKI_TITLE_BUDGET_MS, wikiPickFile, wikiTitleMatches, imgSize, suggestFromIndex, bundledIndex, importOwnCover, clearOwnCover, sniffImage, sniffExt, OWN_MAX_BYTES, GITHUB_RAW, buildGithubUrl, DEFAULT_BASE, LIBRETRO_FOLDERS, folderFor, libretroName, buildUrl, candidateNames, createJob, fetchIndex, matchInIndex, normKey, readIndexCache, writeIndexCache, parseGameIndex, gametdbUrls, aoQueries, aoPickItem, aoTitleIsAbout, aoPickFile, defaultExtraSources, GAMEINDEX_URL, GAMETDB_BASE };
