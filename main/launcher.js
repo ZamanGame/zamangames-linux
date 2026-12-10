@@ -348,6 +348,13 @@ function launch(id, launchOpts = {}) {
       notify('game:failed', { id, code: exitCode, reason, tail, lastLine: tail.length ? String(tail[tail.length - 1]).slice(0, 200) : '' });
     }
     try { require('./applog').log('launch.ended', { system: sys.id, secs, code: exitCode, failed: !!failed, stopped: rec.stopping }); } catch { /* logging never breaks */ }
+    // PS3 only: remember how long this preparation took, so the preparing screen can say how much time is
+    // left next time instead of a number nobody measured (main/ps3-stats.js). Linux has no frame-motion
+    // signal yet, so a run is never claimed to have reached a picture: the estimate is worded as the
+    // weaker "any finished run" basis, which the stats module labels honestly.
+    if (sys.id === 'ps3' && !rec.stopping && !failed) {
+      try { require('./ps3-stats').record({ secs, picture: false, compiled: false }); } catch { /* stats never break a launch */ }
+    }
     notify('game:ended', { id, secs, code: exitCode, failed: !!failed, stopped: rec.stopping, error: spawnError || undefined });
     const win = ctx.win;
     if (win && !win.isDestroyed()) { if (win.isMinimized()) win.restore(); win.focus(); }
