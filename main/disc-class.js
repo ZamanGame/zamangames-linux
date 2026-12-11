@@ -147,6 +147,44 @@ function cueEvidence(cuePath) {
   } catch { /* no evidence */ } finally { if (fd != null) try { fs.closeSync(fd); } catch { /* ignore */ } }
   return null;
 }
+// Lone BIN: try the common CD/DVD layouts in order, probing the ISO9660 signature first so a
+// file that only matches one layout is not read through the wrong sector mapping.
+function binEvidence(binPath) {
+  const layouts = [
+    { size: 2048, offset: 0 },    // plain 2048-byte sectors
+    { size: 2352, offset: 24 },   // raw MODE2/2352
+    { size: 2352, offset: 16 },   // raw MODE1/2352
+  ];
+  let fd;
+  try { fd = fs.openSync(binPath, 'r'); } catch { return null; }
+  try {
+    for (const { size, offset } of layouts) {
+      const probe = Buffer.alloc(2048);
+      let ok = false;
+      try { ok = fs.readSync(fd, probe, 0, 2048, 16 * size + offset) === 2048; } catch { ok = false; }
+      if (!ok || probe[0] !== 1 || probe.toString('ascii', 1, 6) !== 'CD001') continue;
+      // pos/n are in the 2048-byte-per-sector logical image; map each piece onto its sector.
+      const readAt = (pos, n) => {
+        try {
+          const out = Buffer.alloc(n);
+          let got = 0;
+          while (got < n) {
+            const p = pos + got, sector = Math.floor(p / 2048), inner = p % 2048;
+            const want = Math.min(n - got, 2048 - inner);
+            const b = Buffer.alloc(want);
+            if (fs.readSync(fd, b, 0, want, sector * size + offset + inner) !== want) return null;
+            b.copy(out, got);
+            got += want;
+          }
+          return out;
+        } catch { return null; }
+      };
+      const ev = contentEvidence(readAt);
+      if (ev) return ev;
+    }
+  } catch { /* no evidence */ } finally { if (fd != null) try { fs.closeSync(fd); } catch { /* ignore */ } }
+  return null;
+}
 // CHD: decode a few sectors in pure Node. Returns { console, media, decoded } so callers can tell
 // "decoded, no console marker" from "could not decode (flac, parent, v1-4, damaged)".
 function chdEvidence(file) {
@@ -178,6 +216,8 @@ function resolveShared(perSystem, opts = {}) {
     let keep = ids, ev = null;
     if (/\.iso$/i.test(file)) ev = isoEvidence(file);
     else if (/\.chd$/i.test(file)) ev = chdEvidence(file).console;
+    else if (/\.cue$/i.test(file)) ev = cueEvidence(file);
+    else if (/\.bin$/i.test(file)) ev = binEvidence(file);
     if (ev && ids.includes(ev)) keep = [ev];
     else if (ev) {
       const tgt = opts.target && opts.target(ev, file);
@@ -198,4 +238,4 @@ function resolveShared(perSystem, opts = {}) {
   for (const e of added) perSystem.push(e);
   return perSystem;
 }
-module.exports = { chdMedia, isoEvidence, chdEvidence, cueEvidence, resolveShared };
+module.exports = { chdMedia, isoEvidence, chdEvidence, cueEvidence, binEvidence, resolveShared };
